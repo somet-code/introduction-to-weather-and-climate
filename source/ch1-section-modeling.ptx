@@ -4,17 +4,28 @@
     <title>Modeling</title>
 
     <p>
-        Throughout this textbook, we frequently will make use of models to aid our understanding of atmospheric state and processes.
+        Throughout this textbook,
+        we frequently will make use of models to aid our understanding of atmospheric state and processes.
         A <term><xref ref="term-model" text="custom">model</xref></term> is a representation of some aspect of reality.
-        This representation simplifies<mdash />and therefore approximates rather than exactly captures<mdash />its much more complicated corresponding reality.
+        This representation simplifies<mdash />and therefore approximates
+        rather than exactly captures<mdash />its much more complicated corresponding reality.
         Although simplification prevents a model from perfectly capturing reality,
-        the simplification it provides promotes better understanding of the corresponding reality and, in some cases, allows for experimentation.
-        We use models constantly in our lives to understand the world around us, ourselves and others living in it, and our interactions with all of the above.
+        simplification is essential because it promotes better understanding of the corresponding reality and,
+        in some cases,
+        allows for experimentation.
+        We use models constantly in our lives to understand the world around us,
+        ourselves and others living in it,
+        and our interactions with all of the above.
+        Anytime you picture something in your mind,
+        break a complicated concept into simpler parts,
+        or decompose a process into steps,
+        you are modeling reality!
     </p>
 
     <p>
         Models typically are categorized as physical or conceptual.
-        A <term><xref ref="term-physical-model" text="custom">physical model</xref></term> mimics the most significant aspects of its corporeal counterpart,
+        A <term><xref ref="term-physical-model" text="custom">physical model</xref></term>
+        mimics the most significant aspects of its corporeal counterpart,
         often in miniature form.
         Physical models include model cars, trains, airplanes, and ships;
         dioramas of the solar system; mannequins;
@@ -24,16 +35,18 @@
         tornadoes in bottles and tornado chambers;
         clouds in bottles;
         and desktop globes.
-        An example of this last type of physical model is shown along with its corresponding reality in <xref ref="ch1-model-figure " text="type-global"/> below.
+        An example of this last type of physical model is shown alongside its corresponding reality in
+        <xref ref="ch1-model-figure " text="type-global"/> below.
     </p>
 
     <figure xml:id="ch1-model-figure">
         <caption>
-            Photograph of a desktop globe (a)
-            and a GeoColor satellite image from 15:20Z on May 14, 2025 collected by GOES-West of the half of Earth centered over the Pacific Ocean (b).
+            Photograph of (a) a desktop globe
+            and (b) a GeoColor satellite image from 15:20Z on May 14, 2025 collected by GOES-West
+            of the half of Earth centered over the Pacific Ocean.
             The desktop globe is a physical model of the real planet Earth.
-            <xref ref="ch1-desktop-globe-figure-source" text="type-local">Figure sources</xref>
-            <xref ref="ch1-globe-figure-source" text="type-local">Figure sources</xref>
+            See <xref ref="ch1-desktop-globe-figure-source" text="type-local">Figure sources</xref>
+            and <xref ref="ch1-globe-figure-source" text="type-local">Figure sources</xref>.
         </caption>
         <sidebyside>
             <figure xml:id="ch1-model-figure-a">
@@ -52,7 +65,8 @@
     </figure>
 
     <p>
-        A <term><xref ref="term-conceptual-model" text="custom">conceptual model</xref></term> abstracts reality and does not necessarily have an exact physical analog.
+        A <term><xref ref="term-conceptual-model" text="custom">conceptual model</xref></term>
+        abstracts reality and does not necessarily have an exact physical analog.
         Conceptual models include mathematical equations;
         computer code;
         calendars and planners;
@@ -69,7 +83,7 @@
     <figure xml:id="ch1-computer-code-figure">
         <caption>
             Photograph of several lines of computer code displayed on a computer screen.
-            <xref ref="ch1-computer-code-figure-source" text="type-local">Figure sources</xref>
+            See <xref ref="ch1-computer-code-figure-source" text="type-local">Figure sources</xref>.
         </caption>
         <image source="images/ch1_fig3_computer_code.jpg" width="80%">
             <shortdescription>Computer code.</shortdescription>
@@ -83,10 +97,17 @@
         and <url href="https://www.depts.ttu.edu/nwi/research/DebrisImpact/Reports/TTU_Final_NIST_Report_numbered.pdf">large missile cannons</url>
         are used to great effect to approximate atmospheric processes,
         the majority of models used in atmospheric science are conceptual models,
-        most frequently in the form of mathematical equations, diagrams, procedures, cycles, and computer code.
+        most frequently in the form of mathematical equations,
+        diagrams,
+        procedures,
+        cycles,
+        and computer code.
         Conceptual models have progressed understanding of the atmosphere by leaps and bounds:
-        For example, much of our understanding of how tornadoes form comes from computer simulations of tornadoes produced by number-crunching mathematical equations that describe atmospheric motions.
-        Observing and measuring simulated tornadoes is much safer and more straightforward than observing and measuring real tornadoes and enables experimentation with the modeled atmospheric conditions.
+        For example,
+        much of our understanding of how tornadoes form comes from computer simulations of tornadoes,
+        which themselves are produced by computer programs that solve mathematical equations describing atmospheric motions.
+        Observing and measuring simulated tornadoes is much safer and more straightforward than observing and measuring real tornadoes
+        and enables experimentation with the modeled atmospheric conditions.
         These simulations exist wholly in computer representations of mathematical equations,
         although they can be compared to observations of real tornadoes.
     </p>
@@ -94,9 +115,19 @@
     <p>
         We will employ various conceptual models in this textbook,
         usually in the form of mathematical equations and diagrams.
-        Mathematical models used herein will be limited to introductory maths like arithmetic, elementary algebra, and descriptive statistics,
-        but it is important to keep in mind that atmospheric scientists also mathematically model the atmosphere use advanced maths like calculus, differential equations, linear algebra, inferential and Bayesian statistics, numerical analysis, and others that are beyond the scope of this textbook.
-        Diagrams of various types, including charts and maps, will be used frequently.
+        Mathematical models used herein will be limited to introductory maths like arithmetic,
+        elementary algebra,
+        and descriptive statistics,
+        but it is important to keep in mind that atmospheric scientists also mathematically model the atmosphere using advanced maths like calculus,
+        differential equations,
+        linear algebra,
+        inferential and Bayesian statistics,
+        numerical analysis,
+        and others,
+        all of which are beyond the scope of this textbook.
+        Diagrams of various types,
+        including charts and maps,
+        will be used frequently in this textbook.
     </p>
 
     <exercises>
