@@ -114,4 +114,151 @@
         such as <url href="https://pubchem.ncbi.nlm.nih.gov/periodic-table/" text="custom">PubChem's interactive periodic table</url>.
     </p>
 
+    <p>
+        Although we will differentiate atoms by their atomic symbols according to the periodic table,
+        we will not need to consider their finely-detailed subatomic structures to understand weather and climate.
+        Therefore,
+        for our purposes in atmospheric science,
+        it will be sufficient to picture an atom as a small uniform sphere
+        and ignore the smaller protons and neutrons that bond together to form its nucleus
+        and the even smaller electrons that surround the nucleus in a cloud
+        (<xref ref="ch2-atom-comparison-figure" text="type-global" />).
+    </p>
+
+    <figure xml:id="ch2-atom-comparison-figure">
+        <caption />
+        <sidebyside>
+            <figure xml:id="ch2-atom-comparison-figure-a">
+                <caption>
+                    An atom depicted as a nucleus made of bonded protons (stippled purple spheres)
+                    and neutrons (solid orange spheres)
+                    surrounded by a cloud of electrons (grade shading).
+                </caption>
+                <image source="images/ch2_fig7_atom.png">
+                    <shortdescription>
+                        Bonded protons and neutrons forming a nucleus and surrounded by a cloud of electrons.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch2-atom-comparison-figure-b">
+                <caption>
+                    A corresponding simplified atom depicted as a solid gray sphere,
+                    with no indication of the smaller subatomic particles that make it up.
+                </caption>
+                <image source="images/ch2_fig9_atom_simple.png">
+                    <shortdescription>
+                        Gray circle representing a simplified atom.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        Atoms often bond together to form more complex particles called molecules.
+        A <term><xref ref="term-molecule" text="custom" >molecule</xref></term>
+        is two or more atoms that are chemically bonded together,
+        where these atoms can be of the same type or of different types
+        (<xref ref="ch2-molecule-figure" text="type-global" />).
+    </p>
+
+    <figure xml:id="ch2-molecule-figure">
+        <caption>
+            Examples of an atom and several molecules.
+            An atom is depicted as a solid green sphere
+            (<xref ref="ch2-molecule-figure-a" text="custom">a</xref>).
+            An example molecule is formed from two bonded atoms of the same type,
+            with each atom given by a solid green sphere
+            (<xref ref="ch2-molecule-figure-b" text="custom">b</xref>).
+            An example molecule is formed from three bonded atoms,
+            two of which are of the same type and given by solid green spheres
+            and one of which is of a different type and is given by a stippled red sphere
+            (<xref ref="ch2-molecule-figure-c" text="custom">c</xref>).
+            An example molecule is formed from four bonded atoms,
+            three of which are of the same type and given by solid yellow spheres
+            and one of which is of a different type and is given by a stippled purple sphere
+            (<xref ref="ch2-molecule-figure-d" text="custom">d</xref>).
+            An example molecule is formed from five bonded atoms,
+            four of which are of the same type and given by solid yellow spheres
+            and one of which is of a different type and is given by a stippled blue sphere
+            (<xref ref="ch2-molecule-figure-e" text="custom">e</xref>).
+        </caption>
+        <sbsgroup>
+            <sidebyside>
+                <figure xml:id="ch2-molecule-figure-a">
+                    <caption/>
+                    <image source="images/ch2_fig10_molecule_a.png">
+                        <shortdescription>
+                            Green circle representing a simplified atom.
+                        </shortdescription>
+                    </image>
+                </figure>
+                <figure xml:id="ch2-molecule-figure-b">
+                    <caption/>
+                    <image source="images/ch2_fig10_molecule_b.png">
+                        <shortdescription>
+                            Two green circles connected by a black line representing a simplified two-atom molecule.
+                        </shortdescription>
+                    </image>
+                </figure>
+                <figure xml:id="ch2-molecule-figure-c">
+                    <caption/>
+                    <image source="images/ch2_fig10_molecule_c.png">
+                        <shortdescription>
+                            Two green circles connected by a black line
+                            and a red stippled circle connected to the pair by a black line
+                            representing a simplified three-atom molecule.
+                        </shortdescription>
+                    </image>
+                </figure>
+            </sidebyside>
+            <sidebyside>
+                <figure xml:id="ch2-molecule-figure-d">
+                    <caption/>
+                    <image source="images/ch2_fig10_molecule_d.png">
+                        <shortdescription>
+                            Three yellow circles connected by black lines
+                            to a purple stippled circle
+                            representing a simplified four-atom molecule.
+                        </shortdescription>
+                    </image>
+                </figure>
+                <figure xml:id="ch2-molecule-figure-e">
+                    <caption/>
+                    <image source="images/ch2_fig10_molecule_e.png">
+                        <shortdescription>
+                            Four yellow circles connected by black lines
+                            to a blue stippled circle
+                            representing a simplified five-atom molecule.
+                        </shortdescription>
+                    </image>
+                </figure>
+            </sidebyside>
+        </sbsgroup>
+    </figure>
+
+    <p>
+        The atomic symbols of the bonded atoms that make up a molecule are combined into a
+        <term><xref ref="term-chemical-formula" text="custom">chemical formula</xref></term>
+        that indicates its type,
+        with numerical subscripts that correspond to the number of atoms of the same type found in the molecule.
+        For example, a dihydrogen molecule (also called molecular hydrogen) is made of two chemically bonded hydrogen atoms,
+        and so its chemical formula is <m>\ce{H2}</m>.
+        An ozone molecule is made of three chemically bonded oxygen atoms,
+        and so its chemical formula is <m>\ce{O3}</m>.
+        While dihydrogen and ozone are two examples of
+        <term><xref ref="term-homonuclear-molecule" text="custom">homonuclear molecules</xref></term>
+        that consist of bonded atoms of the same type,
+        molecules can be <term><xref ref="term-heteronuclear-molecule" text="custom">heteronuclear</xref></term>.
+        For example,
+        a water molecule is made of two hydrogen atoms chemically bonded with an oxygen atom,
+        and so its chemical formula is <m>\ce{H2O}</m>.
+        A white sugar molecule,
+        called sucrose,
+        is made of 12 carbon atoms,
+        22 hydrogen atoms,
+        and 11 oxygen atoms bonded together,
+        and so its chemical formula is <m>\ce{C12H22O11}</m>.
+    </p>
+
 </section>

@@ -109,6 +109,13 @@
         Commonly called an element; a substance made entirely of atoms with the same atomic number.
       </p>
     </gi>
+    <gi xml:id="term-chemical-formula">
+      <title>chemical formula</title>
+      <p>
+        Abbreviation formed from the atomic symbols of the atoms that comprise a molecule
+        and subscripts that indicate how many of each atom constitute the molecule.
+      </p>
+    </gi>
     <gi xml:id="term-chemistry">
       <title>chemistry</title>
       <p>
@@ -151,6 +158,18 @@
         The attractive force due to a physical body's mass that pulls other physical bodies toward its center.
       </p>
     </gi>
+    <gi xml:id="term-heteronuclear-molecule">
+      <title>heteronuclear molecule</title>
+      <p>
+        Molecule consisting of atoms of two or more types.
+      </p>
+    </gi>
+    <gi xml:id="term-homonuclear-molecule">
+      <title>homonuclear molecule</title>
+      <p>
+        Also called an elemental molecule; molecule consisting of atoms of the same type.
+      </p>
+    </gi>
     <gi xml:id="term-hygrometer">
       <title>hygrometer</title>
       <p>
@@ -185,6 +204,12 @@
       <title>model</title>
       <p>
         A simplified representation of an object, person, system, process, or other aspect of reality that assists with understanding and prediction of the real counterpart.
+      </p>
+    </gi>
+    <gi xml:id="term-molecule">
+      <title>molecule</title>
+      <p>
+        Two or more bonded atoms.
       </p>
     </gi>
     <gi xml:id="term-neutron">
