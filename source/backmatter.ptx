@@ -152,6 +152,12 @@
         A negatively-charged subatomic particle.
       </p>
     </gi>
+    <gi xml:id="term-gas">
+      <title>gas</title>
+      <p>
+        State of matter characterized by freely moving particles.
+      </p>
+    </gi>
     <gi xml:id="term-gravitational-force">
       <title>gravitational force</title>
       <p>
@@ -176,6 +182,13 @@
         An instrument that measures humidity.
       </p>
     </gi>
+    <gi xml:id="term-interparticle-attraction">
+      <title>interparticle attraction</title>
+      <p>
+        Attractive force between two constituent particles,
+        which could be atoms or molecules..
+      </p>
+    </gi>
     <gi xml:id="term-karman-line">
       <title>Kármán line</title>
       <p>
@@ -186,6 +199,12 @@
       <title>limb</title>
       <p>
         The edge of an atmosphere as viewed from outer space at an angle roughly perpendicular to the surface of the celestial body the atmosphere surrounds.
+      </p>
+    </gi>
+    <gi xml:id="term-liquid">
+      <title>liquid</title>
+      <p>
+        State of matter characterized by particles that move somewhat freely relative to each other.
       </p>
     </gi>
     <gi xml:id="term-matter">
@@ -260,10 +279,22 @@
         The climate of a contiguous area with similar geographic characteristics.
       </p>
     </gi>
+    <gi xml:id="term-solid">
+      <title>solid</title>
+      <p>
+        State of matter characterized by rigidly arranged particles.
+      </p>
+    </gi>
     <gi xml:id="term-standard-atmosphere">
       <title>standard atmosphere</title>
       <p>
         A representative vertical distributions of atmospheric composition, temperature, pressure, and density.
+      </p>
+    </gi>
+    <gi xml:id="term-state">
+      <title>state</title>
+      <p>
+        Manner in which the particles composing matter are arranged relative to each other.
       </p>
     </gi>
     <gi xml:id="term-terrestrial">

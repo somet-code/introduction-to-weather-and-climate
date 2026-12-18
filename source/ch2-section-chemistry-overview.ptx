@@ -261,4 +261,108 @@
         and so its chemical formula is <m>\ce{C12H22O11}</m>.
     </p>
 
+    <p>
+        Matter is made of numerous atoms that,
+        in many cases,
+        are bonded together as molecules.
+        The arrangements these particles take on relative to each other
+        due to attractive forces between them called
+        <term><xref ref="term-interparticle-attraction" text="custom">interparticle attractions</xref></term>
+        cause matter to exist in several states,
+        including<mdash>but not limited to!</mdash><term><xref ref="term-solid" text="custom">solid</xref></term>,
+        <term><xref ref="term-liquid" text="custom">liquid</xref></term>,
+        and <term><xref ref="term-gas" text="custom">gas</xref></term>
+        (<xref ref="ch2-matter-state-figure" text="type-global" />).
+        These states are differentiated by the strength of the attractive forces between the particles making up matter
+        relative to the speed at which those particles move.
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    The attractive forces between the particles of gases are overcome by their fast speed,
+                    which enables gas particles to move about freely.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The attractive forces between the slow-moving particles of solids dominate and cause particles to align rigidly,
+                    with little movement.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Although the particles of liquids move quickly,
+                    the attractive forces between them are sufficient to give coherency to a volume of fluid.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        As a result,
+        gas particles are able to redistribute and eventually fill any container in which they are placed,
+        but this is not true of liquids and solids,
+        as <xref ref="ch2-matter-state-figure" text="type-global" /> below visualizes.
+        You can visit the sources for <xref ref="ch2-matter-state-figure-solid" text="type-global" />,
+        <xref ref="ch2-matter-state-figure-liquid" text="type-global" />,
+        and <xref ref="ch2-matter-state-figure-gas" text="type-global" />
+        to view animations
+        of how varying strengths of interparticle forces
+        and speeds of particles
+        impact particle arrangements and movements in different states of matter.
+    </p>
+
+    <figure xml:id="ch2-matter-state-figure">
+        <caption>
+            Arrangements of particles making up a solid
+            (<xref ref="ch2-matter-state-figure-solid" text="custom">a</xref>),
+            a liquid
+            (<xref ref="ch2-matter-state-figure-liquid" text="custom">b</xref>),
+            and a gas
+            (<xref ref="ch2-matter-state-figure-gas" text="custom">c</xref>).
+            Blue spheres represent constituent particles. 
+            articles are closely arranged and rigidly bonded in a solid,
+            more flexibly arranged and bonded in a liquid,
+            and very flexibly arranged and bonded in a gas.
+            See <xref ref="ch2-matter-state-figure-solid-source" text="type-local">Figure sources</xref>,
+            <xref ref="ch2-matter-state-figure-liquid-source" text="type-local">Figure sources</xref>,
+            and <xref ref="ch2-matter-state-figure-gas-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <sidebyside>
+            <figure xml:id="ch2-matter-state-figure-solid">
+                <caption/>
+                <image source="images/ch2_fig11_solid.gif">
+                    <shortdescription>
+                        Blue spheres representing particles in a structured, closely bonded arrangement characteristic of a solid.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch2-matter-state-figure-liquid">
+                <caption/>
+                <image source="images/ch2_fig11_liquid.gif">
+                    <shortdescription>
+                        Blue spheres representing particles in a fluid arrangement characteristic of a liquid.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch2-matter-state-figure-gas">
+                <caption/>
+                <image source="images/ch2_fig11_gas.gif">
+                    <shortdescription>
+                        Blue spheres representing particles moving freely and far apart from each other, as is characteristic of a gas.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        Now that we have established fundamental chemistry vocabulary,
+        let's explore Earth's atmosphere's composition.
+        Since most of Earth's atmosphere is composed of gases,
+        we will begin there.
+    </p>
+
 </section>
