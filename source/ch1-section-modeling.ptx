@@ -52,13 +52,17 @@
             <figure xml:id="ch1-model-figure-a">
                 <caption/>
                 <image source="images/ch1_fig2a_globe_model.png">
-                    <shortdescription>A desktop globe.</shortdescription>
+                    <shortdescription>
+                        A desktop globe.
+                    </shortdescription>
                 </image>
             </figure>
             <figure xml:id="ch1-model-figure-b">
                 <caption/>
                 <image source="images/ch1_fig2b_globe.png">
-                    <shortdescription>The half of Earth centered over the Pacific Ocean.</shortdescription>
+                    <shortdescription>
+                        The half of Earth centered over the Pacific Ocean.
+                    </shortdescription>
                 </image>
             </figure>
         </sidebyside>
@@ -86,7 +90,9 @@
             See <xref ref="ch1-computer-code-figure-source" text="type-local">Figure sources</xref>.
         </caption>
         <image source="images/ch1_fig3_computer_code.jpg" width="80%">
-            <shortdescription>Computer code.</shortdescription>
+            <shortdescription>
+                Computer code.
+            </shortdescription>
         </image>
     </figure>
 
@@ -141,7 +147,6 @@
                 </p>
             </statement>
         </exercise>
-        
     </exercises>
 
 </section>

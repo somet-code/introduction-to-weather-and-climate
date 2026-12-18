@@ -8,7 +8,7 @@
     with some small liquid and solid particles distributed throughout the empty space between gas particles,
     that is loosely held around a <term><xref ref="term-celestial-body" text="custom">celestial body</xref></term> like a planet
     by the body's <term><xref ref="term-gravitational-force" text="custom">gravitational force</xref></term>
-    (<xref ref="ch1-atmosphere-figure " text="type-global"/>).
+    (<xref ref="ch1-atmosphere-figure " text="type-global" />).
     A celestial body's atmosphere extends from its surface to some indefinite height above the surface,
     with its particles becoming spaced farther and farther apart from each other with increasing distance from the body's surface.
   </p>
@@ -26,7 +26,9 @@
       See <xref ref="ch1-atmosphere-figure-source" text="type-local">Figure sources</xref>.
     </caption>
     <image source="images/ch1_fig1_atmosphere.jpg" width="80%">
-      <shortdescription>Horizontally-oriented layers stacked vertically in Earth's limb with Earth's moon in the background.</shortdescription>
+      <shortdescription>
+        Horizontally-oriented layers stacked vertically in Earth's limb with Earth's moon in the background.
+      </shortdescription>
     </image>
   </figure>
 
