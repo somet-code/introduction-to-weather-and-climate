@@ -86,7 +86,7 @@
         The altitude of 100 km above Earth's mean sea level (MSL) is called the <term><xref ref="term-karman-line" text="custom">Kármán line</xref></term>,
         and so the Kármán line generally is accepted the lower boundary of outer space, or the "edge of outer space."
         <term><xref ref="term-aurora" text="custom">Auroras</xref></term><mdash />the aurora borealis ("northern lights") of the Northern Hemisphere and the aurora australis ("southern lights") of the Southern Hemisphere<mdash />are formed mainly above the Kármán line as charged gases high in the atmosphere are excited within this blend of atmosphere and outer space by solar emissions.
-        Both airglow and the aurora borealis are visible in Fig. 4 below.
+        Both airglow and the aurora borealis are visible in <xref ref="ch2-aurora-airglow-figure" text="type-global" /> below.
     </p>
     <figure xml:id="ch2-aurora-airglow-figure">
         <caption>
