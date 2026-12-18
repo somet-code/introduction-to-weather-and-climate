@@ -61,6 +61,24 @@
         The scientific study of the chemistry and physics of atmospheres.
       </p>
     </gi>
+    <gi xml:id="term-atom">
+      <title>atom</title>
+      <p>
+        The smallest unit of matter.
+      </p>
+    </gi>
+    <gi xml:id="term-atomic-number">
+      <title>atomic number</title>
+      <p>
+        The number of protons bound within the nucleus of an atom.
+      </p>
+    </gi>
+    <gi xml:id="term-atomic-symbol">
+      <title>atomic symbol</title>
+      <p>
+        One- or two-letter abbreviation representing a chemical element.
+      </p>
+    </gi>
     <gi xml:id="term-aurora">
       <title>aurora</title>
       <p>
@@ -83,6 +101,18 @@
       <title>celestial body</title>
       <p>
         A coherent collection of matter located in outer space.
+      </p>
+    </gi>
+    <gi xml:id="term-chemical-element">
+      <title>chemical element</title>
+      <p>
+        Commonly called an element; a substance made entirely of atoms with the same atomic number.
+      </p>
+    </gi>
+    <gi xml:id="term-chemistry">
+      <title>chemistry</title>
+      <p>
+        The study of matter.
       </p>
     </gi>
     <gi xml:id="term-climate">
@@ -109,6 +139,12 @@
         A model that abstracts its real-life counterpart, which may not have corporeal form.
       </p>
     </gi>
+    <gi xml:id="term-electron">
+      <title>electron</title>
+      <p>
+        A negatively-charged subatomic particle.
+      </p>
+    </gi>
     <gi xml:id="term-gravitational-force">
       <title>gravitational force</title>
       <p>
@@ -133,6 +169,12 @@
         The edge of an atmosphere as viewed from outer space at an angle roughly perpendicular to the surface of the celestial body the atmosphere surrounds.
       </p>
     </gi>
+    <gi xml:id="term-matter">
+      <title>matter</title>
+      <p>
+        Any substance with both mass and volume.
+      </p>
+    </gi>
     <gi xml:id="term-meteorology">
       <title>meteorology</title>
       <p>
@@ -143,6 +185,18 @@
       <title>model</title>
       <p>
         A simplified representation of an object, person, system, process, or other aspect of reality that assists with understanding and prediction of the real counterpart.
+      </p>
+    </gi>
+    <gi xml:id="term-neutron">
+      <title>neutron</title>
+      <p>
+        An uncharged subatomic particle.
+      </p>
+    </gi>
+    <gi xml:id="term-nucleus">
+      <title>nucleus</title>
+      <p>
+        Central portion of an atom formed from bonded protons and neutrons.
       </p>
     </gi>
     <gi xml:id="term-outer-space">
@@ -167,6 +221,12 @@
       <title>professional society</title>
       <p>
         An organization that promotes the work, interests, and advancements of a particular profession.
+      </p>
+    </gi>
+    <gi xml:id="term-proton">
+      <title>proton</title>
+      <p>
+        A positively-charged subatomic particle.
       </p>
     </gi>
     <gi xml:id="term-regional-climate">

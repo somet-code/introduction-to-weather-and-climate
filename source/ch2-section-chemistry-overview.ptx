@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch2-section-chemistry-overview" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Overview of relevant chemistry concepts</title>
+
+    <p>
+        As we learned in the <xref ref="ch1-section-atmospheric-science-meteorology-climatology" text="custom">Introduction to the Text</xref>,
+        atmospheric science includes study of the chemistry of Earth's atmosphere.
+        Therefore,
+        we must review fundamental chemical concepts that will help us explore Earth's atmosphere's composition.
+    </p>
+
+    <p>
+        <term><xref ref="term-matter" text="custom">Matter</xref></term>
+        is a general scientific term that refers to any substance that has mass and takes up space,
+        and <term><xref ref="term-chemistry" text="custom">chemistry</xref></term> is the study of matter,
+        including:
+    </p>
+    
+    <p>
+        <ul>
+            <li>
+                <p>
+                    what matter is composed of, 
+                </p>
+            </li>
+            <li>
+                <p>
+                    how its constituents are structured relative to each other, and
+                </p>
+            </li>
+            <li>
+                <p>
+                    how reactions transform one type of matter into a different type.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        Matter is made of extremely small particles called atoms,
+        where an <term><xref ref="term-atom" text="custom">atom</xref></term> is the smallest units of matter that can be identified by type.
+        An atom is made of even smaller particles:
+        Positively-charged <term><xref ref="term-proton" text="custom">protons</xref></term>
+        and uncharged <term><xref ref="term-neutron" text="custom">neutrons</xref></term>
+        bind together in a nucleus and are surrounded by a cloud of
+        negatively-charged <term><xref ref="term-electron" text="custom">electrons</xref></term>.
+        A simplified diagram of an atom as a nucleus of bonded protons and neutrons surrounded by a cloud of electrons is shown in
+        <xref ref="ch2-atom-figure" text="type-global" /> below.
+    </p>
+
+    <figure xml:id="ch2-atom-figure">
+        <caption>
+            An atom depicted as a nucleus made of bonded protons (stippled purple spheres)
+            and neutrons (solid orange spheres)
+            surrounded by a cloud of electrons (grade shading).
+        </caption>
+        <image source="images/ch2_fig7_atom.png" width="50%">
+        <shortdescription>
+            Bonded protons and neutrons forming a nucleus and surrounded by a cloud of electrons.
+        </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Types of atoms are differentiated from each other by the number of protons bound within their nuclei.
+        The number of protons bound within the nucleus of an atom corresponds to its
+        <term><xref ref="term-atomic-number" text="custom">atomic number</xref></term>.
+    </p>
+
+    <p>
+        Atomic number is used to define <term><xref ref="term-chemical-element" text="custom">chemical elements</xref></term>,
+        commonly simply called elements,
+        which are substances made entirely of atoms with the same atomic number and therefore the same type.
+        The periodic table,
+        shown in <xref ref="ch2-periodic-table-figure" text="type-global" /> below,
+        organizes known elements by increasing atomic number,
+        starting with hydrogen (atomic number: 1, atomic symbol: H)
+        and ending with oganesson (atomic number: 118, atomic symbol: Og).
+    </p>
+
+    <figure xml:id="ch2-periodic-table-figure">
+        <caption>
+            The periodic table of chemical elements,
+            with each element summarized in an individual cell.
+            For a given element,
+            its atomic number is listed at the top of the cell;
+            its atomic symbol is listed in large bold font in the center of the cell;
+            its full name is listed in small regular font in the center of the cell;
+            and its atomic mass is listed at the bottom of the cell.
+            Parentheses around an atomic mass indicate it is an estimate because the element is unstable.
+            Roman numerals written above the table organize columns of elements in groups.
+            See <xref ref="ch2-periodic-table-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig8_periodic_table.png" width="100%">
+        <shortdescription>
+            Periodic table of elements, with element information separated into cells.
+        </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Notice each element in <xref ref="ch2-periodic-table-figure" text="type-global" />
+        has a corresponding <term><xref ref="term-atomic-symbol" text="custom">atomic symbol</xref></term>:
+        For example,
+        hydrogen's atomic symbol is H and oganesson's atomic symbol is Og.
+        Atomic symbols consist of one or two letters that frequently mimic the name of their corresponding element,
+        and the first letter is capitalized.
+        We frequently will refer to elements by their atomic symbols,
+        which you can reference to the periodic table.
+        If you prefer,
+        feel free to use an interactive periodic table rather than the static periodic table given in
+        <xref ref="ch2-periodic-table-figure" text="type-global" />,
+        such as <url href="https://pubchem.ncbi.nlm.nih.gov/periodic-table/" text="custom">PubChem's interactive periodic table</url>.
+    </p>
+
+</section>
