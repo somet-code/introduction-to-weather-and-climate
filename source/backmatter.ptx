@@ -152,6 +152,13 @@
         A negatively-charged subatomic particle.
       </p>
     </gi>
+    <gi xml:id="term-fractional-concentration">
+      <title>fractional concentration</title>
+      <p>
+        Ratio of the number of particles of a gas of interest in a volume of gas mixture
+        to the total number of all types of gas particles in the same volume.
+      </p>
+    </gi>
     <gi xml:id="term-gas">
       <title>gas</title>
       <p>
@@ -205,6 +212,12 @@
       <title>liquid</title>
       <p>
         State of matter characterized by particles that move somewhat freely relative to each other.
+      </p>
+    </gi>
+    <gi xml:id="term-lower-atmosphere">
+      <title>lower atmosphere</title>
+      <p>
+        The relatively shallow portion of Earth's atmosphere below about 100 km above the mean sea level.
       </p>
     </gi>
     <gi xml:id="term-matter">

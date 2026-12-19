@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-composition-subsection-measurement" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Measuring constituent gases using fractional concentration</title>
+
+    <p>
+        We quantify the portion of Earth's atmospheric mixture that a gas of interest makes up using fractional concentration.
+        <term><xref ref="term-fractional-concentration" text="custom">Fractional concentration</xref></term>
+        gives the ratio of the number of particles of a gas of interest in a volume of gas mixture
+        to the total number of all types of gas particles in the same volume,
+        as given by the equation
+    </p>
+
+    <p>
+        <md xml:id="ch2-fractional-concentration-eqn-basic">
+            c_i = \frac{n_i}{N}
+        </md>
+    </p>
+
+    <p>
+        where <m>c_i</m> is the fractional concentration of the <m>i</m>th constituent gas in a volume of gas mixture,
+        <m>n_i</m> is the number of particles of the <m>i</m>th constituent gas in the same volume,
+        and <m>N</m> is the total number of all gas particles in the same volume.
+        This formula produces the fractional concentration as a unitless decimal.
+    </p>
+
+    <p>
+        The fractional concentrations of individual gases that comprise Earth's atmosphere
+        typically are expressed as percentages rather than decimals.
+        We multiply a given fractional concentration by 100
+        to convert it from decimal representation to the corresponding percentage:
+    </p>
+
+    <p>
+        <md xml:id="ch2-fractional-concentration-eqn-percent">
+            c_i \times 100 = \frac{n_i}{N} \times 100
+        </md>
+    </p>
+
+    <p>
+        For example, if we have a gas mixture of composed of 1200 particles,
+        and 150 of those particles are of a particular gas type of interest,
+        the fractional concentration <m>c</m> of the gas of interest expressed as a decimal is
+    </p>
+
+    <p>
+        <md>
+            c = \frac{150}{1200} = 0.125
+        </md>
+    </p>
+
+    <p>
+        and expressed as a percentage is
+    </p>
+
+    <p>
+        <md>
+            c \times 100 = \frac{150}{1200} \times 100 = 12.5
+        </md>
+    </p>
+
+    <p>
+        So the fractional concentration of the gas of interest in the mixture is 0.125, which is equivalent to 12.5%,
+        which means the gas of interest accounts for 12.5% of the particles in the mixture.
+    </p>
+
+    <p>
+        Note from this example
+        that we can multiply the decimal representation of a fractional concentration by 100
+        and attach the percent sign to the result
+        to produce its equivalent percentage representation:
+        <m>0.125 \times 100 = 12.5</m>, so 0.125 is equivalent to 12.5%.
+        Likewise,
+        note from this example
+        that we can remove the percent sign from the percentage representation of a fractional concentration
+        and divide it by 100 to produce its equivalent decimal representation:
+        <m>12.5 ÷ 100 = 0.125</m>.
+    </p>
+
+    <p>
+        Fractional concentration<mdash>whether expressed as a decimal or a percentage</mdash>can be used to give
+        the portion of air that is comprised of a certain gas.
+        Constituent gases in Earth's
+        <term><xref ref="term-lower-atmosphere" text="custom">lower atmosphere</xref></term>
+        typically are partitioned into permanent gases and variable gases
+        and presented with their representative fractional concentrations,
+        as discussed in the next subsections.
+    </p>
+    
+</subsection>
