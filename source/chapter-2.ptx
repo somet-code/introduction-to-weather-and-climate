@@ -54,7 +54,7 @@
   <xi:include href="ch2-section-general-overview-atmosphere.ptx" />
   <xi:include href="ch2-section-general-overview-atmosphere-composition.ptx" />
   <xi:include href="ch2-section-chemistry-overview.ptx" />
-  <xi:include href="ch2-section-figure-sources.ptx" />
   <xi:include href="ch2-section-lower-atmosphere-composition.ptx" />
+  <xi:include href="ch2-section-figure-sources.ptx" />
 
 </chapter>
