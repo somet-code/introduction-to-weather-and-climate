@@ -55,6 +55,13 @@
         A mixture of gases and other particles surrounding a celestial body that are held around the body by the body's gravitational force.
       </p>
     </gi>
+    <gi xml:id="term-atmospheric-lifetime">
+      <title>atmospheric lifetime</title>
+      <p>
+        The average amount of time an atom or molecule of a gas remains in the atmosphere
+        before it is transformed into another substance or removed from the atmosphere by a sink.
+      </p>
+    </gi>
     <gi xml:id="term-atmospheric-science">
       <title>atmospheric science</title>
       <p>

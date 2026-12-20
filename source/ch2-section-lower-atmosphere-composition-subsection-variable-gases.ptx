@@ -115,7 +115,7 @@
             (which is equivalent to fractional concentration),
             expressed in parts per million by volume (ppm),
             centered on the middle of each month,
-            given from March 1958 through November 2026,
+            given from March 1958 through September 2026,
             inclusive.
             The jagged shape of the red curve is caused by the seasonal cycle of carbon dioxide,
             which is lowest at the peak of the Northern Hemisphere growing season
@@ -143,6 +143,181 @@
         is a common alternative way to express fractional concentration for gases that occupy very small portions of Earth's atmosphere.
         To reconcile <xref ref="ch2-carbon-dioxide-figure" text="type-global" />
         and <xref ref="ch2-variable-gases-table" text="type-global" />,we must convert between parts per million and percent.
+    </p>
+
+    <p>
+        To bring intuition to this alternative measure of fractional concentration,
+        imagine you live in a city of one million people.
+        You are one of the one million people in the city,
+        and so your portion of the population is one in one million,
+        or 1 ppm.
+        Now imagine you go to a school in this city with 1,000 students (including yourself).
+        The students are one thousand of the one million people in the city,
+        and so the students' portion of the population is one thousand in one million,
+        or 1,000 ppm.
+    </p>
+
+    <p>
+        Conveniently,
+        1 ppm = 0.0001%,
+        and likewise 1% = 10,000 ppm.
+        This means converting a numerical value of fractional concentration from parts per million to percent
+        simply requires moving its decimal place to the left four times,
+        and converting a numerical value of fractional concentration from percent to parts per million
+        simply requires moving its decimal place to the right four times.
+        For example,
+        in April 2026,
+        the globally averaged monthly mean fractional concentration of carbon dioxide was 428.68 ppm.
+        We convert this to the equivalent percentage:
+    </p>
+
+    <p>
+        <md xml:id="ch2-co2-ppm-conversion-eqn-global">
+            428.68 \; \text{ppm} \times \frac{0.0001\%}{1 \; \text{ppm}} = 0.042868\%
+        </md>
+    </p>
+
+    <p>
+        As another example,
+        consider the fractional concentration of 0.0314% for carbon dioxide
+        given by the U.S. Standard Atmosphere in <xref ref="ch2-variable-gases-table" text="type-global" />.
+        We convert this to the equivalent number of parts per million:
+    </p>
+
+    <p>
+        <md xml:id="ch2-co2-ppm-conversion-eqn-standard">
+            0.0314\% \times \frac{1 \; \text{ppm}}{0.0001\%} = 314 \; \text{ppm}
+        </md>
+    </p>
+
+    <p>
+        These examples demonstrate
+        how to convert between fractional concentration expressed as a percentage
+        and fractional concentration expressed as parts per million
+        and illustrate how fractional concentration has a larger numerical value when given in parts per million
+        that may be more straightforward to interpret for gases that make up very small portions of Earth's atmosphere.
+        Furthermore,
+        these examples along with <xref ref="ch2-carbon-dioxide-figure" text="type-global" /> above
+        show how the fractional concentration of carbon dioxide given by the U.S. Standard Atmosphere
+        is smaller than recent globally averaged values.
+    </p>
+
+    <p>
+        The fractional concentration of water vapor is not included in <xref ref="ch2-variable-gases-table" text="type-global" />
+        for a couple of reasons:
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    The U.S. Standard Atmosphere provides representative concentrations of gases for perfectly dry air,
+                    where "perfectly dry" means "without any form of water."
+                </p>
+            </li>
+            <li>
+                <p>
+                    Water vapor is the most variable of the variable gases
+                    because the amount of water vapor in the air is controlled strongly by temperature:
+                    Warmer temperatures promote evaporation of liquid water,
+                    which supplies air with more water vapor.
+                    Near MSL,
+                    water vapor can reach fractional concentrations of nearly (but not quite) 0% in very cold, dry polar regions
+                    and up to 4% in very hot, humid tropical ocean and rainforest regions
+                    (<xref ref="ch2-water-vapor-distribution-figure" text="type-global" />).
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <figure xml:id="ch2-water-vapor-distribution-figure">
+        <caption>
+            Reproduction of Fig. 1.19a from Liang and Evans (2016).
+            Representative fractional concentrations of water vapor near Earth's mean sea level for the tropics,
+            the middle latitudes ("mid-latitudes") of the Northern and Southern Hemispheres,
+            and the polar regions north of the Arctic Circle and south of the Antarctic Circle.
+            In the tropics,
+            representative fractional concentrations of water vapor near mean sea level range from 2<ndash />4%.
+            In the middle latitudes,
+            representative fractional concentrations of water vapor near mean sea level range from 1<ndash />3%.
+            In the polar regions,
+            representative fractional concentrations of water vapor near mean sea level range from 0<ndash />1%.
+            See <xref ref="ch2-water-vapor-distribution-figure-source">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig13_water_vapor_distribution.png">
+            <shortdescription>
+                Idealized depiction of Earth
+                with curves of latitude delineating large geographic regions
+                and text giving their names and typical water vapor fractional concentrations near mean sea level.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Variable gases have an outsize impact on weather and climate as well as air quality.
+        We will return to them frequently in this textbook as we explore Earth's weather and climate,
+        and so it is worth spending a bit more time on them now.
+    </p>
+
+    <p>
+        Some variable gases like water vapor,
+        carbon monoxide,
+        ozone,
+        ammonia,
+        sulfur dioxide,
+        nitrogen dioxide,
+        and nitric oxide
+        are especially variable because they have many sources and sinks at Earth's surface and are chemically reactive.
+        This leads to short <term><xref ref="term-atmospheric-lifetime" text="custom">atmospheric lifetimes</xref></term>
+        of several months,
+        weeks,
+        days,
+        or even hours,
+        which means they do not have the chance to become well-mixed throughout the lower atmosphere
+        and instead have locally higher or lower concentrations.
+        For example:
+    </p>
+    <p>
+        <ul>
+            <li>
+                Water vapor is added to the lower atmosphere by evaporation from bodies of liquid water,
+                and it is removed within days by precipitation.
+            </li>
+            <li>
+                Ozone can be added to the lower atmosphere by photochemical reactions involving industrial and plant emissions,
+                and it is removed by deposition and other destructive photochemical reactions.
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        These and other variable gases typically will be most prevalent near and downwind of their sources.
+    </p>
+
+    <p>
+        Other variable gases like carbon dioxide,
+        methane,
+        and nitrous oxide are less variable because they have fewer or slower sinks or are not very chemically reactive,
+        and so they have longer atmospheric lifetimes of years,
+        decades,
+        or even centuries.
+        This means significant portions of these gases can be carried great distances from their sources,
+        without being removed by sinks or chemical reactions,
+        and thereby mix through the lower atmosphere more homogeneously.
+        Consequently,
+        observations taken at "remote" locations
+        like observatories placed on mountains
+        provide a reasonable representation of global average percentages by volume.
+    </p>
+
+    <p>
+        Note that other variable gases exist in Earth's atmosphere besides those listed in
+        <xref ref="ch2-variable-gases-table" text="type-global" />,
+        such as chlorofluorocarbons (CFCs) and hydrochlorofluorocarbons (HCFCs).
+        Although these gases have very low concentrations,
+        they are very important to Earth's climate and air quality.
+        For example, CFCs and HCFCs deplete ozone and contribute to the infamous
+        <url href="https://en.wikipedia.org/wiki/Ozone_depletion#Ozone_hole_and_its_causes">Antarctic ozone hole</url>.
     </p>
 
 </subsection>
