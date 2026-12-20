@@ -42,46 +42,51 @@
             </row>
             <row>
                 <cell>Dinitrogen</cell>
-                <cell>\ce{N2}</cell>
+                <cell><m>\ce{N2}</m></cell>
                 <cell>78.084</cell>
             </row>
             <row>
                 <cell>Dioxygen</cell>
-                <cell>\ce{O2}</cell>
+                <cell><m>\ce{O2}</m></cell>
                 <cell>20.9476</cell>
             </row>
             <row>
                 <cell>Argon</cell>
-                <cell>\ce{Ar}</cell>
+                <cell><m>\ce{Ar}</m></cell>
                 <cell>0.934</cell>
             </row>
             <row>
                 <cell>Neon</cell>
-                <cell>\ce{Ne}</cell>
+                <cell><m>\ce{Ne}</m></cell>
                 <cell>0.001818</cell>
             </row>
             <row>
                 <cell>Helium</cell>
-                <cell>\ce{He}</cell>
+                <cell><m>\ce{He}</m></cell>
                 <cell>0.000524</cell>
             </row>
             <row>
                 <cell>Krypton</cell>
-                <cell>\ce{Kr}</cell>
+                <cell><m>\ce{Kr}</m></cell>
                 <cell>0.000114</cell>
             </row>
             <row>
                 <cell>Dihydrogen</cell>
-                <cell>\ce{H2}</cell>
+                <cell><m>\ce{H2}</m></cell>
                 <cell>0.00005</cell>
             </row>
             <row>
                 <cell>Xenon</cell>
-                <cell>\ce{Xe}</cell>
+                <cell><m>\ce{Xe}</m></cell>
                 <cell>0.0000087</cell>
             </row>
         </tabular>
     </table>
+
+    <p>
+        See <xref ref="ch2-us-standard-atmosphere-source" text="type-local">Figure sources</xref>
+        for the source of <xref ref="ch2-permanent-gases-table" text="type-global" />.
+    </p>
 
     <p>
         Take a deep breath:
