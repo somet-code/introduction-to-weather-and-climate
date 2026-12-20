@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-composition-subsection-permanent-gases" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Permanent gases</title>
+
+    <p>
+        <term><xref ref="term-permanent-gas" text="custom">Permanent gases</xref></term>
+        are so named because their fractional concentrations vary little with time and place
+        in the lower portion of Earth's atmosphere.
+        With the exception of dioxygen (<m>\ce{O2}</m>, also called molecular oxygen),
+        these gases are not chemically reactive,
+        which keeps their concentrations steady.
+        Furthermore,
+        the processes that add dinitrogen (<m>\ce{N2}</m>, also called molecular nitrogen)
+        and dioxygen to the atmosphere (sources)
+        and remove them from the atmosphere (sinks)
+        are often slow and largely in balance,
+        and because of the sheer quantity of these gases,
+        any imbalances take a long time to cause significant changes to their fractional concentrations.
+        Processes that add other gases like argon (<m>\ce{Ar}</m>) and neon (<m>\ce{Ne}</m>),
+        like outgassing and radioactive decay,
+        proceed slowly.
+        Because processes that add and remove these gases remain steady,
+        these gases can become well-mixed through the lower atmosphere by wind as well as by turbulent and molecular diffusion,
+        and therefore their fractional concentrations remain fairly steady over time and space.
+    </p>
+
+    <p>
+        <xref ref="ch2-permanent-gases-table" text="type-global" /> below
+        gives representative fractional concentrations of the most common permanent gases
+        in perfectly dry air at Earth's mean sea level according to the U.S. Standard Atmosphere.
+        These fractional concentrations are fairly representative of real concentrations measured at any time and place in Earth's lower atmosphere.
+    </p>
+
+    <table xml:id="ch2-permanent-gases-table">
+        <title>Permanent gases of Earth's lower atmosphere</title>
+        <tabular halign="center" valign="middle">
+            <row header="yes">
+                <cell>Name</cell>
+                <cell>Atomic symbol or chemical formula</cell>
+                <cell>Fractional concentration (%)</cell>
+            </row>
+            <row>
+                <cell>Dinitrogen</cell>
+                <cell>\ce{N2}</cell>
+                <cell>78.084</cell>
+            </row>
+            <row>
+                <cell>Dioxygen</cell>
+                <cell>\ce{O2}</cell>
+                <cell>20.9476</cell>
+            </row>
+            <row>
+                <cell>Argon</cell>
+                <cell>\ce{Ar}</cell>
+                <cell>0.934</cell>
+            </row>
+            <row>
+                <cell>Neon</cell>
+                <cell>\ce{Ne}</cell>
+                <cell>0.001818</cell>
+            </row>
+            <row>
+                <cell>Helium</cell>
+                <cell>\ce{He}</cell>
+                <cell>0.000524</cell>
+            </row>
+            <row>
+                <cell>Krypton</cell>
+                <cell>\ce{Kr}</cell>
+                <cell>0.000114</cell>
+            </row>
+            <row>
+                <cell>Dihydrogen</cell>
+                <cell>\ce{H2}</cell>
+                <cell>0.00005</cell>
+            </row>
+            <row>
+                <cell>Xenon</cell>
+                <cell>\ce{Xe}</cell>
+                <cell>0.0000087</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        Take a deep breath:
+        <xref ref="ch2-permanent-gases-table" text="type-global" />
+        gives you the composition of the air you just pulled into your lungs.
+        About three-quarters of that breath was dinitrogen
+        and the remaining quarter was mainly dioxygen,
+        with a small amount of argon and even smaller amounts of other gases.
+        In other words,
+        less than a quarter of the air we breathe is made of the dioxygen needed to keep us alive!
+    </p>
+
+</subsection>
