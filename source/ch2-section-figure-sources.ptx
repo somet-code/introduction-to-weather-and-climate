@@ -143,6 +143,28 @@
                     Accessed via <url href="https://commons.wikimedia.org/wiki/File:Gif_-AtomosGas_02.gif" text="custom">Wikimedia Commons</url>.
                 </p>
             </li>
+            <li xml:id="ch2-us-standard-atmosphere-source">
+                <title>U.S. Standard Atmosphere</title>
+                <p>
+                    National Oceanic and Atmospheric Administration,
+                    National Aeronautics and Space Administration,
+                    and United States Air Force.
+                    1976.
+                    <pubtitle>U.S. Standard Atmosphere, 1976</pubtitle>.
+                    U.S. Government Printing Office.
+                    <url href="https://www.ngdc.noaa.gov/stp/space-weather/online-publications/miscellaneous/us-standard-atmosphere-1976/us-standard-atmosphere_st76-1562_noaa.pdf">https://www.ngdc.noaa.gov/stp/space-weather/online-publications/miscellaneous/us-standard-atmosphere-1976/us-standard-atmosphere_st76-1562_noaa.pdf</url>.
+                </p>
+            </li>
+            <li xml:id="ch2-carbon-dioxide-figure-source">
+                <title>Carbon dioxide concentration over time</title>
+                <p>
+                    In the public domain.
+                    Data and image provided by NOAA Global Monitoring Laboratory,
+                    Boulder, Colorado, United States
+                    (<url href="https://gml.noaa.gov">https://gml.noaa.gov</url>)
+                    from <url href="https://gml.noaa.gov/ccgg/trends/global.html" text="custom">globally averaged measurements taken at marine surface sites</url>.
+                </p>
+            </li>
         </ol>
     </p>
 </section>

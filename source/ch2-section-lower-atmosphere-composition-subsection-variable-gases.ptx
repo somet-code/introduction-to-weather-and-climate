@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-composition-subsection-variable-gases" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Variable gases</title>
+    <p>
+        As discussed in the previous subsection,
+        permanent gases make up nearly all the air in Earth's lower atmosphere.
+        But perhaps surprisingly,
+        the variable gases that make up the very small remaining portion have outsize impacts on weather and climate!
+    </p>
+
+    <p>
+        <term><xref ref="term-variable-gas" text="custom">Variable gases</xref></term> are so named
+        because their fractional concentrations vary<mdash />sometimes significantly<mdash />with time and place in Earth's lower atmosphere.
+        This is because,
+        in general,
+        these gases are more chemically reactive than the permanent gases,
+        and their sources and sinks tend to be more localized and not necessarily balanced.
+        Furthermore,
+        because these gases occur in small amounts,
+        imbalances quickly manifest in significant changes to their fractional concentrations.
+    </p>
+
+    <p>
+        While <xref ref="ch2-variable-gases-table" text="type-global" /> below
+        gives fractional concentrations of the most abundant variable gases in perfectly dry air near Earth's surface
+        according to the U.S. Standard Atmosphere,
+        these values should be used with caution
+        since instantaneous concentrations can differ greatly,
+        and these fractional concentrations can change substantially over time.
+        For example,
+        the fractional concentration for carbon dioxide (<m>\ce{CO2}</m>)
+        shown in <xref ref="ch2-variable-gases-table" text="type-global" />
+        has not been representative since before the 1980s,
+        as suggested by <xref ref="ch2-carbon-dioxide-figure" text="type-global" /> below.
+        As another example,
+        in polluted air,
+        the fractional concentration of ozone (<m>\ce{O3}</m>)
+        can reach 0.00001%:
+        100 times larger than the fractional concentration shown in <xref ref="ch2-variable-gases-table" text="type-global" />!
+        In general,
+        variable gases will have higher concentrations in polluted air.
+    </p>
+
+    <table xml:id="ch2-variable-gases-table">
+        <title>Variable gases of Earth's lower atmosphere</title>
+        <tabular halign="center" valign="middle">
+            <row header="yes">
+                <cell>Name</cell>
+                <cell>Chemical formula</cell>
+                <cell>Fractional concentration (%)</cell>
+            </row>
+            <row>
+                <cell>Water vapor</cell>
+                <cell><m>\ce{H2O}</m></cell>
+                <cell>See text</cell>
+            </row>
+            <row>
+                <cell>Carbon dioxide</cell>
+                <cell><m>\ce{CO2}</m></cell>
+                <cell>0.0314</cell>
+            </row>
+            <row>
+                <cell>Methane</cell>
+                <cell><m>\ce{CH4}</m></cell>
+                <cell>0.00015</cell>
+            </row>
+            <row>
+                <cell>Nitrous oxide</cell>
+                <cell><m>\ce{N2O}</m></cell>
+                <cell>0.000027</cell>
+            </row>
+            <row>
+                <cell>Carbon monoxide</cell>
+                <cell><m>\ce{CO}</m></cell>
+                <cell>0.000019</cell>
+            </row>
+            <row>
+                <cell>Ozone</cell>
+                <cell><m>\ce{O3}</m></cell>
+                <cell>0.000004</cell>
+            </row>
+            <row>
+                <cell>Ammonia</cell>
+                <cell><m>\ce{NH3}</m></cell>
+                <cell>0.0000004</cell>
+            </row>
+            <row>
+                <cell>Sulfur dioxide</cell>
+                <cell><m>\ce{SO2}</m></cell>
+                <cell>0.0000001</cell>
+            </row>
+            <row>
+                <cell>Nitrogen dioxide</cell>
+                <cell><m>\ce{NO2}</m></cell>
+                <cell>0.0000001</cell>
+            </row>
+            <row>
+                <cell>Nitric oxide</cell>
+                <cell><m>\ce{NO}</m></cell>
+                <cell>0.00000005</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        See <xref ref="ch2-us-standard-atmosphere-source" text="type-local">Figure sources </xref>
+        for the source of <xref ref="ch2-variable-gases-table" text="type-global" />.
+    </p>
+
+    <figure xml:id="ch2-carbon-dioxide-figure">
+        <caption>
+            The thick red curve made of red markers
+            shows globally averaged monthly mean atmospheric carbon dioxide mole fraction
+            (which is equivalent to fractional concentration),
+            expressed in parts per million by volume (ppm),
+            centered on the middle of each month,
+            given from March 1958 through November 2026,
+            inclusive.
+            The jagged shape of the red curve is caused by the seasonal cycle of carbon dioxide,
+            which is lowest at the peak of the Northern Hemisphere growing season
+            (typically early autumn)
+            and highest near the start of the Northern Hemisphere growing season
+            (typically late spring).
+            The thin black curve shows monthly mean mole fraction with the seasonal cycle removed.
+            See <xref ref="ch2-carbon-dioxide-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig12_global_co2_1126.png">
+            <shortdescription>
+                Graph with a jagged curve and smoother interior curve
+                with year on the horizontal axis
+                and carbon dioxide mole fraction on the vertical axis.
+                Both curves increase exponentially over time.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Note that <xref ref="ch2-carbon-dioxide-figure" text="type-global" />
+        expresses fractional concentration of carbon dioxide in parts per million by volume rather than percent.
+        Parts per million by volume
+        (abbreviated ppm or ppmv)
+        is a common alternative way to express fractional concentration for gases that occupy very small portions of Earth's atmosphere.
+        To reconcile <xref ref="ch2-carbon-dioxide-figure" text="type-global" />
+        and <xref ref="ch2-variable-gases-table" text="type-global" />,we must convert between parts per million and percent.
+    </p>
+
+</subsection>

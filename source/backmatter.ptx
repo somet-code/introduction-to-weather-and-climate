@@ -334,6 +334,12 @@
         A standard atmosphere that depicts idealized annual average middle latitude atmospheric conditions to an altitude of 1000 km.
       </p>
     </gi>
+    <gi xml:id="term-variable-gas">
+      <title>variable gas</title>
+      <p>
+        A gas with fractional concentration that can change significantly with time and/or space.
+      </p>
+    </gi>
     <gi xml:id="term-weather">
       <title>weather</title>
       <p>
