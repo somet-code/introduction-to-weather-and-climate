@@ -31,6 +31,15 @@
         The mixture of gases that make up the large majority of Earth's atmosphere.
       </p>
     </gi>
+    <gi xml:id="term-air-pollutant">
+      <title>air pollutant</title>
+      <p>
+        Also called a pollutant;
+        gas or aerosol that negatively impacts the health of living organisms,
+        damages natural and man-made structures,
+        and/or disrupts beneficial natural processes.
+      </p>
+    </gi>
     <gi xml:id="term-airglow">
       <title>airglow</title>
       <p>
@@ -52,7 +61,8 @@
     <gi xml:id="term-atmosphere">
       <title>atmosphere</title>
       <p>
-        A mixture of gases and other particles surrounding a celestial body that are held around the body by the body's gravitational force.
+        A mixture of gases and other particles surrounding a celestial body
+        that are held around the body by the body's gravitational force.
       </p>
     </gi>
     <gi xml:id="term-atmospheric-lifetime">
@@ -89,7 +99,8 @@
     <gi xml:id="term-aurora">
       <title>aurora</title>
       <p>
-        A luminous phenomenon that forms in an atmosphere's magnetosphere due to interactions between charged gas particles and the solar wind.
+        A luminous phenomenon that forms in an atmosphere's magnetosphere
+        due to interactions between charged gas particles and the solar wind.
       </p>
     </gi>
     <gi xml:id="term-barometer">
@@ -132,7 +143,9 @@
     <gi xml:id="term-climate">
       <title>climate</title>
       <p>
-        A collection of statistical measures based on aggregated short-term atmospheric states considered over a long period of time.
+        A collection of statistical measures
+        based on aggregated short-term atmospheric states
+        considered over a long period of time.
       </p>
     </gi>
     <gi xml:id="term-climatology">
@@ -178,6 +191,13 @@
         The attractive force due to a physical body's mass that pulls other physical bodies toward its center.
       </p>
     </gi>
+    <gi xml:id="term-greenhouse-gas">
+      <title>greenhouse gas</title>
+      <p>
+        A gas that efficiently absorbs and emits infrared radiation,
+        thereby contributing to the atmospheric greenhouse effect.
+      </p>
+    </gi>
     <gi xml:id="term-heteronuclear-molecule">
       <title>heteronuclear molecule</title>
       <p>
@@ -212,7 +232,8 @@
     <gi xml:id="term-limb">
       <title>limb</title>
       <p>
-        The edge of an atmosphere as viewed from outer space at an angle roughly perpendicular to the surface of the celestial body the atmosphere surrounds.
+        The edge of an atmosphere as viewed from outer space at an angle
+        roughly perpendicular to the surface of the celestial body the atmosphere surrounds.
       </p>
     </gi>
     <gi xml:id="term-liquid">
@@ -242,7 +263,12 @@
     <gi xml:id="term-model">
       <title>model</title>
       <p>
-        A simplified representation of an object, person, system, process, or other aspect of reality that assists with understanding and prediction of the real counterpart.
+        A simplified representation of an object,
+        person,
+        system,
+        process,
+        or other aspect of reality
+        that assists with understanding and prediction of the real counterpart.
       </p>
     </gi>
     <gi xml:id="term-molecule">
@@ -333,6 +359,12 @@
       <title>thermometer</title>
       <p>
         An instrument that measures temperature.
+      </p>
+    </gi>
+    <gi xml:id="term-trace-gas">
+      <title>trace gas</title>
+      <p>
+        A gas other than dinitrogen, dioxygen, and argon that makes up a very small portion of Earth's atmosphere.
       </p>
     </gi>
     <gi xml:id="term-us-standard-atmosphere">

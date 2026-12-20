@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-composition-subsection-other-designations" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Other designations</title>
+
+    <p>
+        Gases other than dinitrogen,
+        dioxygen,
+        and argon often are referred to as <term><xref ref="term-trace-gas" text="custom">trace gases</xref></term>
+        since they each make up an extremely small portion<mdash />only a trace!<mdash />of the air.
+        Note that trace gases include some of the permanent gases listed in <xref ref="ch2-permanent-gases-table" text="type-global" />
+        as well as all of the variable gases listed in <xref ref="ch2-variable-gases-table" text="type-global" />.
+        Because trace gases make up such small portions of the air
+        and their fractional concentrations expressed as percentages are quite small,
+        their fractional concentrations often are quantified in parts per million by volume
+        or<mdash />for very rare trace gases<mdash />parts per billion by volume (abbreviated ppb or ppbv),
+        where 1 ppb = 0.0000001% and likewise 1% = 10,000,000 ppb.
+    </p>
+
+    <p>
+        Many of the variable gases listed in <xref ref="ch2-variable-gases-table" text="type-global" />
+        are <term><xref ref="term-greenhouse-gas" text="custom">greenhouse gases</xref></term>.
+        As we will learn in Chapter 4,
+        greenhouse gases efficiently absorb and emit infrared radiation,
+        which is radiation that cannot be seen with human eyes but is sensed as warming upon being absorbed by skin.
+        Through the atmospheric greenhouse effect,
+        these gases warm Earth's surface and atmosphere beyond what sunlight alone can do.
+        Because the atmospheric greenhouse effect significantly impacts weather and climate,
+        we will explore greenhouse gases and their effect in greater detail in Chapter 4.
+    </p>
+
+    <p>
+        Some of the variable gases listed in <xref ref="ch2-variable-gases-table" text="type-global" />
+        are considered <term><xref ref="term-air-pollutant" text="custom">air pollutants</xref></term>
+        because they adversely impact the health of living organisms,
+        water quality,
+        the integrity of structures,
+        visibility,
+        and the balance of natural processes.
+        For example,
+        the United States' <url href="https://www.epa.gov/naaqs">National Ambient Air Quality Standards</url>
+        established under the <url href="https://www.epa.gov/clean-air-act-overview">Clean Air Act</url>
+        place limits on outdoor concentrations of "criteria pollutants":
+        carbon monoxide,
+        airborne lead,
+        nitrogen dioxide,
+        ground-level ozone,
+        and sulfur dioxide
+        as well as particulate matter.
+        A <url href="https://www.epa.gov/clean-air-act-overview/clean-air-act-title-vi-stratospheric-ozone-protection">1990 amendment to the Clean Air Act</url>
+        phased out gases like CFCs and halons
+        that deplete stratospheric ozone and contribute to the ozone hole.
+    </p>
+
+</subsection>
