@@ -127,6 +127,12 @@
         Commonly called an element; a substance made entirely of atoms with the same atomic number.
       </p>
     </gi>
+    <gi xml:id="term-chemical-equation">
+      <title>chemical equation</title>
+      <p>
+        Mathematical representation of a chemical reaction using atomic symbols, chemical formulas, and other notation.
+      </p>
+    </gi>
     <gi xml:id="term-chemical-formula">
       <title>chemical formula</title>
       <p>
@@ -301,10 +307,43 @@
         Also called space; the near-vacuum surrounding Earth and other celestial bodies.
       </p>
     </gi>
+    <gi xml:id="term-ozone-depleting-substance">
+      <title>ozone-depleting substance</title>
+      <p>
+        Substance that reacts chemically with ozone in a manner that converts ozone to other forms,
+        thereby reducing ozone concentration in the atmosphere.
+      </p>
+    </gi>
+    <gi xml:id="term-ozone-depletion">
+      <title>ozone depletion</title>
+      <p>
+        Net destruction of ozone molecules through chemical reactions.
+      </p>
+    </gi>
+    <gi xml:id="term-ozone-layer">
+      <title>ozone layer</title>
+      <p>
+        Naturally occurring layer between about 15<ndash />40 km above Earth's surface where ozone concentration is maximized.
+      </p>
+    </gi>
+    <gi xml:id="term-ozone-oxygen-cycle">
+      <title>ozone-oxygen cycle</title>
+      <p>
+        Also called the Chapman cycle;
+        sequence of chemical reactions occurring naturally in Earth's atmosphere
+        by which dioxygen and ozone are created and destroyed.
+      </p>
+    </gi>
     <gi xml:id="term-permanent-gas">
       <title>permanent gas</title>
       <p>
         A gas with fractional concentration that remains approximately constant in time and space in Earth's lower atmosphere.
+      </p>
+    </gi>
+    <gi xml:id="term-photodissociation">
+      <title>photodissociation</title>
+      <p>
+        Breakdown of a molecule into component parts upon absorption of one or more photons.
       </p>
     </gi>
     <gi xml:id="term-physical-model">

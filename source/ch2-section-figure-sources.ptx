@@ -192,6 +192,24 @@
                     Accessed via <url href="https://commons.wikimedia.org/wiki/File:Nitrogen_Cycle_2.svg">Wikimedia Commons</url>.
                 </p>
             </li>
+            <li xml:id="ch2-smog-figure-source">
+                <title>Smog over Los Angeles</title>
+                <p>
+                    Image by Downtowngal,
+                    licensed under <url href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</url>.
+                    Accessed via <url href="https://commons.wikimedia.org/wiki/File:Century_City_from_Griffith_Park_in_smog.jpg">Wikimedia Commons</url>.
+                </p>
+            </li>
+            <li xml:id="ch2-ozone-profile-figure-source">
+                <title>Ozone and temperature profiles over Boulder, Colorado</title>
+                <p>
+                    In the public domain.
+                    Data and image provided by NOAA Global Monitoring Laboratory,
+                    Boulder, Colorado, United States
+                    (<url href="https://gml.noaa.gov">https://gml.noaa.gov</url>)
+                    from <url href="https://gml.noaa.gov/dv/iadv/graph.php?code=MFS&amp;program=ozwv&amp;type=vp">measurements taken at Boulder, Colorado, USA.</url>
+                </p>
+            </li>
         </ol>
     </p>
 

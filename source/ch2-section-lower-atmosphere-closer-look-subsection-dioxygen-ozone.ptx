@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-closer-look-subsection-dioxygen-ozone" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Dioxygen and ozone</title>
+
+    <p>
+        Dioxygen is perhaps the most well-known gas in Earth's atmosphere
+        because it enables living organisms<mdash />including us!<mdash />to respire.
+        Furthermore,
+        dioxygen is a highly chemically reactive gas that supports combustion
+        and other instances of oxidation like the rusting of metals,
+        the bleaching of stains,
+        and the disinfecting of contaminated surfaces.
+        What might be less well known is that
+        dioxygen and ozone together play significant roles in Earth's weather and climate
+        that extend well beyond simply providing atmospheric mass and scattering sunlight.
+        These two gases continually cycle from one form to the other as they absorb high-energy portions of sunlight,
+        thereby protecting us from a dangerous component of solar radiation.
+    </p>
+
+    <p>
+        Naturally occurring exchanges between dioxygen and ozone in Earth's atmosphere are summarized by the
+        <term><xref ref="term-ozone-oxygen-cycle" text="custom">ozone-oxygen cycle</xref></term>,
+        also called the Chapman cycle
+        in honor of <url href="https://en.wikipedia.org/wiki/Sydney_Chapman_(mathematician)">Sydney Chapman</url>,
+        the mathematician and physicist who worked out the chemical reactions of this cycle.
+    </p>
+
+    <p>
+        In the first steps of the ozone-oxygen cycle,
+        a dioxygen molecule absorbs a photon of high-energy ultraviolet (UV) radiation from the Sun
+        and consequently <term><xref ref="term-photodissociation" text="custom">photodissociates</xref></term>
+        into two oxygen (<m>\ce{O}</m>) atoms.
+        This reaction is given by the <term><xref ref="term-chemical-equation" text="custom">chemical equation</xref></term>.
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-1">
+            \ce{O2} + \text{photon} \rightarrow \ce{2O}
+        </md>
+    </p>
+
+    <p>
+        where "photon" represents the UV photon.
+        Notice the UV photon is no longer present after photodissociation:
+        This is because it is "used up" in the process of photodissociating the dioxygen molecule.
+    </p>
+
+    <p>
+        Next,
+        in the facilitating presence of some other atom or molecule that persists through the chemical reaction and carries away heat,
+        each of the two oxygen atoms bonds with a dioxygen molecule to form an ozone molecule.
+        For an individual oxygen atom,
+        this reaction is given by the chemical equation
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-2">
+            \ce{O} + \ce{O2} + \text{other} \rightarrow \ce{O3} + \text{other}
+        </md>
+    </p>
+
+    <p>
+        Since this reaction happens for each of the two oxygen atoms produced through photodissociation of a single dioxygen molecule,
+        three dioxygen molecules are needed to produce two ozone molecules:
+        one to photodissociate into two oxygen atoms and two to bond with those atoms.
+        Thus,
+        we can summarize the above two steps of ozone creation as the following chemical equation:
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-1-2-summary">
+            \ce{3O2} \rightarrow \ce{2O3}
+        </md>
+    </p>
+
+    <p>
+        Once created,
+        there are two possible outcomes for an ozone molecule.
+        It could absorb a photon of UV radiation from the Sun and photodissociate into a dioxygen molecule and an oxygen atom,
+        as given by the chemical equation
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-3a">
+            \ce{O3} + \text{photon} \rightarrow \ce{O2} + \ce{O}
+        </md>
+    </p>
+
+    <p>
+        Or,
+        if an oxygen atom is available,
+        it can bond with the atom to form two dioxygen molecules,
+        as given by the chemical equation
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-3b">
+            \ce{O3} + \ce{O} \rightarrow \ce{2O2}
+        </md>
+    </p>
+
+    <p>
+        In either case,
+        ozone is converted back to dioxygen.
+        These reactions occur rapidly and continuously,
+        which allows the cycle of ozone creation and removal to continue in a balanced state,
+        with no net change on dioxygen or ozone amounts.
+    </p>
+
+    <p>
+        The ozone-oxygen cycle can remain balanced as described above,
+        or it can be disrupted by the presence of other gases that react with ozone,
+        such as chlorine (<m>\ce{Cl}</m>) and bromine (<m>\ce{Br}</m>).
+        For example,
+        a chlorine atom can react with ozone in a two-step process given by the chemical equations
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-cl-1">
+            \ce{Cl} + \ce{O3} \rightarrow \ce{ClO} + \ce{O2}
+        </md>
+    </p>
+
+    <p>
+        and
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-cl-2">
+            \ce{ClO} + \ce{O3} \rightarrow \ce{Cl} + \ce{2O2}
+        </md>
+    </p>
+
+    <p>
+        The chlorine atom remains at the end of this process,
+        but two ozone molecules are converted into three dioxygen molecules.
+        Thus,
+        we can summarize the above two steps of ozone depletion in the presence of a chlorine atom as:
+    </p>
+
+    <p>
+        <md xml:id="ch2-chapman-cycle-eqn-cl-summary">
+            \ce{2O3} \rightarrow \ce{3O2}
+        </md>
+    </p>
+
+    <p>
+        This and similar chemical reactions are considered external to the ozone-oxygen cycle
+        since they are facilitated by non-oxygen gases like chlorine or bromine.
+        Additionally,
+        since the non-oxygen gases remain at the end of their chemical reactions,
+        they could go on to cause further destructive reactions with other ozone molecules,
+        leading to significant additional ozone depletion.
+        It is reactions like this that have led to ozone depletion,
+        which is infamous for producing the ozone hole over Antarctica.
+    </p>
+
+    <p>
+        Ozone has a unique characteristic:
+        Where it is found in Earth's atmosphere determines if it is helpful or harmful to living organisms!
+        Ozone found at higher altitudes is helpful to life
+        since it absorbs as part of the ozone-oxygen cycle high-energy UV radiation from the Sun
+        that would otherwise lead to adverse health impacts if it reached us and other living organisms at Earth's surface.
+        But ground-level ozone is an air pollutant because it harms plant,
+        animal,
+        and human tissues
+        as well as deteriorates rubbers and plastics.
+        Ground-level ozone is created by photochemical reactions among nitrogen oxides,
+        volatile organic compounds,
+        and UV radiation on calm,
+        warm,
+        sunny days
+        and is a major component of smog
+        (<xref ref="ch2-smog-figure" text="type-global" />).
+    </p>
+
+    <figure xml:id="ch2-smog-figure">
+        <caption>
+            Photograph of smog over Los Angeles, California, United States on a summer day.
+            See <xref ref="ch2-smog-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig15_smog.jpg" width="80%">
+            <shortdescription>
+                View from a hill on a sunny day looking out over a city in the distance dimmed by smog.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        The ozone-oxygen cycle creates a maximum in ozone concentration,
+        called the <term>ozone layer</term>,
+        between about 15<ndash />40 km above Earth's surface,
+        while a smaller maximum sometimes can be found next to the ground,
+        especially on calm,
+        warm,
+        sunny days
+        in or near urban areas.
+        An example of these patterns is shown in <xref ref="ch2-ozone-profile-figure" text="type-global" /> below
+        for Boulder, Colorado.
+    </p>
+
+    <figure xml:id="ch2-ozone-profile-figure">
+        <caption>
+            Vertical profiles of ozone (left panel) in millipascals
+            and temperature (right panel) in degrees Celsius
+            measured by a balloon-borne ozonesonde
+            launched over Boulder, Colorado, United States on 23 July 2024.
+            Red jagged curves that do not extend to the top of the chart are measurements,
+            black smooth curves that extends to the top of the chart are 1991<ndash />2012 median values,
+            dark gray shading that extends to the top of the chart shows the middle 30<ndash />70% of 1991<ndash />2012 data,
+            and light gray shading that extends to the top of the chart shows the middle 10<ndash />90% of 1991<ndash />2012 data.
+            Total column ozone is given in red text in the left panel in Dobson units.
+            Ozone reaches a maximum value around 25 km above Earth's mean sea level,
+            with a smaller maximum at ground level.
+            See <xref ref="ch2-ozone-profile-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig16_ozone_profile.png" width="80%">
+            <shortdescription>
+                Concurrent vertical profiles of ozone (left panel) and temperature (right panel)
+                showing a stratospheric peak in ozone,
+                a smaller ground-level maximum in ozone,
+                and warming temperature through the stratosphere.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Notice in <xref ref="ch2-ozone-profile-figure" text="type-global" />
+        the warming of temperature with increasing height at altitudes that correspond to the ozone layer:
+        This is due to absorption of high-energy UV radiation by dioxygen and ozone via the ozone-oxygen cycle!
+        We will come back to this temperature pattern in Chapter 5 when we discuss the vertical structure of Earth's atmosphere.
+    </p>
+
+    <exercises>
+        <exercise>
+            <title>Ozone-depleting substances</title>
+            <statement>
+                <p>
+                    Perform an Internet search to find the name or chemical formula of an ozone-depleting substance.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+</subsection>
