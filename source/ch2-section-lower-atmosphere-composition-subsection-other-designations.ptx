@@ -6,10 +6,12 @@
     <p>
         Gases other than dinitrogen,
         dioxygen,
-        and argon often are referred to as <term><xref ref="term-trace-gas" text="custom">trace gases</xref></term>
+        argon,
+        and water vapor
+        often are referred to as <term><xref ref="term-trace-gas" text="custom">trace gases</xref></term>
         since they each make up an extremely small portion<mdash />only a trace!<mdash />of the air.
         Note that trace gases include some of the permanent gases listed in <xref ref="ch2-permanent-gases-table" text="type-global" />
-        as well as all of the variable gases listed in <xref ref="ch2-variable-gases-table" text="type-global" />.
+        as well as most of the variable gases listed in <xref ref="ch2-variable-gases-table" text="type-global" />.
         Because trace gases make up such small portions of the air
         and their fractional concentrations expressed as percentages are quite small,
         their fractional concentrations often are quantified in parts per million by volume
