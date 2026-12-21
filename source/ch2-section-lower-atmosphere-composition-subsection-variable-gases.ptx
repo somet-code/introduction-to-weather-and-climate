@@ -58,7 +58,7 @@
             <row>
                 <cell>Carbon dioxide</cell>
                 <cell><m>\ce{CO2}</m></cell>
-                <cell>0.0314</cell>
+                <cell>0.0322</cell>
             </row>
             <row>
                 <cell>Methane</cell>
@@ -99,6 +99,11 @@
                 <cell>Nitric oxide</cell>
                 <cell><m>\ce{NO}</m></cell>
                 <cell>0.00000005</cell>
+            </row>
+            <row>
+                <cell>Hydrogen sulfide</cell>
+                <cell><m>\ce{H2S}</m></cell>
+                <cell>0.000000005</cell>
             </row>
         </tabular>
     </table>
@@ -179,14 +184,14 @@
 
     <p>
         As another example,
-        consider the fractional concentration of 0.0314% for carbon dioxide
+        consider the fractional concentration of 0.0322% for carbon dioxide
         given by the U.S. Standard Atmosphere in <xref ref="ch2-variable-gases-table" text="type-global" />.
         We convert this to the equivalent number of parts per million:
     </p>
 
     <p>
         <md xml:id="ch2-co2-ppm-conversion-eqn-standard">
-            0.0314\% \times \frac{1 \; \text{ppm}}{0.0001\%} = 314 \; \text{ppm}
+            0.0322\% \times \frac{1 \; \text{ppm}}{0.0001\%} = 322 \; \text{ppm}
         </md>
     </p>
 
