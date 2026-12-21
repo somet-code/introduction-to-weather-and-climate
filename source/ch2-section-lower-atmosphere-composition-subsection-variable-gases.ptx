@@ -125,7 +125,7 @@
             The thin black curve shows monthly mean mole fraction with the seasonal cycle removed.
             See <xref ref="ch2-carbon-dioxide-figure-source" text="type-local">Figure sources</xref>.
         </caption>
-        <image source="images/ch2_fig12_global_co2_1126.png">
+        <image source="images/ch2_fig12_global_co2_1126.png" width="80%">
             <shortdescription>
                 Graph with a jagged curve and smoother interior curve
                 with year on the horizontal axis
@@ -244,7 +244,7 @@
             representative fractional concentrations of water vapor near mean sea level range from 0<ndash />1%.
             See <xref ref="ch2-water-vapor-distribution-figure-source">Figure sources</xref>.
         </caption>
-        <image source="images/ch2_fig13_water_vapor_distribution.png">
+        <image source="images/ch2_fig13_water_vapor_distribution.png" width="80%">
             <shortdescription>
                 Idealized depiction of Earth
                 with curves of latitude delineating large geographic regions

@@ -42,7 +42,7 @@
             with text and illustrations showing the organisms or processes that accomplish transport.
             See <xref ref="ch2-nitrogen-cycle-figure-source" text="type-local">Figure sources</xref>.
         </caption>
-        <image source="images/ch2_fig14_nitrogen_cycle.png">
+        <image source="images/ch2_fig14_nitrogen_cycle.png" width="80%">
             <shortdescription>
                 Diagram of several components of the nitrogen cycle
                 with arrows giving direction of transport

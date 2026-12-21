@@ -92,7 +92,7 @@
             Roman numerals written above the table organize columns of elements in groups.
             See <xref ref="ch2-periodic-table-figure-source" text="type-local">Figure sources</xref>.
         </caption>
-        <image source="images/ch2_fig8_periodic_table.png" width="100%">
+        <image source="images/ch2_fig8_periodic_table.png" width="80%">
         <shortdescription>
             Periodic table of elements, with element information separated into cells.
         </shortdescription>
