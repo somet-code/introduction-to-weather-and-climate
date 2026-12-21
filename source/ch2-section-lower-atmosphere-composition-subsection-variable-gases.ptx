@@ -23,7 +23,7 @@
 
     <p>
         While <xref ref="ch2-variable-gases-table" text="type-global" /> below
-        gives fractional concentrations of the most abundant variable gases in perfectly dry air near Earth's surface
+        gives fractional concentrations by volume of the most abundant variable gases in perfectly dry air near Earth's surface
         according to the U.S. Standard Atmosphere,
         these values should be used with caution
         since instantaneous concentrations can differ greatly,
@@ -116,9 +116,8 @@
     <figure xml:id="ch2-carbon-dioxide-figure">
         <caption>
             The thick red curve made of red markers
-            shows globally averaged monthly mean atmospheric carbon dioxide mole fraction
-            (which is equivalent to fractional concentration),
-            expressed in parts per million by volume (ppm),
+            shows globally averaged monthly mean atmospheric carbon dioxide mole fraction,
+            expressed in parts per million (ppm),
             centered on the middle of each month,
             given from March 1958 through September 2026,
             inclusive.
@@ -142,9 +141,9 @@
 
     <p>
         Note that <xref ref="ch2-carbon-dioxide-figure" text="type-global" />
-        expresses fractional concentration of carbon dioxide in parts per million by volume rather than percent.
-        Parts per million by volume
-        (abbreviated ppm or ppmv)
+        expresses fractional concentration of carbon dioxide in parts per million rather than percent.
+        Parts per million
+        (abbreviated ppm)
         is a common alternative way to express fractional concentration for gases that occupy very small portions of Earth's atmosphere.
         To reconcile <xref ref="ch2-carbon-dioxide-figure" text="type-global" />
         and <xref ref="ch2-variable-gases-table" text="type-global" />,we must convert between parts per million and percent.
