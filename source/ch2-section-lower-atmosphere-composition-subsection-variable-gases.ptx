@@ -109,6 +109,10 @@
     </table>
 
     <p>
+        Note that fractional volume concentrations are nearly identical to fractional concentrations in Earth's lower atmosphere.
+    </p>
+
+    <p>
         See <xref ref="ch2-us-standard-atmosphere-source" text="type-local">Figure sources </xref>
         for the source of <xref ref="ch2-variable-gases-table" text="type-global" />.
     </p>
@@ -116,7 +120,8 @@
     <figure xml:id="ch2-carbon-dioxide-figure">
         <caption>
             The thick red curve made of red markers
-            shows globally averaged monthly mean atmospheric carbon dioxide mole fraction,
+            shows globally averaged monthly mean atmostpheric carbon dioxide mole fraction
+            (which is equivalent to fractional concentration as defined in this tex),
             expressed in parts per million (ppm),
             centered on the middle of each month,
             given from March 1958 through September 2026,
