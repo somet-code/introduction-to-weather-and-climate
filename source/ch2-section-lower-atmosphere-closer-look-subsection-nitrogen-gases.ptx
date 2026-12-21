@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-closer-look-subsection-nitrogen-gases" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Nitrogen gases</title>
+
+    <p>
+        As the most abundant constituent of Earth's atmosphere,
+        dinitrogen produces most of the atmosphere's mass and scatters a large portion of sunlight.
+        The former is responsible for atmospheric pressure,
+        which we will learn about later in Chapter 2,
+        and the latter creates blue and red colors in the daytime sky,
+        which we will learn about later in Chapter 4.
+    </p>
+
+    <p>
+        Since atmospheric pressure and colors in the sky always are present,
+        and because dinitrogen does not absorb much sunlight in Earth's lower atmosphere
+        and does not condense under natural conditions,
+        we might tend to ignore dinitrogen in favor of other gases that play more striking roles in Earth's weather and climate.
+        But we should acknowledge before moving on that the vast amount dinitrogen in Earth's atmosphere plays another big role:
+        Plants need nitrogen to grow,
+        and atmospheric dinitrogen is the largest source of nitrogen!
+    </p>
+
+    <p>
+        While dinitrogen cannot be used directly by plants,
+        lightning and bacteria convert it to forms plants can take up through their roots,
+        including ammonia.
+        Bacteria ultimately return dinitrogen to the atmosphere through respiration,
+        completing the <term><xref ref="term-nitrogen-cycle" text="custom">nitrogen cycle</xref></term>.
+        Several components of the nitrogen cycle are visualized in Fig. 14 below.
+        While we will not focus on the nitrogen cycle in this textbook,
+        it is worth noticing in Fig. 14 that dinitrogen taken from the atmosphere powers many different types of living organisms
+        as it transforms to and from a variety of nitrogen-based compounds.
+    </p>
+
+    <figure xml:id="ch2-nitrogen-cycle-figure">
+        <caption>
+            Simplified diagram of several significant components of the nitrogen cycle.
+            White boxes with text give reservoirs of nitrogen with chemical formulas for the form nitrogen is in.
+            Red arrows show the direction of transport of nitrogen to different reservoirs,
+            with text and illustrations showing the organisms or processes that accomplish transport.
+            See <xref ref="ch2-nitrogen-cycle-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig14_nitrogen_cycle.png">
+            <shortdescription>
+                Diagram of several components of the nitrogen cycle
+                with arrows giving direction of transport
+                and text giving forms of nitrogen.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Nitrous oxide<mdash />which is the "laughing gas" used in dental procedures<mdash />and
+        nitrogen oxides that include nitric oxide and nitrogen dioxide
+        are produced by microorganisms,
+        lightning,
+        and forest fires
+        as part of the natural nitrogen cycle
+        as well as through various agricultural and industrial practices,
+        combustion of fossil fuels and biomass,
+        and wastewater treatment.
+        These nitrogen-based gases have a variety of additional impacts on Earth's weather and climate.
+        For example,
+        nitrous oxide is a greenhouse gas that warms the air by absorbing Earth's outgoing radiation well,
+        and it is an ozone-depleting substance.
+        Nitrogen oxides can dissolve in water to form acid rain,
+        undergo reactions to produce particulate matter that reduces visibility and causes respiratory problems when inhaled,
+        and both produce and destroy ozone.
+    </p>
+
+</subsection>

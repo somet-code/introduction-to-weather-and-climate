@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch2-section-lower-atmosphere-closer-look" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>A closer look at the constituent gases of Earth's lower atmosphere</title>
+
+    <introduction>
+        <p>
+            We now will take a closer look at several of the gases discussed above.
+            Some gases will be discussed at length here because they will not feature significantly elsewhere in this textbook.
+            Other gases will be only mentioned here because they will be discussed at length in a later chapter.
+        </p>
+    </introduction>
+
+    <xi:include href="ch2-section-lower-atmosphere-closer-look-subsection-nitrogen-gases.ptx" />
+
+</section>
