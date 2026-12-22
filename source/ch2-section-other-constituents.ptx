@@ -32,5 +32,6 @@
 
     <xi:include href="ch2-section-other-constituents-subsection-size.ptx" />
     <xi:include href="ch2-section-other-constituents-subsection-aerosols.ptx" />
+    <xi:include href="ch2-section-other-constituents-subsection-clouds-precipitation.ptx" />
 
 </section>

@@ -189,6 +189,12 @@
         Also called climate science; the sub-field of atmospheric science that focuses on studying climate.
       </p>
     </gi>
+    <gi xml:id="term-cloud-droplet">
+      <title>cloud droplet</title>
+      <p>
+        Very small liquid water particle that is part of a cloud, fog, or mist.
+      </p>
+    </gi>
     <gi xml:id="term-composition">
       <title>composition</title>
       <p>
@@ -252,10 +258,22 @@
         Also called an elemental molecule; molecule consisting of atoms of the same type.
       </p>
     </gi>
+    <gi xml:id="term-hydrometeor">
+      <title>hydrometeor</title>
+      <p>
+        Water-based particle.
+      </p>
+    </gi>
     <gi xml:id="term-hygrometer">
       <title>hygrometer</title>
       <p>
         An instrument that measures humidity.
+      </p>
+    </gi>
+    <gi xml:id="term-ice-crystal">
+      <title>ice crystal</title>
+      <p>
+        Very small solid water particle that is part of a cloud, fog, or mist.
       </p>
     </gi>
     <gi xml:id="term-interparticle-attraction">

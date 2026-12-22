@@ -218,7 +218,7 @@
                 </p>
             </li>
             <li xml:id="ch2-global-water-vapor-figure-source">
-                <title>Water vapor</title>
+                <title>Global water vapor</title>
                 <p>
                     Image provided by <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/water-vapor/">NASA Earth Observatory</url>.
                     Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
@@ -256,6 +256,20 @@
                 <title>Global particulate matter sources</title>
                 <p>
                     Data and image provided by <url href="https://science.nasa.gov/earth/earth-observatory/just-another-day-on-aerosol-earth-92654/">NASA Earth Observatory</url>.
+                    Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
+                </p>
+            </li>
+            <li xml:id="ch2-global-clouds-figure-source">
+                <title>Global cloud cover</title>
+                <p>
+                    Data and image provided by <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/cloud-fraction/">NASA Earth Observatory</url>.
+                    Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
+                </p>
+            </li>
+            <li xml:id="ch2-global-precipitation-figure-source">
+                <title>Global precipitation</title>
+                <p>
+                    Data and image provided by <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/total-rainfall/">NASA Earth Observatory</url>.
                     Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
                 </p>
             </li>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-other-constituents-subsection-clouds-precipitation" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Clouds, precipitation, and related phenomena</title>
+
+    <p>
+        The collections of liquid and solid water-based particles that make up clouds
+        and related weather phenomena like fog and mist
+        are themselves particulate matter,
+        but because they are so important to weather and climate,
+        we typically separate them from non-water particulate matter
+        such as those described in the previous sub-section.
+    </p>
+
+    <p>
+        Clouds,
+        fog,
+        and mist
+        are made of small liquid water droplets called
+        <term><xref ref="term-cloud-droplet" text="custom">cloud droplets</xref></term>,
+        <term><xref ref="term-ice-crystal" text="custom">ice crystals</xref></term>,
+        or a mixture of both.
+        Within these water particles are coherent or dissolved non-water particulates upon which they initially formed,
+        like salt or dust particles.
+        In other words,
+        cloud particles are not pure water!
+    </p>
+
+    <p>
+        Cloud particles are small enough to remain suspended in the air.
+        According to Rogers and Yau's (1989) textbook on cloud physics and other sources,
+        the diameter of a typical cloud droplet is about 20 μm,
+        which is smaller than can be seen with the naked eye,
+        although some can grow up to 10 times larger and may become visible.
+        Ice crystals can have similar or even larger diameters
+        since their diversity of shapes and low density increase drag and thereby help them stay airborne with added mass.
+    </p>
+
+    <p>
+        Liquid and solid precipitation particles like drizzle and rain drops,
+        snow flakes,
+        sleet (ice pellets) and graupel (snow pellets),
+        and hail stones
+        are not small and light enough to be suspended in the atmosphere,
+        but they reside in it briefly as they fall to the ground.
+    </p>
+
+    <p>
+        Collectively,
+        liquid and solid cloud,
+        precipitation,
+        and other water particles
+        are <url href="https://cloudatlas.wmo.int/en/general-classification-of-meteors-hydrometeors.html">defined by the World Meteorological Organization in their International Cloud Atlas</url>
+        as <term>hydrometeors</term>,
+        where "hydro" means water and "meteor" means an object in the sky or on Earth's surface.
+        (Hence the word "meteorology"!)
+    </p>
+
+    <p>
+        Rogers and Yau (1989) define 200 μm as the upper diameter of cloud droplets.
+        Drizzle drops,
+        rain drops,
+        snow flakes,
+        hail stones,
+        and other precipitation particles
+        are larger and heavier than cloud particles<mdash />for example,
+        a typical raindrop has a diameter of 2000 μm,
+        or 2 mm,
+        and some can become a few millimeters bigger in extreme cases<mdash />and cannot remain suspended in the air.
+        But for a time<mdash />shorter and shorter times for larger and heavier particles!<mdash />these precipitation particles
+        reside in Earth's atmosphere as they fall from clouds to the ground.
+    </p>
+
+    <p>
+        Clouds require both water vapor and particulate matter to form.
+        Therefore,
+        it should not be surprising to learn that<mdash />like water vapor and particulate matter<mdash />clouds
+        are distributed unevenly across the planet,
+        and their distribution changes with time.
+        Clouds tend to form in warm,
+        tropical oceanic, coastal, and forested areas
+        where water vapor is most abundant,
+        as comparison of <xref ref="ch2-global-water-vapor-figure" text="type-global" /> above
+        and <xref ref="ch2-global-clouds-figure" text="type-global" /> below reveals.
+        Additionally,
+        clouds made of ice particles tend to form in very cold areas where there is less but still sufficient water vapor,
+        such as over the Southern and Arctic Oceans.
+    </p>
+
+    <figure xml:id="ch2-global-clouds-figure">
+        <caption>
+            Global map of cloud fraction,
+            which gives the portion of a pixel that was cloudy
+            (ranging from 0 for clear to 1 for completely overcast),
+            averaged over April 2025,
+            based on data collected by the Moderate Resolution Imaging Spectroradiometer sensor
+            on the National Aeronautics and Space Administration Terra satellite.
+            Darker blue shading with a gradient indicates lesser amounts of cloud cover,
+            with the darkest blue shading indicating no cloud cover.
+            Areas with no shading (i.e., white areas) indicate full cloud cover.
+            See <xref ref="ch2-global-clouds-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig23_clouds_april2025.png" width="80%">
+            <shortdescription>
+                Global map with blue shading,
+                where darker shading indicates lesser cloud cover.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        The <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/cloud-fraction/">source of <xref ref="ch2-global-clouds-figure" text="type-global" /></url>
+        contains an animation of monthly average cloud fraction from February 2000 through the near present.
+        Play this animation to see how areas of least and greatest cloud cover vary from month to month,
+        and how these patterns generally mirror the patterns in water vapor concentration.
+    </p>
+
+    <p>
+        Precipitation is produced by clouds,
+        so like clouds,
+        precipitation distribution in time and space also is not uniform.
+        As suggested by <xref ref="ch2-global-precipitation-figure" text="type-global" /> below,
+        precipitation is maximized where clouds are most abundant.
+    </p>
+
+    <figure xml:id="ch2-global-precipitation-figure">
+        <caption>
+            Global map of total rainfall
+            (in millimeters of liquid equivalent water)
+            over April 2025,
+            based on the National Aeronautics and Space Administration Integrated Multi-satellite Retrievals for GPM dataset.
+            Darker blue shading with a gradient indicates higher rainfall totals.
+            Solid gray areas indicate missing data.
+            See <xref ref="ch2-global-precipitation-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig24_precip_april2025.png" width="80%">
+            <shortdescription>
+                Global map with green and blue shading,
+                where darker shading indicates greater total rainfall.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        The <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/total-rainfall/">source of <xref ref="ch2-global-precipitation-figure" text="type-global" /></url>
+        contains an animation of monthly total rainfall from January 1998 through the near present.
+        Play this animation to see how areas of least and greatest rainfall vary from month to month,
+        and how these patterns generally mirror the patterns in cloud fraction.
+    </p>
+
+</subsection>
