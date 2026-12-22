@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-other-constituents-subsection-aerosols" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Aerosols and particulate matter</title>
+
+    <p>
+        An <term><xref ref="term-aerosol" text="custom">aerosol</xref></term>
+        is a system of liquid and solid particles
+        called <term><xref ref="term-particulate-matter" text="custom">particulate matter</xref></term>
+        dispersed throughout some of the empty space between gas particles.
+        Therefore,
+        Earth's atmosphere is an aerosol!
+        We already have focused on the gas particles that make up Earth's atmosphere.
+        Now we will focus on the liquid and solid particulate matter dispersed throughout the air.
+    </p>
+
+    <p>
+        Solid and liquid particulates dispersed through Earth's atmosphere
+        are so small and light that they can remain suspended in the air for long periods of time.
+        <url href="https://glossary.ametsoc.org/wiki/Airborne_particulates">According to the American Meteorological Society</url>,
+        particulates larger than about 100 μm wide tend to be too heavy
+        to stay suspended in the air for an appreciable length of time;
+        thus,
+        particulates tend to have diameters less than 100 μm<mdash />according to
+        <url href="https://doi.org/10.1016/B0-12-227090-8/00048-8">McMurry (2003)</url>,
+        <url href="https://doi.org/10.1016/B978-0-12-382225-3.00049-9">Kalberer (2015)</url>,
+        and others,
+        most particulates have diameters less than 0.1 μm!<mdash />which means they usually cannot be seen with the naked eye.
+    </p>
+
+    <p>
+        While the concentration of particulate matter in Earth's atmosphere
+        is quite small<mdash /><url href="https://doi.org/10.1016/B0-12-227090-8/00051-8">according to Gras (2003)</url>
+        and supported by other sources,
+        concentrations range from
+        less than 10 particles per cubic centimeter over unpopulated oceanic areas
+        to over 100,000 particles per cubic centimeter over large cities<mdash />they play
+        a disproportionately large role in Earth's weather and climate
+        by reducing the amount of sunlight that reaches the planet's surface,
+        serving as focal points for cloud droplet formation,
+        and reducing air quality.
+    </p>
+
+    <p>
+        Particulate matter has both natural
+        and <term><xref ref="term-anthropogenic" text="custom">anthropogenic</xref></term> (human-caused) sources.
+        Many common natural particulates are produced directly when they are detached from Earth's surface and lofted into the atmosphere.
+        These <term><xref ref="term-primary-particulates" text="custom">primary particulates</xref></term> include,
+        but are not limited to:
+    </p>
+    <p>
+        <ul>
+            <li>
+                <p>
+                    salt left over from evaporation of sea spray;
+                </p>
+            </li>
+            <li>
+                <p>
+                    pollen and spores released from plants;
+                </p>
+            </li>
+            <li>
+                <p>
+                    dander released from animals;
+                </p>
+            </li>
+            <li>
+                <p>
+                    dust blown away by wind from dry regions like deserts;
+                </p>
+            </li>
+            <li>
+                <p>
+                    soil loft by wind from cropland, pastures, and deforested areas;
+                </p>
+            </li>
+            <li>
+                <p>
+                    plant litter kicked up by wind from vegetated regions;
+                </p>
+            </li>
+            <li>
+                <p>
+                    ash, soot, and other solid and liquid particles carried in smoke from wildfires and volcanoes; and
+                </p>
+            </li>
+            <li>
+                <p>
+                    airborne microorganisms like bacteria, viruses, microalgae, and fungi.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        Furthermore,
+        natural <term><xref ref="term-secondary-particulates" text="custom">secondary particulates</xref></term> are produced indirectly through the conversion of gases into particulate matter.
+        For example,
+        as discussed previously,
+        nitrogen and sulfur oxides can convert to particulate matter.
+        Biogenic volatile organic compounds (BVOCs) like terpenes and pinenes
+        that give plants distinctive smells
+        also can convert into particulate matter.
+        As these lists imply,
+        primary particulates and precursors of secondary particulates originate from Earth's surface.
+        Thus, many particulates and their precursors remain concentrated close to the ground where they are sourced,
+        although some can be lofted high into the atmosphere by wind or ejected at great heights by volcanoes.
+    </p>
+
+    <p>
+        Human activities also produce primary particulates, such as:
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    ash, soot, and oil from fossil fuel, biofuel, and biomass burning;
+                </p>
+            </li>
+            <li>
+                <p>
+                    dust from cement and paper manufacturing, construction, and the breaking up of roads by vehicle wheels;
+                </p>
+            </li>
+            <li>
+                <p>
+                    plant litter from farming;
+                </p>
+            </li>
+            <li>
+                <p>
+                    shards produced by metal shredding; and
+                </p>
+            </li>
+            <li>
+                <p>
+                    microplastics from the production and breakdown of plastics.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        They also produce secondary particulates through,
+        for example,
+        the release of volatile organic compounds (VOCs) from materials like paints, fuels, and cleaners
+        and processes like printing and biomass burning
+        that can convert into particulate matter.
+    </p>
+
+    <p>
+        Like concentrations of variable gases,
+        concentrations of particulate matter vary greatly in space and time.
+        They tend to be more abundant over land than over water.
+        Over land,
+        they tend to be more abundant over and around urban areas than rural areas,
+        although some particulates always are present in the air and can be carried far away from human civilization by wind.
+        Even in the absence of urban production,
+        their concentrations can spike in rural areas due to natural processes like wildfires,
+        volcanoes,
+        and dust and sand storms
+        as well as human processes like biomass burning for land clearing and agriculture.
+        These trends are exemplified in <xref ref="ch2-aerosols-monthly-figure" text="type-global"/>
+        and <xref ref="ch2-aerosols-daily-figure" text="type-global"/> below.
+        In particular,
+        the <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/aerosol-optical-depth/">source of <xref ref="ch2-aerosols-monthly-figure" text="type-global"/></url>
+        describes typical seasonal variations in particulate matter and their causes,
+        and <xref ref="ch2-aerosols-daily-figure" text="type-global"/> shows examples of some particulate matter as measured by satellite on 23 August 2018 and their causes.
+    </p>
+
+    <figure xml:id="ch2-aerosols-monthly-figure">
+        <caption>
+            Global map of particulate matter concentration in a column of atmosphere
+            (in aerosol optical depth, which is unitless)
+            averaged over April 2025,
+            based on data collected by the Moderate Resolution Imaging Spectroradiometer sensor
+            on the National Aeronautics and Space Administration Terra satellite.
+            Darker brown shading with a gradient indicates greater amounts of particulate matter.
+            Solid gray areas indicate missing data.
+            See <xref ref="ch2-aerosols-monthly-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig21_aerosols_april2025.png" width="80%">
+            <shortdescription>
+                Global map with yellow and brown shading,
+                where darker shading indicates greater amounts of particulate matter in the atmosphere.
+                Shading is darkest over and around urban areas and areas,
+                areas with biomass burning and wildfires,
+                and areas with dust and sand storms.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <figure xml:id="ch2-aerosols-daily-figure">
+        <caption>
+            Visualization of global particulate matter type and concentration on 23 August 2018
+            based on measurements taken by satellite and ground-based sensors.
+            Red shading indicates black carbon soot,
+            purple shading indicates dust,
+            and blue shading indicates sea salt.
+            Brighter shading indicates higher concentration of particulate matter.
+            Significant sources of particulate matter are labeled on the map as
+            black carbon from wildfire smoke over North America,
+            agricultural biomass burning over central and southern Africa,
+            windblown Saharan dust over northern Africa,
+            and sea salt from sea spray driven by the high winds of tropical cyclones
+            (Hurricane Lane and Typhoons Soulik and Cimaron) in the Pacific Ocean.
+            See <xref ref="ch2-aerosols-daily-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig22_aerosols_180823.png" width="80%">
+            <shortdescription>
+                Global map with shading and labels indicating particulate matter locations and sources,
+                where brighter shading indicates greater concentration of particulate matter in the atmosphere.
+                Particulate matter is concentrated in areas of sea spray caused by tropical cyclone winds,
+                wildfires,
+                windblown dust,
+                and agricultural biomass burning.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        The <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/aerosol-optical-depth/">source of <xref ref="ch2-aerosols-monthly-figure" text="type-global"/></url>
+        contains an animation of monthly average particulate matter concentrations from March 2000 through the near present.
+        Play this animation to see how areas of highest particulate matter concentration vary from month to month.
+    </p>
+
+    <p>
+        Particulate matter has many wonderful effects.
+        For example,
+        dust can fertilize land and water at great distances,
+        such as how <url href="https://www.nasa.gov/centers-and-facilities/goddard/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants/">Saharan dust feeds the Amazon rainforest</url>!
+        And as we will learn in Chapter 8,
+        particulates make it possible for clouds to form in Earth's atmosphere
+        by serving as <term><xref ref="term-nucleus" text="custom">nuclei</xref></term>
+        for water vapor to condense onto or liquid water to freeze onto.
+    </p>
+
+    <p>
+        Particulate matter can have negative impacts on air quality,
+        visibility,
+        and natural and man-made structures.
+        Many types of particulate matter have been linked to a variety of adverse impacts on human health,
+        especially when inhaled.
+        For example,
+        dust,
+        ash,
+        and soot damage respiratory and cardiovascular damage when breathed in
+        and pollen and dander can activate allergies.
+        Furthermore,
+        <term><xref ref="term-haze" text="custom">haze</xref></term>
+        and <term><xref ref="term-smog" text="custom">smog</xref></term>
+        lower visibility,
+        and acid rain can damage buildings,
+        trees,
+        and other structures and contaminate water.
+        Collectively,
+        harmful particulate matter is called
+        <term><xref ref="term-particle-pollution" text="custom">particle pollution</xref></term>.
+    </p>
+
+    <p>
+        And particulate matter can have complex effects on weather and climate
+        by modifying cloud and precipitation composition,
+        interacting with sunlight and Earth's emitted radiation,
+        and reducing visibility via haze and smog.
+    </p>
+
+    <p>
+        Like the variable gases,
+        particulate matter is another good example of
+        particles that make up a very small portion of Earth's atmosphere
+        yet can have an outsize impact on weather,
+        climate,
+        and beyond!
+    </p>
+
+</subsection>

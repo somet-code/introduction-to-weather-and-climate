@@ -18,11 +18,22 @@
 
   <glossary>
     <title>Glossary</title>
-
+    <gi xml:id="term-acid-rain">
+      <title>acid rain</title>
+      <p>
+        Rain that contains nitric and/or sulfuric acids.
+      </p>
+    </gi>
     <gi xml:id="term-aeronautics">
       <title>aeronautics</title>
       <p>
         The study and design of aircraft.
+      </p>
+    </gi>
+    <gi xml:id="term-aerosol">
+      <title>aerosol</title>
+      <p>
+        System of solid and/or liquid particles dispersed throughout a fluid.
       </p>
     </gi>
     <gi xml:id="term-air">
@@ -58,6 +69,12 @@
         An instrument that measures wind speed and wind direction.
       </p>
     </gi>
+    <gi xml:id="term-anthropogenic">
+      <title>anthropogenic</title>
+      <p>
+        Originating from or modified by human activity.
+      </p>
+    </gi>
     <gi xml:id="term-atmosphere">
       <title>atmosphere</title>
       <p>
@@ -82,6 +99,12 @@
       <title>atom</title>
       <p>
         The smallest unit of matter.
+      </p>
+    </gi>
+    <gi xml:id="term-atomic-nucleus">
+      <title>atomic nucleus</title>
+      <p>
+        Central portion of an atom formed from bonded protons and neutrons.
       </p>
     </gi>
     <gi xml:id="term-atomic-number">
@@ -211,6 +234,12 @@
         thereby contributing to the atmospheric greenhouse effect.
       </p>
     </gi>
+    <gi xml:id="term-haze">
+      <title>haze</title>
+      <p>
+        Dry and wetted particulate matter that lowers visibility.
+      </p>
+    </gi>
     <gi xml:id="term-heteronuclear-molecule">
       <title>heteronuclear molecule</title>
       <p>
@@ -317,7 +346,7 @@
     <gi xml:id="term-nucleus">
       <title>nucleus</title>
       <p>
-        Central portion of an atom formed from bonded protons and neutrons.
+        Matter that is central to a larger collection of matter.
       </p>
     </gi>
     <gi xml:id="term-outer-space">
@@ -353,6 +382,18 @@
         by which dioxygen and ozone are created and destroyed.
       </p>
     </gi>
+    <gi xml:id="term-particle-pollution">
+      <title>particle pollution</title>
+      <p>
+        Particulate matter that has adverse impacts on living organisms.
+      </p>
+    </gi>
+    <gi xml:id="term-particulate-matter">
+      <title>particulate matter</title>
+      <p>
+        Also called particulates; solid and liquid particles dispersed throughout a fluid.
+      </p>
+    </gi>
     <gi xml:id="term-permanent-gas">
       <title>permanent gas</title>
       <p>
@@ -377,6 +418,12 @@
         A collection of water-based particles that are heavy enough to fall through Earth's atmosphere towards the planet's surface.
       </p>
     </gi>
+    <gi xml:id="term-primary-particulates">
+      <title>primary particulates</title>
+      <p>
+        Particulate matter ejected directly into atmosphere, without prior conversion from a gas.
+      </p>
+    </gi>
     <gi xml:id="term-professional-society">
       <title>professional society</title>
       <p>
@@ -393,6 +440,18 @@
       <title>regional climate</title>
       <p>
         The climate of a contiguous area with similar geographic characteristics.
+      </p>
+    </gi>
+    <gi xml:id="term-secondary-particulates">
+      <title>secondary particulates</title>
+      <p>
+        Particulate matter produced from conversion of gases into solid and liquid particles.
+      </p>
+    </gi>
+    <gi xml:id="term-smog">
+      <title>smog</title>
+      <p>
+        Mixture of fog and smoke or other pollutants that lowers visibility and decreases air quality.
       </p>
     </gi>
     <gi xml:id="term-solid">

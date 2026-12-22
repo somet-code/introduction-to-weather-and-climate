@@ -245,6 +245,20 @@
                     from <url href="https://gml.noaa.gov/ccgg/trends_ch4/">globally averaged measurements taken at marine surface sites</url>.
                 </p>
             </li>
+            <li xml:id="ch2-aerosols-monthly-figure-source">
+                <title>Global particulate matter concentration</title>
+                <p>
+                    Data and image provided by <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/aerosol-optical-depth/">NASA Earth Observatory</url>.
+                    Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
+                </p>
+            </li>
+            <li xml:id="ch2-aerosols-daily-figure-source">
+                <title>Global particulate matter sources</title>
+                <p>
+                    Data and image provided by <url href="https://science.nasa.gov/earth/earth-observatory/just-another-day-on-aerosol-earth-92654/">NASA Earth Observatory</url>.
+                    Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
+                </p>
+            </li>
         </ol>
     </p>
 
