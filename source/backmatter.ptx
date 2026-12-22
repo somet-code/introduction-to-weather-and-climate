@@ -109,6 +109,12 @@
         An instrument that measures atmospheric pressure.
       </p>
     </gi>
+    <gi xml:id="term-carbon-cycle">
+      <title>carbon cycle</title>
+      <p>
+        The set of processes that transfer carbon through the Earth system.
+      </p>
+    </gi>
     <gi xml:id="term-celestial">
       <title>celestial</title>
       <p>

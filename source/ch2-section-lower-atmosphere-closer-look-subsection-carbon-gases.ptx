@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-closer-look-subsection-carbon-gases" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Carbon gases</title>
+
+    <p>
+        Just as nitrogen-based gases move through various parts of the Earth system
+        as encompassed by the nitrogen cycle,
+        so carbon-based gases like carbon dioxide and methane move through various parts of the Earth system
+        as encompassed by the <term><xref ref="term-carbon-cycle" text="custom">carbon cycle</xref></term>.
+        For example,
+        carbon dioxide and methane are added to the atmosphere by respiration,
+        digestion,
+        decomposition,
+        volcanic eruptions,
+        combustion of fossil fuels and biomass,
+        and cement production.
+        Carbon dioxide is removed from the atmosphere when it dissolves into liquid waters such as oceans and rain
+        and when plants absorb it during photosynthesis,
+        while methane is removed from the air via oxidation.
+    </p>
+
+    <p>
+        Both carbon dioxide and methane have seasonal cycles
+        driven by plant growth and decay
+        as well as changes in soil temperature,
+        with yearly maximums and minimums corresponding to when natural emissions of these gases are highest and lowest,
+        respectively.
+        Both also have been on average increasing in recent decades.
+        Examples of these patterns are shown in
+        <xref ref="ch2-carbon-dioxide-methane-figure" text="type-global" /> below.
+        Note that,
+        because the Northern Hemisphere contains the majority of Earth's land and therefore its soils and plant life,
+        the seasonal cycles follow the Northern Hemisphere's growing and dormancy seasons.
+    </p>
+
+    <figure xml:id="ch2-carbon-dioxide-methane-figure">
+        <caption>
+            Time series of globally averaged monthly mean atmospheric carbon dioxide mole fraction
+            (which is equivalent to fractional concentration as defined in this text),
+            expressed in parts per million (ppm),
+            and globally averaged monthly mean atmospheric methane mole fraction,
+            expressed in parts per billion (ppb),
+            are shown in (<xref ref="ch2-carbon-dioxide-methane-figure-a" text="custom">a</xref>)
+            and (<xref ref="ch2-carbon-dioxide-methane-figure-b" text="custom">b</xref>),
+            respectively.
+            Each monthly mean mole fraction is centered on the middle of the month.
+            Monthly mean carbon dioxide mole fraction is given from March 1958 through September 2026,
+            inclusive,
+            and monthly mean methane mole fraction is given from July 1983 through August 2026,
+            inclusive.
+            Thick red curves with red markers give monthly mean mole fraction centered on the middle of each month.
+            Thin black curves give monthly mean mole fraction centered on the middle of each month with the seasonal cycle removed.
+            See <xref ref="ch2-carbon-dioxide-figure-source" text="type-local">Figure sources</xref>
+            and <xref ref="ch2-methane-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <sidebyside>
+            <figure xml:id="ch2-carbon-dioxide-methane-figure-a">
+                <caption/>
+                <image source="images/ch2_fig12_global_co2_0926.png">
+                    <shortdescription>
+                        Graph with a jagged curve and smoother interior curve
+                        with year on the horizontal axis and carbon dioxide mole fraction on the vertical axis.
+                        Both curves increase exponentially over time.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch2-carbon-dioxide-methane-figure-b">
+                <caption/>
+                <image source="images/ch2_fig20_global_ch4_0826.png">
+                    <shortdescription>
+                        Graph with a jagged curve and smoother interior curve
+                        with year on the horizontal axis and methane mole fraction on the vertical axis.
+                        Both curves generally increase over time,
+                        with approximately constant behavior in the middle years.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        While carbon dioxide and methane do not form clouds and precipitation like water vapor,
+        they are greenhouse gases like water vapor,
+        and so we will revisit them in our discussion of Earth's energy budget in Chapter 4.
+    </p>
+
+</subsection>

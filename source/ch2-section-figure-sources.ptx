@@ -235,6 +235,16 @@
                     Images were annotated with “Ascent” and “Descent” text and arrows by the author of this textbook.
                 </p>
             </li>
+            <li xml:id="ch2-methane-figure-source">
+                <title>Methane concentration over time</title>
+                <p>
+                    In the public domain.
+                    Data and image provided by NOAA Global Monitoring Laboratory,
+                    Boulder, Colorado, United States
+                    (<url href="https://gml.noaa.gov">https://gml.noaa.gov</url>)
+                    from <url href="https://gml.noaa.gov/ccgg/trends_ch4/">globally averaged measurements taken at marine surface sites</url>.
+                </p>
+            </li>
         </ol>
     </p>
 
