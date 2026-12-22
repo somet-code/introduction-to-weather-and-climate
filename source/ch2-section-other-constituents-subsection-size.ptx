@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-other-constituents-subsection-size" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Note on size</title>
+
+    <p>
+        To remain suspended in Earth's atmosphere for an appreciable length of time,
+        particles must be very light
+        (i.e., they must have small mass)
+        so their <term><xref ref="term-terminal-velocity" text="custom">terminal velocities</xref></term> are very slow.
+        This lightness translates to smallness,
+        and since atmospheric particles are so small,
+        it does not make sense to measure them in large units of length like meters.
+        The liquid and solid particles discussed below have sizes given in
+        <term><xref ref="term-micrometer" text="custom">micrometers</xref></term> (μm),
+        where one micrometer is one one-millionth of a meter:
+    </p>
+
+    <p>
+        <md xml:id="ch2-micrometer-definition-eqn">
+            1 \; \mu\text{m} = 0.000001 \; \text{m}
+        </md>
+    </p>
+
+    <p>
+        This conversion can be difficult to visualize;
+        it might be easier to to visualize the number of micrometers in one
+        <term><xref ref="term-millimeter" text="custom">millimeter</xref></term> (mm):
+    </p>
+
+    <p>
+        <md xml:id="ch2-millimeter-definition-eqn">
+            1 \; \text{mm} = 1000 \; \mu\text{m}
+        </md>
+    </p>
+
+    <p>
+        For reference,
+        the <url href="https://en.wikipedia.org/wiki/Hair's_breadth">width of a strand of human hair</url>
+        ranges from about 20 μm to about 180 μm.
+    </p>
+
+    <p>
+        At normal reading distance,
+        the <url href="https://en.wikipedia.org/wiki/Naked_eye">smallest diameter a healthy human eye can see without aid</url>
+        is about 0.1 mm,
+        which corresponds to 100 μm;
+        closer inspection with the naked eye can reveal particles with sizes as small as about 60 μm.
+        This is larger than many of the particles discussed below,
+        which means these particles can barely be seen
+        or<mdash />in many cases<mdash />cannot be seen with the naked eye!
+    </p>
+
+</subsection>

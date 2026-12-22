@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch2-section-other-constituents" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Other atmospheric constituents</title>
+
+    <introduction>
+        <p>
+            The above discussion focused on gases that make up either large portions of Earth's lower atmosphere,
+            as is the case for dinitrogen and dioxygen,
+            or small-but-significant portions of Earth's lower atmosphere,
+            as is the case for water vapor,
+            carbon dioxide,
+            methane,
+            ozone, and other variable gases.
+        </p>
+
+        <p>
+            It is important to keep in mind that,
+            because gas particles are so tiny,
+            most of the atmosphere around us really is empty space!
+        </p>
+
+        <p>
+            Liquid and solid particles also exist in Earth's atmosphere,
+            taking up very slight portions of this empty space between gas particles.
+            Although they occur in small amounts,
+            they have outsized impacts on weather,
+            climate,
+            and air quality.
+        </p>
+    </introduction>
+
+    <xi:include href="ch2-section-other-constituents-subsection-size.ptx" />
+
+</section>

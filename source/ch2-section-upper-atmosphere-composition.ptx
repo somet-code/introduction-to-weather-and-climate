@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch2-section-upper-atmosphere-composition" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Constituent gases of Earth's upper atmosphere</title>
+
+    <p>
+        Although all the weather we directly experience occurs in Earth's lower atmosphere,
+        we briefly will detour into the planet's
+        <term><xref ref="term-upper-atmosphere" text="custom">upper atmosphere</xref></term>.
+    </p>
+
+    <p>
+        The composition of Earth's upper atmosphere is very different than that of its lower atmosphere.
+        Gases in the upper atmosphere are the first line of defense against sunlight that travels across outer space and reaches Earth,
+        and high energy solar radiation photodissociates dinitrogen and dioxygen molecules
+        into atomic nitrogen (<m>\ce{N}</m>) and oxygen (<m>\ce{O}</m>),
+        respectively,
+        leading to warming such as we saw due to absorption and photodissociation in the ozone-oxygen cycle.
+    </p>
+
+    <p>
+        Furthermore,
+        since gas particles are so few and far apart from each other in the upper atmosphere,
+        they do not collide frequently and subsequently mix through turbulent and molecular diffusion;
+        instead,
+        they are stratified by atomic mass.
+        Consequently,
+        heavier atoms of nitrogen and oxygen are pulled downward more strongly by Earth's gravitational force
+        and are found at lower heights,
+        while lighter atoms of helium (<m>\ce{He}</m>) and hydrogen (<m>\ce{H}</m>)
+        are pulled downward less strongly
+        and are found at higher heights.
+    </p>
+
+    <p>
+        Therefore,
+        we can say the Kármán line roughly separates the lower portion of Earth's atmosphere,
+        in which gases are relatively well-mixed through turbulent and molecular diffusion as well as by wind,
+        from the upper portion of Earth's atmosphere
+        in which gases are stratified by atomic mass,
+        with heavier gases at lower altitudes transitioning to lighter gases at higher altitudes.
+    </p>
+
+</section>

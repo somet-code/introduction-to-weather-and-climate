@@ -273,6 +273,18 @@
         The sub-field of atmospheric science that focuses on studying and predicting weather.
       </p>
     </gi>
+    <gi xml:id="term-micrometer">
+      <title>micrometer</title>
+      <p>
+        One one-millionth of a meter.
+      </p>
+    </gi>
+    <gi xml:id="term-millimeter">
+      <title>millimeter</title>
+      <p>
+        One one-thousandth of a meter.
+      </p>
+    </gi>
     <gi xml:id="term-model">
       <title>model</title>
       <p>
@@ -401,6 +413,12 @@
         Manner in which the particles composing matter are arranged relative to each other.
       </p>
     </gi>
+    <gi xml:id="term-terminal-velocity">
+      <title>terminal velocity</title>
+      <p>
+        Maximum fall speed an object can reach due to balance between the gravity and drag forces acting on it.
+      </p>
+    </gi>
     <gi xml:id="term-terrestrial">
       <title>terrestrial</title>
       <p>
@@ -423,6 +441,12 @@
       <title>transpiration</title>
       <p>
         Release of water from the stems, leaves, and flowers of plants to the atmosphere.
+      </p>
+    </gi>
+    <gi xml:id="term-upper-atmosphere">
+      <title>upper atmosphere</title>
+      <p>
+        The deeper portion of Earth's atmosphere above about 100 km above the mean sea level.
       </p>
     </gi>
     <gi xml:id="term-us-standard-atmosphere">
