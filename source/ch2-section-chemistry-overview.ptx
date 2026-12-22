@@ -90,7 +90,7 @@
             and its atomic mass is listed at the bottom of the cell.
             Parentheses around an atomic mass indicate it is an estimate because the element is unstable.
             Roman numerals written above the table organize columns of elements in groups.
-            See <xref ref="ch2-periodic-table-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-periodic-table-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig8_periodic_table.png" width="80%">
         <shortdescription>
@@ -326,9 +326,9 @@
             articles are closely arranged and rigidly bonded in a solid,
             more flexibly arranged and bonded in a liquid,
             and very flexibly arranged and bonded in a gas.
-            See <xref ref="ch2-matter-state-figure-solid-source" text="type-local">Figure sources</xref>,
-            <xref ref="ch2-matter-state-figure-liquid-source" text="type-local">Figure sources</xref>,
-            and <xref ref="ch2-matter-state-figure-gas-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-matter-state-figure-solid-source" text="type-local">Figure Sources</xref>,
+            <xref ref="ch2-matter-state-figure-liquid-source" text="type-local">Figure Sources</xref>,
+            and <xref ref="ch2-matter-state-figure-gas-source" text="type-local">Figure Sources</xref>.
         </caption>
         <sidebyside>
             <figure xml:id="ch2-matter-state-figure-solid">

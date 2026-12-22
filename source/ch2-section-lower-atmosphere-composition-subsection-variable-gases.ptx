@@ -113,7 +113,7 @@
     </p>
 
     <p>
-        See <xref ref="ch2-us-standard-atmosphere-source" text="type-local">Figure sources </xref>
+        See <xref ref="ch2-us-standard-atmosphere-source" text="type-local">Figure and Table Sources </xref>
         for the source of <xref ref="ch2-variable-gases-table" text="type-global" />.
     </p>
 
@@ -132,7 +132,7 @@
             and highest near the start of the Northern Hemisphere growing season
             (typically late spring).
             The thin black curve shows monthly mean mole fraction with the seasonal cycle removed.
-            See <xref ref="ch2-carbon-dioxide-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-carbon-dioxide-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig12_global_co2_0926.png" width="80%">
             <shortdescription>
@@ -251,7 +251,7 @@
             representative fractional concentrations of water vapor near mean sea level range from 1<ndash />3%.
             In the polar regions,
             representative fractional concentrations of water vapor near mean sea level range from 0<ndash />1%.
-            See <xref ref="ch2-water-vapor-distribution-figure-source">Figure sources</xref>.
+            See <xref ref="ch2-water-vapor-distribution-figure-source">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig13_water_vapor_distribution.png" width="80%">
             <shortdescription>

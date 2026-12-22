@@ -178,7 +178,7 @@
     <figure xml:id="ch2-smog-figure">
         <caption>
             Photograph of smog over Los Angeles, California, United States on a summer day.
-            See <xref ref="ch2-smog-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-smog-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig15_smog.jpg" width="80%">
             <shortdescription>
@@ -213,7 +213,7 @@
             Total column ozone is given in red text in the left panel in Dobson units.
             Ozone reaches a maximum value around 25 km above Earth's mean sea level,
             with a smaller maximum at ground level.
-            See <xref ref="ch2-ozone-profile-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-ozone-profile-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig16_ozone_profile.png" width="80%">
             <shortdescription>

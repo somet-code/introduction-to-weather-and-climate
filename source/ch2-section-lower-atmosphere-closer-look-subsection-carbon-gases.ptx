@@ -51,8 +51,8 @@
             inclusive.
             Thick red curves with red markers give monthly mean mole fraction centered on the middle of each month.
             Thin black curves give monthly mean mole fraction centered on the middle of each month with the seasonal cycle removed.
-            See <xref ref="ch2-carbon-dioxide-figure-source" text="type-local">Figure sources</xref>
-            and <xref ref="ch2-methane-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-carbon-dioxide-figure-source" text="type-local">Figure Sources</xref>
+            and <xref ref="ch2-methane-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <sidebyside>
             <figure xml:id="ch2-carbon-dioxide-methane-figure-a">

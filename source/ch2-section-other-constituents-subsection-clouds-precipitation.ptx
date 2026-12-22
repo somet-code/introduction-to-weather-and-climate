@@ -98,7 +98,7 @@
             Darker blue shading with a gradient indicates lesser amounts of cloud cover,
             with the darkest blue shading indicating no cloud cover.
             Areas with no shading (i.e., white areas) indicate full cloud cover.
-            See <xref ref="ch2-global-clouds-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-global-clouds-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig23_clouds_april2025.png" width="80%">
             <shortdescription>
@@ -131,7 +131,7 @@
             based on the National Aeronautics and Space Administration Integrated Multi-satellite Retrievals for GPM dataset.
             Darker blue shading with a gradient indicates higher rainfall totals.
             Solid gray areas indicate missing data.
-            See <xref ref="ch2-global-precipitation-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-global-precipitation-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig24_precip_april2025.png" width="80%">
             <shortdescription>

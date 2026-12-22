@@ -21,7 +21,7 @@
             with text and illustrations giving the processes that accomplish transport and,
             in some cases,
             the reservoirs water is moved from.
-            See <xref ref="ch2-water-cycle-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-water-cycle-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch2_fig17_water_cycle.png" width="80%">
             <shortdescription>
@@ -88,9 +88,9 @@
             Darker blue shading with a gradient indicates greater amounts of water vapor,
             and a lack of shading indicates very dry areas with almost no water vapor in the atmospheric column.
             Solid gray areas indicate missing data.
-            See <xref ref="ch2-global-water-vapor-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-global-water-vapor-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
-        <image source="images/ch2_fig17_water_cycle.png" width="80%">
+        <image source="images/ch2_fig18_wv_april2025.png" width="80%">
             <shortdescription>
                 Global map with blue shading,
                 where darker shading indicates greater amounts of water vapor in the atmosphere.
@@ -124,7 +124,7 @@
             and green curves with markers that start near the top of the chart and are labeled with "Descent"
             are measurements taken during the balloon's descent.
             Note that fractional volume concentrations are nearly identical to fractional concentrations in Earth's lower atmosphere.
-            See <xref ref="ch2-water-vapor-profile-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch2-water-vapor-profile-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <sidebyside>
             <figure xml:id="ch2-water-vapor-profile-figure-hilo">

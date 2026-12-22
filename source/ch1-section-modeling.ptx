@@ -49,8 +49,8 @@
             a GeoColor satellite image from 15:20Z on May 14, 2025 collected by GOES-West
             of the half of Earth centered over the Pacific Ocean.
             The desktop globe is a physical model of the real planet Earth.
-            See <xref ref="ch1-desktop-globe-figure-source" text="type-local">Figure sources</xref>
-            and <xref ref="ch1-globe-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch1-desktop-globe-figure-source" text="type-local">Figure Sources</xref>
+            and <xref ref="ch1-globe-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <sidebyside>
             <figure xml:id="ch1-model-figure-a">
@@ -91,7 +91,7 @@
     <figure xml:id="ch1-computer-code-figure">
         <caption>
             Photograph of several lines of computer code displayed on a computer screen.
-            See <xref ref="ch1-computer-code-figure-source" text="type-local">Figure sources</xref>.
+            See <xref ref="ch1-computer-code-figure-source" text="type-local">Figure Sources</xref>.
         </caption>
         <image source="images/ch1_fig3_computer_code.jpg" width="80%">
             <shortdescription>
