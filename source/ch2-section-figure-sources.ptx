@@ -210,6 +210,31 @@
                     from <url href="https://gml.noaa.gov/dv/iadv/graph.php?code=MFS&amp;program=ozwv&amp;type=vp">measurements taken at Boulder, Colorado, USA.</url>
                 </p>
             </li>
+            <li xml:id="ch2-water-cycle-figure-source">
+                <title>Water cycle</title>
+                <p>
+                    Image provided by <url href="https://gpm.nasa.gov/education/water-cycle">NASA Global Precipitation Measurement</url>.
+                    Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
+                </p>
+            </li>
+            <li xml:id="ch2-global-water-vapor-figure-source">
+                <title>Water vapor</title>
+                <p>
+                    Image provided by <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/water-vapor/">NASA Earth Observatory</url>.
+                    Licensed under <url href="https://gpm.nasa.gov/image-use-policy">NASA Image Use Policy</url>.
+                </p>
+            </li>
+            <li xml:id="ch2-water-vapor-profile-figure-source">
+                <title>Water vapor profiles</title>
+                <p>
+                    In the public domain.
+                    Data and images provided by NOAA Global Monitoring Laboratory,
+                    Boulder, Colorado, United States (<url href="https://gml.noaa.gov">https://gml.noaa.gov</url>)
+                    from measurements taken at <url href="https://gml.noaa.gov/dv/iadv/graph.php?code=HIH&amp;program=wvap&amp;type=vp">Hilo, Hawaii, United States</url>
+                    and <url href="https://gml.noaa.gov/dv/iadv/graph.php?code=MFS&amp;program=wvap&amp;type=vp">Boulder, Colorado, United States</url>.
+                    Images were annotated with “Ascent” and “Descent” text and arrows by the author of this textbook.
+                </p>
+            </li>
         </ol>
     </p>
 

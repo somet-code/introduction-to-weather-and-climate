@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch2-section-lower-atmosphere-closer-look-subsection-water-vapor" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Water vapor</title>
+
+    <p>
+        Of all the substances discussed in this textbook,
+        only water can coexist in three states<mdash />gas, liquid, and solid<mdash />at the pressures and temperatures
+        found naturally in Earth's atmosphere and at Earth's surface.
+        Furthermore,
+        water readily transitions from one state to another under these conditions,
+        with the processes producing these transitions captured by the
+        <term><xref ref="term-water-cycle" text="custom">water cycle</xref></term>
+        (<xref ref="ch2-water-cycle-figure" text="type-global" />).
+    </p>
+
+    <figure xml:id="ch2-water-cycle-figure">
+        <caption>
+            Simplified diagram of several significant components of the water cycle.
+            Blue arrows show the direction of water transport to different reservoirs,
+            with text and illustrations giving the processes that accomplish transport and,
+            in some cases,
+            the reservoirs water is moved from.
+            See <xref ref="ch2-water-cycle-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig17_water_cycle.png" width="80%">
+            <shortdescription>
+                Simplified diagram of the water cycle,
+                with arrows and symbols showing how and where water transports.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        <term><xref ref="term-water-vapor" text="custom">Water vapor</xref></term> is the gaseous state of water.
+        Since water vapor continually transitions to and from liquid and solid states in Earth's atmosphere,
+        forming and dissipating clouds and precipitation in the process
+        as shown in <xref ref="ch2-water-cycle-figure" text="type-global" />,
+        and it is a potent greenhouse gas,
+        we will spend much time with water vapor in later chapters.
+        Consider the present discussion a brief introduction to water vapor.
+    </p>
+
+    <p>
+        Since
+        <url href="https://www.usgs.gov/media/images/distribution-water-and-above-earth">about 71% of Earth's surface is covered in liquid water</url>,
+        most of which is contained in oceans,
+        it follows that
+        the majority of water vapor in Earth's atmosphere is produced by evaporation of liquid water from ocean surfaces.
+        Liquid water also is transformed into atmospheric water vapor through evaporation of liquid water from gulfs,
+        bays,
+        lakes,
+        rivers,
+        streams,
+        and other bodies
+        as well as <term><xref ref="term-transpiration" text="custom">transpiration</xref></term> from plants.
+        Very small amounts of solid water are transformed into atmospheric water vapor through sublimation from ice and snow surfaces.
+    </p>
+
+    <p>
+        These phase transitions are strongly controlled by water temperature.
+        Furthermore,
+        air temperature controls how much water vapor can be present in the atmosphere.
+        In general,
+        more liquid water can evaporate and supply the air with water vapor when water and air are warmer.
+        Thus,
+        the highest concentrations of water vapor tend to be found over the consistently warmest oceanic
+        and densely forested regions of Earth,
+        around the Equator in the tropics.
+        An example of this is shown in <xref ref="ch2-global-water-vapor-figure" text="type-global" /> below.
+        Note the darkest shading<mdash />which indicates the greatest abundance of water vapor<mdash />is found around
+        the center of the planet,
+        including over the Pacific,
+        Indian,
+        and Atlantic Oceans,
+        the Amazon rainforest,
+        and Southeast Asia.
+        These areas are consistently warm and house large bodies of water and lush tropical vegetation to supply the air with water vapor.
+    </p>
+
+    <figure xml:id="ch2-global-water-vapor-figure">
+        <caption>
+            Global map of amount of water vapor in a column of atmosphere
+            (in centimeters of equivalent condensed liquid water)
+            averaged over April 2025,
+            based on data collected by the Moderate Resolution Imaging Spectroradiometer sensor
+            on the National Aeronautics and Space Administration Aqua satellite.
+            Darker blue shading with a gradient indicates greater amounts of water vapor,
+            and a lack of shading indicates very dry areas with almost no water vapor in the atmospheric column.
+            Solid gray areas indicate missing data.
+            See <xref ref="ch2-global-water-vapor-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <image source="images/ch2_fig17_water_cycle.png" width="80%">
+            <shortdescription>
+                Global map with blue shading,
+                where darker shading indicates greater amounts of water vapor in the atmosphere.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        The <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/water-vapor/">source of <xref ref="ch2-global-water-vapor-figure" text="type-global"/></url>
+        contains an animation of monthly average water vapor from July 2002 through the near present.
+        Play this animation to see how the region of highest water vapor concentration oscillates north and south of the Equator with the seasons.
+    </p>
+
+    <p>
+        Since sources of water vapor like oceans and plants are present only on Earth's surface,
+        the concentration of water vapor drops off rapidly with increasing height in the atmosphere.
+        Examples of this pattern are shown in <xref ref="ch2-water-vapor-profile-figure" text="type-global" /> below
+        for two Northern Hemisphere locations.
+    </p>
+
+    <figure xml:id="ch2-water-vapor-profile-figure">
+        <caption>
+            Vertical profiles of water vapor fractional concentration by volume in parts per million by volume (ppmv)
+            measured at Hilo, Hawaii, United States
+            on 6 June 2024 (<xref ref="ch2-water-vapor-profile-figure-hilo" text="custom">a</xref>)
+            and Boulder, Colorado, United States
+            on 13 June 2024 (<xref ref="ch2-water-vapor-profile-figure-boulder" text="custom">b</xref>)
+            measured by a balloon-borne frost point hygrometer.
+            Blue curves and markers that start near the bottom of the chart and are labeled with "Ascent"
+            are measurements taken during the balloon's ascent,
+            and green curves with markers that start near the top of the chart and are labeled with "Descent"
+            are measurements taken during the balloon's descent.
+            Note that fractional volume concentrations are nearly identical to fractional concentrations in Earth's lower atmosphere.
+            See <xref ref="ch2-water-vapor-profile-figure-source" text="type-local">Figure sources</xref>.
+        </caption>
+        <sidebyside>
+            <figure xml:id="ch2-water-vapor-profile-figure-hilo">
+                <caption/>
+                <image source="images/ch2_fig19_water_vapor_hilo.png">
+                    <shortdescription>
+                        Vertical profile of tropospheric and stratospheric water vapor.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch2-water-vapor-profile-figure-boulder">
+                <caption/>
+                <image source="images/ch2_fig19_water_vapor_boulder.png">
+                    <shortdescription>
+                        Vertical profile of tropospheric and stratospheric water vapor.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        Notice in <xref ref="ch2-water-vapor-profile-figure" text="type-global" />
+        that water vapor concentration is maximized next to the ground where sources abound
+        and generally decreases with increasing altitude for several kilometers
+        before stabilizing at very low values at the highest altitudes shown.
+    </p>
+
+</subsection>

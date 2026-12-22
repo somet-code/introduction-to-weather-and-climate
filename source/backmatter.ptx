@@ -413,6 +413,12 @@
         A gas other than dinitrogen, dioxygen, and argon that makes up a very small portion of Earth's atmosphere.
       </p>
     </gi>
+    <gi xml:id="term-transpiration">
+      <title>transpiration</title>
+      <p>
+        Release of water from the stems, leaves, and flowers of plants to the atmosphere.
+      </p>
+    </gi>
     <gi xml:id="term-us-standard-atmosphere">
       <title>U.S. standard atmosphere</title>
       <p>
@@ -423,6 +429,18 @@
       <title>variable gas</title>
       <p>
         A gas with fractional concentration that can change significantly with time and/or space.
+      </p>
+    </gi>
+    <gi xml:id="term-water-cycle">
+      <title>water cycle</title>
+      <p>
+        Set of processes that transfer water through the Earth system.
+      </p>
+    </gi>
+    <gi xml:id="term-water-vapor">
+      <title>water vapor</title>
+      <p>
+        Gaseous state of water.
       </p>
     </gi>
     <gi xml:id="term-weather">
