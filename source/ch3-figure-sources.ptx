@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch3-section-figure-sources" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Figure sources</title>
+
+    <p>
+        <ol>
+            <li xml:id="ch3-forecast-figure-source">
+                <title>Weather forecast</title>
+                <p>
+                    In the public domain.
+                    Data and image provided by the National Weather Service
+                    <url href="https://forecast.weather.gov/MapClick.php?lat=45.4651&amp;lon=-98.4881">https://forecast.weather.gov/MapClick.php?lat=45.4651&amp;lon=-98.4881</url>
+                    from a forecast for Aberdeen, South Dakota, United States.
+                </p>
+            </li>
+        </ol>
+    </p>
+
+</section>

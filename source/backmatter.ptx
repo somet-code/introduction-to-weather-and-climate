@@ -95,6 +95,20 @@
         The scientific study of the chemistry and physics of atmospheres.
       </p>
     </gi>
+    <gi xml:id="term-atmospheric-state">
+      <title>atmospheric state</title>
+      <p>
+        Unique measurable conditions observed at a given time and location within an atmosphere.
+      </p>
+    </gi>
+    <gi xml:id="term-atmospheric-state-variable">
+      <title>atmospheric state variable</title>
+      <p>
+        Observable property of an atmosphere
+        that can take on different values at different times and locations
+        and can be measured at an instant in time without needing information about how they came to that condition.
+      </p>
+    </gi>
     <gi xml:id="term-atom">
       <title>atom</title>
       <p>
@@ -422,6 +436,13 @@
       <title>photodissociation</title>
       <p>
         Breakdown of a molecule into component parts upon absorption of one or more photons.
+      </p>
+    </gi>
+    <gi xml:id="term-physical-law">
+      <title>physical law</title>
+      <p>
+        General statement about the behavior of a portion of the physical world,
+        which often can be expressed by a mathematical equation.
       </p>
     </gi>
     <gi xml:id="term-physical-model">

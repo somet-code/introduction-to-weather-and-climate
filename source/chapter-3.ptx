@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="chapter-3" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Atmospheric State</title>
+
+  <introduction>
+    <p>
+        <term><xref ref="term-weather" text="custom">Weather</xref></term>
+        is the <term><xref ref="term-atmospheric-state" text="custom">atmospheric state</xref></term>
+        of Earth's atmosphere at a given time and place.
+        It is expressed via observed and predicted measurements of
+        <term><xref ref="term-atmospheric-state-variable" text="custom">atmospheric state variables</xref></term>
+        such as temperature,
+        pressure,
+        humidity,
+        and wind speed and wind direction.
+        Look at a weather observation or forecast from any source and for any time and location of your choice:
+        You will see atmospheric state communicated using these and other state variables.
+    </p>
+
+    <p>
+        We can see these and other state variables in an example of weather observations and predictions
+        produced by the National Weather Service (NWS)
+        in <xref ref="ch3-forecast-figure-a" text="type-global" /> below.
+        The figure shows atmospheric conditions observed at Aberdeen Regional Airport
+        in Aberdeen, South Dakota, United States
+        at 9:53 p.m. local time
+        on 16 September 2024
+        as well as a visual extended weather forecast for a nearby location for the next four days.
+    </p>
+
+    <p>
+        <xref ref="ch3-forecast-figure-b" text="type-global" /> below shows the detailed textual forecast for the rest of the night
+        and the next seven days
+        that enhances the visual extended weather forecast of <xref ref="ch3-forecast-figure-a" text="type-global" />.
+    </p>
+
+    <figure xml:id="ch3-forecast-figure">
+        <caption />
+            <stack>
+                <figure xml:id="ch3-forecast-figure-a">
+                    <caption>
+                        Weather conditions measured at Aberdeen Regional Airport
+                        in Aberdeen, South Dakota, United States
+                        at 9:53 p.m. local time
+                        on 16 September 2024
+                        and an extended forecast
+                        for a location 5 miles north-northeast of Aberdeen Regional Airport
+                        for the next four days.
+                        Information is presented textually and graphically.
+                        See <xref ref="ch3-forecast-figure-source" text="type-local">Figure Sources</xref>.
+                    </caption>
+                    <image source="images/ch3_fig1a_aberdeen_forecast.png">
+                        <shortdescription>
+                            Textual and graphical current and forecast weather conditions for a location
+                            in terms of state variables like temperature,
+                            relative humidity,
+                            dewpoint,
+                            wind speed,
+                            wind direction,
+                            pressure,
+                            visibility,
+                            sky cover,
+                            and precipitation.
+                        </shortdescription>
+                    </image>
+                </figure>
+                <figure xml:id="ch3-forecast-figure-b">
+                    <caption>
+                        Detailed textual 7-day extended forecast
+                        for a location 5 miles north-northeast of Aberdeen Regional Airport
+                        that corresponds to and expands upon the 5-day extended forecast
+                        shown in <xref ref="ch3-forecast-figure-a" text="custom">(a)</xref>.
+                        See <xref ref="ch3-forecast-figure-source" text="type-local">Figure Sources</xref>.
+                    </caption>
+                    <image source="images/ch3_fig1b_aberdeen_forecast_text.png">
+                        <shortdescription>
+                            Textual forecast weather conditions for a location
+                            in terms of state variables like temperature,
+                            wind speed,
+                            wind direction,
+                            sky cover,
+                            and precipitation.
+                        </shortdescription>
+                    </image>
+                </figure>
+            </stack>
+    </figure>
+
+    <p>
+        Notice the atmospheric state variables presented in the text and graphics of <xref ref="ch3-forecast-figure" text="type-global" />:
+        temperature,
+        pressure,
+        wind speed,
+        wind direction,
+        relative humidity (simply called "humidity" in this screenshot),
+        dewpoint,
+        visibility,
+        sky cover,
+        and precipitation.
+        As <xref ref="ch3-forecast-figure" text="type-global" /> implies,
+        these variables can be observed and measured for any given location at an instant in time as well as forecast at future times.
+    </p>
+
+    <p>
+        <url href="https://www.weather.gov/">Look up another NWS forecast</url> for a location of your choice,
+        and you will see the same state variables presented.
+        Go to another website,
+        such as <url href="https://weather.com/">The Weather Channel</url>
+        or <url href="https://www.wunderground.com/">Weather Underground</url>,
+        and look up another forecast:
+        While the information will be presented a bit differently depending on the source,
+        these atmospheric state variables will remain front and center.
+        Why do these variables dominate weather observations and forecasts from so many different sources?
+    </p>
+
+    <p>
+        While many other atmospheric state variables can be measured and predicted,
+        temperature,
+        pressure,
+        wind speed,
+        wind direction,
+        and others listed above
+        are most commonly cited in weather observations and forecasts
+        because they capture the aspects of the state of the atmosphere that most significantly impact our lives.
+        For example,
+        these variables affect our everyday decisions of what we will wear,
+        how and when we will travel,
+        what we will bring with us when we travel,
+        what activities we will choose to do or delay to a better time,
+        and how we will keep ourselves, our loved ones, and our residences safe.
+    </p>
+
+    <p>
+        These atmospheric state variables also significantly impact any sector,
+        industry,
+        business,
+        activity,
+        or structure
+        you can think of:
+        energy,
+        utilities,
+        transportation,
+        construction,
+        agriculture,
+        manufacturing,
+        retail,
+        tourism,
+        education,
+        sporting events,
+        healthcare,
+        government,
+        buildings and property,
+        and so on.
+    </p>
+
+    <p>
+        And conveniently,
+        these atmospheric state variables lend themselves well to applying
+        <term><xref ref="term-physical-law" text="custom">physical laws</xref></term>
+        from the fields of chemistry and physics to Earth's atmosphere
+        so we can understand how and why certain atmospheric states develop!
+        We will spend much of our time in this textbook with this type of application of atmospheric state variables.
+    </p>
+
+    <p>
+        To wrap things up, consider:
+        How do these variables tie back to <xref ref="chapter-2" text="type-global" />?
+    </p>
+
+    <p>
+        In <xref ref="chapter-2" text="type-global" />,
+        we discussed atmospheric composition,
+        focusing especially on the gases that make up air
+        and also touching on the particulate matter,
+        including clouds and precipitation,
+        that occupy some of the empty space between these gases.
+        The proportions,
+        spacing,
+        and movement of these different types of particles at any given time and place determine the atmosphere's state,
+        and these characteristics lend themselves well to measurement using atmospheric state variables
+        like temperature,
+        pressure,
+        wind speed,
+        wind direction,
+        and others listed above.
+    </p>
+
+    <p>
+        In this chapter,
+        we will begin to explore several of these atmospheric state variables
+        and the physical laws that govern them,
+        and we will return to them throughout the textbook.
+    </p>
+  </introduction>
+
+  <xi:include href="ch3-figure-sources.ptx" />
+
+</chapter>
