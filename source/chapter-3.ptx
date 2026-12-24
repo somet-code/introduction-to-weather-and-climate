@@ -194,6 +194,7 @@
     </p>
   </introduction>
 
+  <xi:include href="ch3-kinetic-theory.ptx" />
   <xi:include href="ch3-figure-sources.ptx" />
 
 </chapter>

@@ -241,6 +241,12 @@
         State of matter characterized by freely moving particles.
       </p>
     </gi>
+    <gi xml:id="term-gas-mixture">
+      <title>gas mixture</title>
+      <p>
+        Gas composed of multiple types of atoms and/or molecules.
+      </p>
+    </gi>
     <gi xml:id="term-gravitational-force">
       <title>gravitational force</title>
       <p>
@@ -473,6 +479,12 @@
       <title>proton</title>
       <p>
         A positively-charged subatomic particle.
+      </p>
+    </gi>
+    <gi xml:id="term-pure-gas">
+      <title>pure gas</title>
+      <p>
+        Gas composed of only one type of atom or molecule.
       </p>
     </gi>
     <gi xml:id="term-regional-climate">

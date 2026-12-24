@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch3-section-kinetic-theory" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Kinetic theory of gases</title>
+
+    <p>
+        In <xref ref="ch2-section-chemistry-overview" text="custom">Chapter 2</xref>,
+        we learned that matter<mdash />which is any substance with mass and volume<mdash />can exist in solid,
+        liquid,
+        or gaseous states.
+        In particular,
+        a gas is a collection of many very small particles that move freely relative to each other.
+        These particles give a gas its mass and volume,
+        and their free movement allows the gas to expand to fill any larger volume within which it is contained
+        or to contract if it is forced into a smaller container.
+    </p>
+
+    <p>
+        Gas particles can be atoms or molecules.
+        A <term><xref ref="term-pure-gas" text="custom">pure gas</xref></term> is composed of only one type of atom or molecule,
+        while a <term><xref ref="term-gas-mixture" text="custom">gas mixture</xref></term> is comprised of multiple types of atoms and/or molecules.
+        As discussed in <xref ref="ch2-section-general-overview-atmosphere-composition" text="custom">Chapter 2</xref>,
+        the gas mixture that comprises Earth's atmosphere is called air.
+    </p>
+
+</section>
