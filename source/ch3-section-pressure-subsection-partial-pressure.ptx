@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch3-section-pressure-subsection-partial-pressure" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Partial pressure</title>
+
+    <p>
+        While a pure gas is composed of a single type of gas,
+        most gases<mdash />including air!<mdash />are mixtures of multiple types of gases.
+        The gas and atmospheric pressures discussed above are <em>total</em> pressures,
+        which means they are exerted by all the different types of gases present in a gas mixture.
+        If we wish to know how much pressure each individual type of gas in a mixture contributes to the total gas pressure,
+        we can use Dalton's law of partial pressures
+        to decompose a total gas pressure into the pressures exerted by individual gases in a gas mixture.
+    </p>
+
+    <p>
+        <term><xref ref="term-daltons-law-of-partial-pressures" text="custom">Dalton's law of partial pressures</xref></term>
+        states that the total pressure of a gas mixture equals the sum of the partial pressures of the individual constituent gases.
+        For a gas mixture made up of <m>n</m> different types of gases:
+    </p>
+
+    <p>
+        <md xml:id="ch3-daltons-law-of-partial-pressures-equation">
+            <m>
+                p = p_1 + p_2 + \dots + p_n
+            </m>
+        </md>
+    </p>
+
+    <p>
+        where <m>p</m> is the total pressure of the gas mixture
+        (identical to the gas pressure discussed above)
+        and each <m>p_i</m> is the partial pressure exerted by the <m>i</m>th gas within the mixture.
+        For example,
+        if a gas mixture is composed of carbon dioxide (<m>\ce{CO2}</m>)
+        and dinitrogen (<m>\ce{N2}</m>)<mdash />such as we find
+        <url href="https://en.wikipedia.org/wiki/Atmosphere_of_Venus">in Venus's atmosphere</url><mdash />then
+        <m>n = 2</m> since the mixture is made of two different types of gases,
+        and its total pressure is expressed as the sum of its partial pressures of carbon dioxide,
+        called <m>p_{CO2}</m>,
+        and dinitrogen,
+        called <m>p_{N2}</m>:
+    </p>
+
+    <p>
+        <md>
+            p = p_{CO2} + p_{N2}
+        </md>
+    </p>
+
+    <p>
+        A convenient result of Dalton's law is that,
+        if we know the total pressure of a gas mixture and the fractional concentration of each individual gas in the mixture,
+        we can calculate the partial pressure of each individual gas using the formula
+    </p>
+
+    <p>
+        <md xml:id="ch3-partial-pressure-equation">
+                p_i = c_i \times p
+        </md>
+    </p>
+
+    <p>
+        where <m>p_i</m> is the partial pressure of the <m>i</m>th gas within the mixture,
+        <m>c_i</m> is the fractional concentration of this gas,
+        and <m>p</m> is the total pressure of the gas mixture.
+        For example,
+        if the gas mixture discussed above has pressure <m>p = 93000 \; \text{hPa}</m>
+        (such as we find <url href="https://en.wikipedia.org/wiki/Atmosphere_of_Venus">on Venus's surface</url>)
+        and carbon dioxide makes up 96.5% of the mixture
+        and dinitrogen makes up 3.5% of the mixture,
+        we first must convert these percentages to decimals by dividing their numerical values by 100:
+    </p>
+
+    <p>
+        <md>
+            c_{CO2} = \frac{96.5}{100} = 0.965
+        </md>
+    </p>
+
+    <p>
+        and
+    </p>
+
+    <p>
+        <md>
+            c_{N2} = \frac{3.5}{100} = 0.035
+        </md>
+    </p>
+
+    <p>
+        Then we can use these decimal fractional concentrations to calculate the partial pressures
+    </p>
+
+    <p>
+        <md>
+            p_{CO2} = c_{CO2} \times p = 0.965 \times 93000 \; \text{hPa} = (0.965 \times 93000) \; \text{hPa} = 89745 \; \text{hPa}
+        </md>
+    </p>
+
+    <p>
+        and
+    </p>
+
+    <p>
+        <md>
+            p_{N2} = c_{N2} \times p = 0.035 \times 93000 \; \text{hPa} = (0.035 \times 93000) \; \text{hPa} = 3255 \; \text{hPa}
+        </md>
+    </p>
+
+    <p>
+        We can check our work by verifying these partial pressures sum to the total pressure:
+    </p>
+
+    <p>
+        <md>
+            p = p_{CO2} + p_{N2} = 89745 \; \text{hPa} + 3255 \; \text{hPa} = 93000 \; \text{hPa}
+        </md>
+    </p>
+
+    <p>
+        Summation of partial pressures to produce total pressure is a convenient method to check our work.
+    </p>
+
+    <p>
+        In Chapter 6,
+        we will return to the concept of partial pressure
+        specifically for water vapor,
+        which makes up a very small yet very meteorologically and climatically significant portion of Earth's atmosphere.
+        As we will see in Chapter 6,
+        the partial pressure of water vapor is a fundamental measure of humidity.
+    </p>
+
+</subsection>

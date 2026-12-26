@@ -227,4 +227,6 @@
         </p>
     </introduction>
 
+    <xi:include href="ch3-section-pressure-subsection-partial-pressure.ptx" />
+
 </section>
