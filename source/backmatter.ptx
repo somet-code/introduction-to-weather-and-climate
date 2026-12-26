@@ -18,6 +18,12 @@
 
   <glossary>
     <title>Glossary</title>
+    <gi xml:id="term-absolute-zero">
+      <title>absolute zero</title>
+      <p>
+        Temperature of 0 K, which reflects no motion of the particles making up a gas.
+      </p>
+    </gi>
     <gi xml:id="term-acid-rain">
       <title>acid rain</title>
       <p>
@@ -331,6 +337,12 @@
       <title>Kármán line</title>
       <p>
         The altitude of 100 km above Earth's mean sea level that many organizations accept as the the edge of outer space.
+      </p>
+    </gi>
+    <gi xml:id="term-kelvin">
+      <title>kelvin</title>
+      <p>
+        Unit of the Kelvin scale for temperature; given by the symbol K.
       </p>
     </gi>
     <gi xml:id="term-kinetic">

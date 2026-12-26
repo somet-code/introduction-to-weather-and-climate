@@ -50,7 +50,7 @@
         (There are other instruments that can measure temperature indirectly,
         such as thermistors,
         thermocouples,
-        bimatellic strips,
+        bimetallic strips,
         and infrared sensors.
         The last of this list measures the infrared radiation emitted by matter and estimates the corresponding temperature;
         we will explore why this is possible in Chapter 4.)
@@ -92,5 +92,89 @@
             </shortdescription>
         </image>
     </figure>
+
+    <p>
+        Readers from any country likely will be least familiar with the Kelvin scale,
+        which gives temperature values followed by the unit <term><xref ref="term-kelvin" text="custom">kelvin</xref></term>,
+        which is written as as the suffix K
+        with a space between the temperature value and the unit
+        (e.g., 283.15 K, not 283.15K).
+        Although the Kelvin scale is least familiar in everyday settings,
+        scientists prefer it over the Celsius and Fahrenheit scales
+        because the temperature 0 K reflects no motion of the particles making up a collection of matter,
+        whereas the particles making of a collection of matter with temperature 0°C or 0°F still are in motion.
+        Therefore,
+        the temperature 0 K,
+        called <term><xref ref="term-absolute-zero" text="custom">absolute zero</xref></term>,
+        reflects no motion and therefore no kinetic energy.
+    </p>
+
+    <p>
+        The Celsius scale is convenient
+        because the temperatures 0°C and 100°C correspond to the normal freezing and boiling points,
+        respectively,
+        of water under standard atmospheric conditions.
+        Furthermore,
+        temperature measured in degrees Celsius converts readily to its corresponding Kelvin temperature
+        through simple addition via the formula
+    </p>
+
+    <p>
+        <md xml:id="ch3-celsius-to-kelvin-eqn">
+            K = C + 273.15
+        </md>
+    </p>
+
+    <p>
+        where <m>C</m> is the temperature given according to the Celsius scale
+        and <m>K</m> is the equivalent temperature converted to the Kelvin scale.
+    </p>
+
+    <p>
+        The Celsius scale also converts to the Fahrenheit scale via the formula
+    </p>
+
+    <p>
+        <md xml:id="ch3-celsius-to-fahrenheit-eqn">
+            F = \frac{9}{5}C + 32
+        </md>
+    </p>
+
+    <p>
+        where <m>C</m> again is the temperature given according to the Celsius scale
+        and and <m>F</m> is the equivalent temperature converted to the Fahrenheit scale.
+    </p>
+
+    <p>
+        Either of these temperature conversion equations can be algebraically rearranged to produce conversions in the reverse directions,
+        i.e.,
+        from Kelvin to degrees Celsius and from degrees Fahrenheit to degrees Celsius,
+        respectively.
+    </p>
+
+    <p>
+        The Fahrenheit scale arguably is not as mathematically convenient as the Celsius scale,
+        as the temperature values that correspond to the normal freezing and boiling points of water under standard atmospheric conditions
+        are not as arithmetically simple:
+        The normal freezing point of water is 32°F and the normal boiling point of water is 212°F,
+        compared to 0°C and 100°C,
+        respectively.
+    </p>
+
+    <p>
+        Absolute zero,
+        the normal freezing and boiling points of water,
+        and Earth's average surface temperature
+        make good reference points for comparing the different temperature scales.
+        For further reference,
+        the <url href="https://en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth">coldest temperature recorded directly on Earth's surface</url> was -89.2°C
+        (equivalent to -128.56°F and 183.95 K)
+        at Vostok Station in Antarctica,
+        and the <url href="https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth">hottest temperature recorded directly on Earth's surface</url> was 56.7°C
+        (equivalent to 134.06°F and 329.85 K)
+        at Furnace Creek Ranch in Death Valley, California, United States.
+        Usually,
+        surface temperatures are much more comfortable than these extremes!
+    </p>
 
 </section>
