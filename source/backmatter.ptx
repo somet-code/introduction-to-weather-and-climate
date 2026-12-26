@@ -221,6 +221,18 @@
         A model that abstracts its real-life counterpart, which may not have corporeal form.
       </p>
     </gi>
+    <gi xml:id="term-degree-celsius">
+      <title>degree Celsius</title>
+      <p>
+        Unit of the Celsius scale for temperature; given by the symbol °C.
+      </p>
+    </gi>
+    <gi xml:id="term-degree-fahrenheit">
+      <title>degree Fahrenheit</title>
+      <p>
+        Unit of the Fahrenheit scale for temperature; given by the symbol °F.
+      </p>
+    </gi>
     <gi xml:id="term-earth-gravitational-force">
       <title>Earth gravitational force</title>
       <p>
@@ -569,6 +581,12 @@
       <title>state</title>
       <p>
         Manner in which the particles composing matter are arranged relative to each other.
+      </p>
+    </gi>
+    <gi xml:id="term-temperature">
+      <title>temperature</title>
+      <p>
+        Measure of the mean kinetic energy of the particles composing a coherent volume of matter.
       </p>
     </gi>
     <gi xml:id="term-terminal-velocity">

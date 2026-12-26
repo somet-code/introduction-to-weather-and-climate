@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch3-section-temperature" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Temperature</title>
+
+    <p>
+        The <term><xref ref="term-temperature" text="custom">temperature</xref></term> <m>T</m>
+        of a gas reflects the mean (average) kinetic energy of its particles.
+        Since kinetic energy is the energy matter possesses due to its motion,
+        the temperature of a gas is a statistical measure of how quickly its particles are moving on average:
+        The faster the particles making up a gas move on average,
+        the warmer the temperature of the gas.
+    </p>
+
+    <p>
+        Note the definition of temperature is based on <em>average</em> particle motion.
+        At any given moment:
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                some gas particles will be moving faster than the average speed
+                and have greater than average kinetic energy;
+            </li>
+            <li>
+                others will be moving slower than the average speed
+                and have lesser than average kinetic energy;
+                and
+            </li>
+            <li>
+                some will be moving at the average speed and have average kinetic energy.
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        Since we are focusing on the characteristics of a volume composed of many gas particles
+        rather than on the individual particles themselves,
+        we can ignore these variations among particles
+        and simply work with their average motion and kinetic energy.
+    </p>
+
+    <p>
+        We perceive the temperature of matter as "hotness" or "coldness"
+        when our skin makes contact with it
+        and experiences collisions with the moving particles making up that matter.
+        In the same way,
+        temperature often is measured using thermometers.
+        (There are other instruments that can measure temperature indirectly,
+        such as thermistors,
+        thermocouples,
+        bimatellic strips,
+        and infrared sensors.
+        The last of this list measures the infrared radiation emitted by matter and estimates the corresponding temperature;
+        we will explore why this is possible in Chapter 4.)
+    </p>
+
+    <p>
+        The most common scales used to measure temperature are the Celsius,
+        Fahrenheit,
+        and Kelvin scales.
+        As implied by <xref ref="ch3-temperature-scale-figure" text="type-global" /> below,
+        readers who have spent a long time in the United States likely will be most familiar with the Fahrenheit scale,
+        which gives numerical temperature values followed by the unit degree Fahrenheit,
+        which is written as the suffix °F
+        with no space between the temperature value and the unit
+        (e.g., 50°F, not 50 °F).
+        Readers who have spent a long time in almost any other country likely will be most familiar with the Celsius scale,
+        which gives numerical temperature values followed by the unit degree Celsius,
+        which is written as the suffix °C
+        with no space between the temperature value and the unit
+        (e.g., 10°C, not 10 °C).
+    </p>
+
+    <figure xml:id="ch3-temperature-scale-figure">
+        <caption>
+            Global map of countries that use the Fahrenheit and Celsius scale to measure temperature.
+            Dark green shading in the United States,
+            Belize,
+            and Liberia
+            (indicated by labeled arrows)
+            as well as dark green circles over islands
+            indicate countries that officially use the Fahrenheit scale rather than the Celsius scale.
+            Lighter green circles over islands indicate countries that officially use both the Fahrenheit and Celsius scales.
+            Countries without green shading officially use the Celsius scale rather than the Fahrenheit scale.
+            See <xref ref="ch3-temperature-scale-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <image source="images/ch3_fig3_temperatures_scales_by_country_modified.png" width="80%">
+            <shortdescription>
+                Animation of red and blue circles moving and colliding randomly within a square.
+            </shortdescription>
+        </image>
+    </figure>
+
+</section>
