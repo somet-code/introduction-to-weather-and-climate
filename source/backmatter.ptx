@@ -221,6 +221,12 @@
         A model that abstracts its real-life counterpart, which may not have corporeal form.
       </p>
     </gi>
+    <gi xml:id="term-earth-gravitational-force">
+      <title>Earth gravitational force</title>
+      <p>
+        Attractive force due to Earth's mass that pulls physical bodies toward Earth's center.
+      </p>
+    </gi>
     <gi xml:id="term-electron">
       <title>electron</title>
       <p>
@@ -250,7 +256,7 @@
     <gi xml:id="term-gravitational-force">
       <title>gravitational force</title>
       <p>
-        The attractive force due to a physical body's mass that pulls other physical bodies toward its center.
+        Attractive force due to a physical body's mass that pulls other physical bodies toward its center.
       </p>
     </gi>
     <gi xml:id="term-greenhouse-gas">
@@ -290,6 +296,12 @@
         An instrument that measures humidity.
       </p>
     </gi>
+    <gi xml:id="term-ideal-gas">
+      <title>ideal gas</title>
+      <p>
+        Gas with composition and behavior governed perfectly by the kinetic theory of gases.
+      </p>
+    </gi>
     <gi xml:id="term-ice-crystal">
       <title>ice crystal</title>
       <p>
@@ -307,6 +319,24 @@
       <title>Kármán line</title>
       <p>
         The altitude of 100 km above Earth's mean sea level that many organizations accept as the the edge of outer space.
+      </p>
+    </gi>
+    <gi xml:id="term-kinetic">
+      <title>kinetic</title>
+      <p>
+        In motion.
+      </p>
+    </gi>
+    <gi xml:id="term-kinetic-energy">
+      <title>kinetic energy</title>
+      <p>
+        Energy matter possesses due to its motion.
+      </p>
+    </gi>
+    <gi xml:id="term-kinetic-theory-of-gases">
+      <title>kinetic theory of gases</title>
+      <p>
+        Model of gas properties based on assumptions about their composition and behaviors.
       </p>
     </gi>
     <gi xml:id="term-limb">
@@ -487,10 +517,28 @@
         Gas composed of only one type of atom or molecule.
       </p>
     </gi>
+    <gi xml:id="term-random">
+      <title>random</title>
+      <p>
+        Without a pattern.
+      </p>
+    </gi>
+    <gi xml:id="term-real-gas">
+      <title>real gas</title>
+      <p>
+        Gas with composition and behavior that do not perfectly fit the kinetic theory of gases.
+      </p>
+    </gi>
     <gi xml:id="term-regional-climate">
       <title>regional climate</title>
       <p>
         The climate of a contiguous area with similar geographic characteristics.
+      </p>
+    </gi>
+    <gi xml:id="term-rotation">
+      <title>rotation</title>
+      <p>
+        Spin about an axis.
       </p>
     </gi>
     <gi xml:id="term-secondary-particulates">
@@ -547,6 +595,12 @@
         A gas other than dinitrogen, dioxygen, and argon that makes up a very small portion of Earth's atmosphere.
       </p>
     </gi>
+    <gi xml:id="term-translation">
+      <title>translation</title>
+      <p>
+        Movement in a straight line.
+      </p>
+    </gi>
     <gi xml:id="term-transpiration">
       <title>transpiration</title>
       <p>
@@ -583,10 +637,22 @@
         Gaseous state of water.
       </p>
     </gi>
+    <gi xml:id="term-vibration">
+      <title>vibration</title>
+      <p>
+        Oscillation about a fixed reference point.
+      </p>
+    </gi>
     <gi xml:id="term-weather">
       <title>weather</title>
       <p>
         The state of Earth's atmosphere in a localized geographic area at a moment in time or averaged over a short period of time.
+      </p>
+    </gi>
+    <gi xml:id="term-wind">
+      <title>wind</title>
+      <p>
+        The organized, force-driven motion of a volume of air in a planet's atmosphere relative to the planet's surface.
       </p>
     </gi>
   </glossary>

@@ -23,4 +23,178 @@
         the gas mixture that comprises Earth's atmosphere is called air.
     </p>
 
+    <p>
+        Because gas particles are too small to see with the naked eye,
+        we might imagine the gases that make up Earth's atmosphere as hovering inertly over the planet,
+        bound to it by <term><xref ref="term-earth-gravitational-force" text="custom">Earth's gravitational force</xref></term>.
+        But even on calm days without wind,
+        these gas particles are constantly active!
+        Specifically,
+        they are <term><xref ref="term-kinetic" text="custom">kinetic</xref></term>,
+        which means they are in motion.
+        In the absence of wind,
+        their motions are completely <term><xref ref="term-random" text="custom">random</xref></term>,
+        which means without any discernible pattern.
+        These random motions occur in up to three ways<mdash />all gas particles
+        <term><xref ref="term-translation" text="custom">translate</xref></term> through the atmosphere,
+        and those that are molecules additionally can
+        <term><xref ref="term-rotation" text="custom">rotate</xref></term>
+        and <term><xref ref="term-vibration" text="custom">vibrate</xref></term><mdash />and
+        these motions contribute to the <term><xref ref="term-kinetic-energy" text="custom">kinetic energy</xref></term> of the gas.
+    </p>
+
+    <p>
+        If a force causes many of the gas particles making up the air to move together in an organized way,
+        we call this motion <term><xref ref="term-wind" text="custom">wind</xref></term>.
+        Wind further increases the kinetic energy of the air!
+        We will focus on wind later in this textbook,
+        especially in Chapter 9.
+        For now,
+        we will focus on the random motions of gas particles that always are present,
+        even without wind.
+    </p>
+
+    <p>
+        Because individual gas particles are tiny,
+        any given particle alone does not contribute much to the air.
+        Only when many particles are considered together do measurements related to their mass,
+        volume,
+        and movement become meaningful.
+        We can discuss large-scale properties of gases like the air as a whole,
+        rather than focus on the masses and various random motions of individual particles,
+        using atmospheric state variables like temperature and pressure.
+        The definitions of temperature and pressure follow from the kinetic theory of gases.
+    </p>
+
+    <p>
+        The <term><xref ref="term-kinetic-theory-of-gases" text="custom">kinetic theory of gases</xref></term>
+        makes the following statements about gases.
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    Gases are composed of very small particles.
+                </p>
+            </li>
+            <li>
+                <p>
+                    These particles are in constant random motion.
+                </p>
+            </li>
+            <li>
+                <p>
+                    These particles generally are separated from each other by distances much larger than their widths.
+                </p>
+            </li>
+            <li>
+                <p>
+                    These particles are not attracted to each other,
+                    to any container that surrounds them,
+                    or to any other matter near them.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Due to their random motion,
+                    these particles collide with each other,
+                    with the boundaries of any container that surrounds them,
+                    and with any other matter they encounter in their path.
+                    These collisions are perfectly elastic,
+                    which means the total kinetic energy of the colliding bodies does not change.
+                    But the particles do change direction upon impact!
+                    Thus,
+                    a gas particle moves in a straight line until colliding with another body,
+                    and then it continues moving in a new direction determined by the collision.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Besides collisions,
+                    the gas particles do not otherwise interact with each other,
+                    with their container,
+                    or with any other matter.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        Although <xref ref="ch3-random-motion-figure" text="type-global" /> below is a very simple depiction of a gas,
+        it captures the principles and consequences of the kinetic theory of gases well.
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    The gas particles are in constant random motion.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The gas particles frequently collide with each other and with the boundaries of their container,
+                    but they do not bond or react with each other or with their container:
+                    They simply bounce apart.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Since gas particles are very small,
+                    they are very far apart from each other except during collisions,
+                    and so most of the volume inside the container is empty space,
+                    with the particles themselves making up very little of the total volume.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Because the gas particles move continuously and randomly
+                    and bounce apart after colliding with each other and their container,
+                    they spread through the container rather than clustering together in a small portion of it.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <figure xml:id="ch3-random-motion-figure">
+        <caption>
+            Animation of gas particles represented by small red and blue circles
+            moving continuously randomly within a container represented by a square
+            and colliding with each other and with the sides of the container.
+            See <xref ref="ch3-random-motion-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <image source="images/ch3_fig2_brownian_motion.gif" width="50%">
+            <shortdescription>
+                Animation of red and blue circles moving and colliding randomly within a square.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        The kinetic theory of gases is a simplified model of gases.
+        In reality,
+        many gas particles are attracted to each other or to their containers,
+        and this can lead to chemical reactions,
+        phase transitions,
+        cohesion,
+        and adhesion.
+        Furthermore,
+        total kinetic energy is not conserved during collisions,
+        and this causes particles to slow down as well as change direction.
+        Thus,
+        we can say an imaginary <term><xref ref="term-ideal-gas" text="custom">ideal gas</xref></term>
+        perfectly fits the kinetic theory of gases,
+        while <term><xref ref="term-real-gas" text="custom">real gases</xref></term> do not.
+    </p>
+
+    <p>
+        Fortunately,
+        real gases<mdash />including air and the individual gases that make it up<mdash />behave similarly to ideal gases
+        under most natural conditions found on Earth,
+        and so the kinetic theory of gases is a very powerful model.
+        In fact,
+        it enables us to define temperature and pressure for gases and measure them!
+    </p>
+
 </section>
