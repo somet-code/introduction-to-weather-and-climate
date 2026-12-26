@@ -95,6 +95,12 @@
         before it is transformed into another substance or removed from the atmosphere by a sink.
       </p>
     </gi>
+    <gi xml:id="term-atmospheric-pressure">
+      <title>atmospheric pressure</title>
+      <p>
+        Fluid pressure exerted by an atmosphere as a consequence of its moving particles colliding with surfaces.
+      </p>
+    </gi>
     <gi xml:id="term-atmospheric-science">
       <title>atmospheric science</title>
       <p>
@@ -314,6 +320,13 @@
         Dry and wetted particulate matter that lowers visibility.
       </p>
     </gi>
+    <gi xml:id="term-hectopascal">
+      <title>hectopascal</title>
+      <p>
+        A non-standard unit of pressure, where <m>1 \; \text{hPa} = 100 \; \text{Pa}</m>;
+        indicated by the abbreviation hPa following a numerical value of pressure.
+      </p>
+    </gi>
     <gi xml:id="term-heteronuclear-molecule">
       <title>heteronuclear molecule</title>
       <p>
@@ -344,16 +357,23 @@
         An instrument that measures humidity.
       </p>
     </gi>
+      <gi xml:id="term-ice-crystal">
+      <title>ice crystal</title>
+      <p>
+        Very small solid water particle that is part of a cloud, fog, or mist.
+      </p>
+    </gi>
     <gi xml:id="term-ideal-gas">
       <title>ideal gas</title>
       <p>
         Gas with composition and behavior governed perfectly by the kinetic theory of gases.
       </p>
     </gi>
-    <gi xml:id="term-ice-crystal">
-      <title>ice crystal</title>
+    <gi xml:id="term-inches-of-mercury">
+      <title>inches of mercury</title>
       <p>
-        Very small solid water particle that is part of a cloud, fog, or mist.
+        A non-standard unit of pressure;
+        indicated by the abbreviation in of Hg following a numerical value of pressure.
       </p>
     </gi>
     <gi xml:id="term-interparticle-attraction">
@@ -373,6 +393,13 @@
       <title>kelvin</title>
       <p>
         Unit of the Kelvin scale for temperature; given by the symbol K.
+      </p>
+    </gi>
+    <gi xml:id="term-kilopascal">
+      <title>kilopascal</title>
+      <p>
+        A non-standard unit of pressure, where <m>1 \, \text{kPa} = 1000 \, \text{Pa}</m>;
+        indicated by the abbreviation kPa following a numerical value of pressure.
       </p>
     </gi>
     <gi xml:id="term-kinetic">
@@ -428,6 +455,13 @@
       <title>micrometer</title>
       <p>
         One one-millionth of a meter.
+      </p>
+    </gi>
+    <gi xml:id="term-millibar">
+      <title>millibar</title>
+      <p>
+        A non-standard unit of pressure, where <m>1 \; \text{mb} = 1 \; \text{hPa} =100 \; \text{Pa}</m>;
+        indicated by the abbreviation mb or mbar following a numerical value of pressure.
       </p>
     </gi>
     <gi xml:id="term-millimeter">
@@ -514,6 +548,13 @@
       <title>particulate matter</title>
       <p>
         Also called particulates; solid and liquid particles dispersed throughout a fluid.
+      </p>
+    </gi>
+    <gi xml:id="term-pascal">
+      <title>pascal</title>
+      <p>
+        The standard unit of pressure according to the International System of Units;
+        indicated by the abbreviation Pa following a numerical value of pressure.
       </p>
     </gi>
     <gi xml:id="term-permanent-gas">

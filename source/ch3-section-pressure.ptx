@@ -145,6 +145,86 @@
         In cases where pressure is measured with a pressure gauge,
         it typically is expressed in pounds per square inch (psi).
     </p>
+
+    <p>
+        Earth's atmosphere is a fluid composed mainly of gas particles,
+        with smaller numbers of small liquid and solid particles.
+        Because its constituent particles constantly move<mdash />even in the absence of wind<mdash />and
+        collide with the ground,
+        trees,
+        mountains,
+        buildings,
+        people, etc.,
+        the atmosphere exerts fluid pressure,
+        which we call <term><xref ref="term-atmospheric-pressure" text="custom">atmospheric pressure</xref></term>.
+    </p>
+
+    <p>
+        There are many units with which we can measure atmospheric pressure.
+        Weather reports<mdash />including that shown in <xref ref="ch3-forecast-figure" text="type-global" /><mdash />often
+        express atmospheric pressure in <term><xref ref="term-inches-of-mercury" text="custom">inches of mercury</xref></term>
+        (in of Hg, where <m>\ce{Hg}</m> is the atomic symbol for mercury;
+        often, we simply use in for inches).
+        This unit hearkens back to a time when pressure was measured with mercury barometers
+        by tracking the amount of distance liquid mercury moved in a vacuum tube in response to changes in atmospheric pressure.
+        Modern barometers and pressure sensors no longer use mercury,
+        but the unit of measure has persisted.
+    </p>
+
+    <p>
+        Scientists express atmospheric pressure in <term><xref ref="term-pascal" text="custom">pascals</xref></term> (Pa).
+        In the United States,
+        atmospheric scientists go a step farther and express atmospheric pressure in
+        <term><xref ref="term-hectopascal" text="custom">hectopascals</xref></term> (hPa),
+        where
+    </p>
+
+    <p>
+        <md xml:id="ch3-hpa-to-pa-eqn">
+            1 \; \text{hPa} = 100 \; \text{Pa}
+        </md>
+    </p>
+
+    <p>
+        Atmospheric scientists prefer hectopascals to pascals
+        because typical values of atmospheric pressure measured using pascals are quite large,
+        and converting to a bigger unit makes the numbers smaller and therefore more intuitive,
+        as we will explore below.
+        Additionally,
+        changes in atmospheric pressure tend to be quite small,
+        and these numbers would be non-intuitively small if given in pascals.
+        The hectopascal is equivalent to the <term><xref ref="term-millibar" text="custom">millibar</xref></term> (mb),
+        which is an older unit but still commonly used in many weather reports.
+    </p>
+
+    <p>
+        <md xml:id="ch3-hpa-to-mb-eqn">
+            1 \; \text{hPa} = 1 \; \text{mb}
+        </md>
+    </p>
+
+    <p>
+        Outside the United States,
+        atmospheric scientists often express atmospheric pressure in
+        <term><xref ref="term-kilopascal" text="custom">kilopascals</xref></term> (kPa),
+        where
+    </p>
+
+    <p>
+        <md xml:id="ch3-kpa-to-pa-eqn">
+            1 \; \text{kPa} = 1000 \; \text{Pa}
+        </md>
+    </p>
+
+    <p>
+        It follows that
+    </p>
+
+    <p>
+        <md xml:id="ch3-kpa-to-hpa-eqn">
+            1 \; \text{kPa} = 10 \; \text{hPa}
+        </md>
+    </p>
     </introduction>
 
 </section>
