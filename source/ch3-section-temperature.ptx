@@ -88,7 +88,13 @@
         </caption>
         <image source="images/ch3_fig3_temperatures_scales_by_country_modified.png" width="80%">
             <shortdescription>
-                Animation of red and blue circles moving and colliding randomly within a square.
+                Global map with countries shaded in light gray,
+                light green,
+                or dark green
+                to indicate official use of the Celsius scale,
+                both the Celsius and Fahrenheit scales,
+                and the Fahrenheit scale,
+                respectively.
             </shortdescription>
         </image>
     </figure>

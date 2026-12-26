@@ -152,6 +152,12 @@
         An instrument that measures atmospheric pressure.
       </p>
     </gi>
+    <gi xml:id="term-blood-pressure">
+      <title>blood pressure</title>
+      <p>
+        Fluid pressure exerted by blood particles as they impact blood vessel walls.
+      </p>
+    </gi>
     <gi xml:id="term-carbon-cycle">
       <title>carbon cycle</title>
       <p>
@@ -251,6 +257,18 @@
         A negatively-charged subatomic particle.
       </p>
     </gi>
+    <gi xml:id="term-fluid">
+      <title>fluid</title>
+      <p>
+        Category of matter that flows and deforms without returning to an original shape.
+      </p>
+    </gi>
+    <gi xml:id="term-fluid-pressure">
+      <title>fluid pressure</title>
+      <p>
+        Force per unit area applied perpendicular to a surface by the particles of a fluid as they collide with the surface.
+      </p>
+    </gi>
     <gi xml:id="term-fractional-concentration">
       <title>fractional concentration</title>
       <p>
@@ -269,6 +287,12 @@
       <title>gas mixture</title>
       <p>
         Gas composed of multiple types of atoms and/or molecules.
+      </p>
+    </gi>
+    <gi xml:id="term-gas-pressure">
+      <title>gas pressure</title>
+      <p>
+        Pressure exerted by gas particles as they collide with surfaces.
       </p>
     </gi>
     <gi xml:id="term-gravitational-force">
@@ -300,6 +324,12 @@
       <title>homonuclear molecule</title>
       <p>
         Also called an elemental molecule; molecule consisting of atoms of the same type.
+      </p>
+    </gi>
+    <gi xml:id="term-hydraulics">
+      <title>hydraulics</title>
+      <p>
+        Use of fluid pressure to accomplish mechanical work.
       </p>
     </gi>
     <gi xml:id="term-hydrometeor">
@@ -515,6 +545,12 @@
       <title>precipitation</title>
       <p>
         A collection of water-based particles that are heavy enough to fall through Earth's atmosphere towards the planet's surface.
+      </p>
+    </gi>
+    <gi xml:id="term-pressure">
+      <title>pressure</title>
+      <p>
+        Force per unit area applied perpendicular to a surface.
       </p>
     </gi>
     <gi xml:id="term-primary-particulates">

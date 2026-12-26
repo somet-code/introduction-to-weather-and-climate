@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch3-section-pressure" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Pressure</title>
+
+    <introduction>
+        <p>
+            <term><xref ref="term-pressure" text="custom">Pressure</xref></term> <m>p</m>
+            is force applied perpendicular to a surface,
+            divided by the area of the surface:
+        </p>
+
+        <p>
+            <md xml:id="ch3-pressure-eqn">
+                p = \frac{F}{A}
+            </md>
+        </p>
+
+        <p>
+            where <m>p</m> is pressure,
+            <m>F</m> is force,
+            and <m>A</m> is the area over which force <m>F</m> is applied.
+            The division of force by area means pressure is interpreted as "force per unit area,"
+            where "per" indicates division.
+        </p>
+
+        <p>
+            If a person presses their hand directly against a surface,
+            such as a wall or a tabletop,
+            they exert pressure on the surface,
+            with the exact amount of pressure equal to
+            the force they apply against the surface
+            divided by the surface area their hand covers
+            (<xref ref="ch3-pressure-hand-figure" text="type-global" />).
+            The harder they press their hand,
+            the greater the pressure they exert;
+            as they let up their hand,
+            the pressure they exert lessens.
+        </p>
+
+    <figure xml:id="ch3-pressure-hand-figure">
+        <caption>
+            Photograph of two hands pressing against a board
+            with greater force indicated by thick red arrows
+            (<xref ref="ch3-pressure-hand-figure-a" text="custom">a</xref>)
+            and with lesser force indicated by thin yellow arrows
+            (<xref ref="ch3-pressure-hand-figure-b" text="custom">b</xref>).
+            See <xref ref="ch3-pressure-hand-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <sidebyside>
+            <figure xml:id="ch3-pressure-hand-figure-a">
+                <caption/>
+                <image source="images/ch3_fig4_pressure_hand_a.png">
+                    <shortdescription>
+                        Pair of human hands pressing against a board
+                        with thick arrows next to the hands indicating greater force and greater pressure.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch3-pressure-hand-figure-b">
+                <caption/>
+                <image source="images/ch3_fig4_pressure_hand_b.png">
+                    <shortdescription>
+                        Pair of human hands pressing against a board
+                        with thin arrows next to the hands indicating greater lesser and lesser pressure.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        <term><xref ref="term-fluid" text="custom">Fluids</xref></term><mdash />which include gases and liquids<mdash />are
+        substances made of freely moving small particles.
+        In contrast to a solid,
+        a fluid can be compressed as its particles are brought closer together
+        or expanded as its particles move farther apart from each other.
+        Even in the absence of organized flow like wind or ocean currents,
+        these particles are in constant random motion.
+    </p>
+
+    <p>
+        As these particles move,
+        they collide with surfaces that extend into the fluid,
+        just like the particles in <xref ref="ch3-random-motion-figure" text="type-global" /> above
+        collide with the walls of their container.
+        Each time a particle collides with a surface,
+        it exerts a force on the surface.
+        We cannot reasonably track each of the numerous randomly moving small particles that comprise a fluid,
+        so we cannot measure the force any given particle exerts on a surface during a collision.
+        But we can measure the combined force exerted by all the collisions of the constituent particles with a surface,
+        and we can normalize this combined force by the area of the surface over which the collisions take place.
+        This measurement of the combined force exerted by the many particles making up a fluid with a surface,
+        divided by the area of the surface,
+        is called <term><xref ref="term-fluid-pressure" text="custom">fluid pressure</xref></term>.
+    </p>
+
+    <p>
+        Fluid pressure impacts many aspects of our lives.
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    For example,
+                    <term><xref ref="term-blood-pressure" text="custom">blood pressure</xref></term>
+                    is fluid pressure caused by circulating blood that impacts our cardiovascular health:
+                    It must be high enough to supply our organs with blood
+                    but not so high that it damages our arteries and organs.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Appliances,
+                    elevators,
+                    heavy equipment,
+                    and other machines
+                    use <term><xref ref="term-hydraulics" text="custom">hydraulics</xref></term>
+                    to take advantage of fluid pressure to accomplish mechanical work.
+                </p>
+            </li>
+            <li>
+                <p>
+                    For passengers to travel safely on a bike or in an automobile or airplane,
+                    the tires of these vehicles must be filled with enough air to exert sufficient pressure
+                    to retain their shape and integrity
+                    (but not so much pressure that they explode).
+                </p>
+            </li>
+            <li>
+                <p>
+                    Such vehicles also use pressure in their hydraulic brake systems,
+                    steering,
+                    and other components.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        <term><xref ref="term-gas-pressure" text="custom">Gas pressure</xref></term>
+        often is measured using barometers,
+        although it also can be measured using pressure gauges and pressure sensors.
+        In cases where pressure is measured with a pressure gauge,
+        it typically is expressed in pounds per square inch (psi).
+    </p>
+    </introduction>
+
+</section>
