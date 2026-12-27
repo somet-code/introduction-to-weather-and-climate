@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch3-section-air-parcels" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Air parcels</title>
+
+    <p>
+        While the current and previous chapters have emphasized that Earth's atmosphere is made of very small,
+        freely moving individual gas particles,
+        we have seen that atmospheric state variables such as temperature,
+        pressure,
+        and density are measured for collections of many of these particles.
+    </p>
+
+    <p>
+        Therefore,
+        it is convenient to consider coherent "chunks" or "bubbles" of the atmosphere
+        called air parcels
+        rather than individual gas particles.
+        An <term><xref ref="term-air-parcel" text="custom">air parcel</xref></term>
+        is a relatively small
+        (much smaller than the atmosphere as a whole)
+        volume of air that contains a collection of many gas particles.
+        Because an air parcel contains many gas particles,
+        it has measurable temperature,
+        pressure,
+        and density.
+        Furthermore,
+        as we will discuss in Chapter 10,
+        we can track an air parcel's movement through the atmosphere to determine wind speed and wind direction.
+    </p>
+
+    <p>
+        An air parcel can be visualized as any sort of conveniently-shaped volume.
+        Typically,
+        they are visualized as spheres or boxes of air,
+        as illustrated in <xref ref="ch3-air-parcel-figure-a" text="type-global" />
+        and <xref ref="ch3-air-parcel-figure-b" text="type-global" /> below,
+        respectively,
+        although it also is perfectly fine to visualize them as amorphous blobs!
+    </p>
+
+    <figure xml:id="ch3-air-parcel-figure">
+        <caption>
+            A spherical air parcel (<xref ref="ch3-air-parcel-figure-a" text="custom">a</xref>)
+            and a cubical air parcel (<xref ref="ch3-air-parcel-figure-b" text="custom">b</xref>),
+            where the smaller,
+            darker circles within each of these parcels represent many gas particles contained within the parcels.
+        </caption>
+        <sidebyside>
+            <figure xml:id="ch3-air-parcel-figure-a">
+                <caption/>
+                <image source="images/ch3_fig7_air_parcel_a.png">
+                    <shortdescription>
+                        A light blue circle filled with many smaller darker blue circles.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch3-air-parcel-figure-b">
+                <caption/>
+                <image source="images/ch3_fig7_air_parcel_b.png">
+                    <shortdescription>
+                        A light blue cube filled with many smaller darker blue circles.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        Because any given air parcel contains many gas particles,
+        we can measure its temperature,
+        pressure,
+        and density
+        and relate them using the ideal gas law.
+    </p>
+
+    <p>
+        Finally,
+        we can consider an air parcel to be a specialized type of physical body,
+        where a <term><xref ref="term-physical-body" text="custom">physical body</xref></term>
+        is a coherent volume of matter we are interested in studying.
+        We will begin to investigate other physical bodies of interest in Chapter 4.
+    </p>
+
+</section>

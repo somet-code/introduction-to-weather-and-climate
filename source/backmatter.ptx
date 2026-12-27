@@ -54,6 +54,13 @@
         The mixture of gases that make up the large majority of Earth's atmosphere.
       </p>
     </gi>
+    <gi xml:id="term-air-parcel">
+      <title>air parcel</title>
+      <p>
+        Coherent volume of air that contains many gas particles
+        and has measurable temperature,pressure and density that are assumed to be constant throughout the volume.
+      </p>
+    </gi>
     <gi xml:id="term-air-pollutant">
       <title>air pollutant</title>
       <p>
@@ -612,6 +619,12 @@
       <title>photodissociation</title>
       <p>
         Breakdown of a molecule into component parts upon absorption of one or more photons.
+      </p>
+    </gi>
+    <gi xml:id="term-physical-body">
+      <title>physical body</title>
+      <p>
+        Coherent volume of matter.
       </p>
     </gi>
     <gi xml:id="term-physical-law">
