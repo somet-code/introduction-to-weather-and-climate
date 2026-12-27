@@ -30,6 +30,12 @@
         Rain that contains nitric and/or sulfuric acids.
       </p>
     </gi>
+    <gi xml:id="term-aerometer">
+      <title>aerometer</title>
+      <p>
+        An instrument that measures gas density.
+      </p>
+    </gi>
     <gi xml:id="term-aeronautics">
       <title>aeronautics</title>
       <p>

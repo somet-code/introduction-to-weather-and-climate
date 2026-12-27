@@ -86,7 +86,7 @@
     </p>
 
     <p>
-        Gas density can be measured directly using aerometers.
+        Gas density can be measured directly using <term><xref ref="term-aerometer" text="custom">aerometers</xref></term>.
         However,
         it usually is not measured directly,
         but instead is calculated from measurements of the gas's temperature and pressure
