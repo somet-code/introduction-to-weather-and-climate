@@ -200,6 +200,7 @@
   <xi:include href="ch3-section-density.ptx" />
   <xi:include href="ch3-section-ideal-gas-law.ptx" />
   <xi:include href="ch3-section-air-parcels.ptx" />
+  <xi:include href="ch3-section-looking-ahead.ptx" />
   <xi:include href="ch3-figure-sources.ptx" />
 
 </chapter>
