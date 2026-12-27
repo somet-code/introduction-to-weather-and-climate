@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch3-section-ideal-gas-law" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Ideal gas law</title>
+
+    <p>
+        Movement of gas particles<mdash />as reflected by a gas's temperature<mdash />produces pressure as the particles impact surfaces.
+        Faster movement associated with warmer temperature leads to more forceful collisions and therefore greater pressure.
+    </p>
+
+    <p>
+        Additionally,
+        movement of gas particles enables gases to expand to fill their volumes as they travel through space.
+        Faster movement associated with warmer temperature enables particles to travel farther distances,
+        which leads to greater spacing between particles and therefore lower density.
+    </p>
+
+    <p>
+        Thus,
+        temperature,
+        pressure,
+        and density are related for a gas.
+        Temperature and pressure are <term><xref ref="term-direct-proportionality" text="custom">directly proportional</xref></term>,
+        as warmer temperature corresponds to greater pressure,
+        while temperature and density are <term><xref ref="term-inverse-proportionality" text="custom">inversely proportional</xref></term>,
+        as warmer temperature corresponds to lower density.
+    </p>
+
+    <p>
+        For an ideal gas,
+        these relationships among temperature,
+        pressure,
+        and density are given by the <term><xref ref="term-ideal-gas-law" text="custom">ideal gas law</xref></term>:
+    </p>
+
+    <p>
+        <md xml:id="ch3-ideal-gas-law-equation">
+            p = \rho R T
+        </md>
+    </p>
+
+    <p>
+        where <m>p</m> is pressure [Pa],
+        <m>\rho</m> is density [kg m<m>^{-3}</m>],
+        <m>T</m> is temperature [K],
+        and <m>R</m> [J kg<m>^{-1}</m> K<m>^{-1}</m>] is the
+        <term><xref ref="term-specific-gas-constant" text="custom">specific gas constant</xref></term>,
+        which is a constant of proportionality that depends on the composition of the gas.
+        An appropriate value of <m>R</m> must be chosen depending on the particular type of gas.
+    </p>
+
+    <p>
+        It is important to note that
+        pressure must be measured in pascals
+        and temperature must be measured in kelvin
+        for the ideal gas law to produce meaningful results.
+        If necessary,
+        convert these quantities appropriately before performing calculations with the ideal gas law.
+    </p>
+
+    <p>
+        The ideal gas law exemplifies the direct relationship between pressure and temperature discussed above.
+        Imagine the particles shown in <xref ref="ch3-random-motion-figure" text="type-global" />
+        begin to move faster as their gas warms.
+        Consequently,
+        they will collide with each other and the sides of their container more frequently and with greater force,
+        which will lead to increased pressure.
+        Likewise,
+        if the particles begin to move slower as their gas cools,
+        they will collide with each other and the sides of their container less frequently and with lesser force,
+        which will lead to decreased pressure.
+        Therefore,
+        if no other changes occur,
+        as temperature warms,
+        pressure increases,
+        and as temperature cools,
+        pressure decreases.
+        Notice density and gas composition are held constant in these scenarios,
+        since the size of the container and the number and type of gas particles did not change.
+    </p>
+
+    <p>
+        The ideal gas law also reveals a direct relationship between pressure and density.
+        If more gas particles are added to the container shown in <xref ref="ch3-random-motion-figure" text="type-global" />,
+        thereby increasing the gas's density as the spacing between particles decreases,
+        there will be more particles to collide with each other and the sides of the container,
+        which will lead to more frequent collisions and consequently increased pressure.
+        Or,
+        if the particles in the container remain the same but the size of the container shrinks,
+        thereby increasing the gas's density as the spacing between particles decreases,
+        this also will lead to more frequent collisions and consequently increased pressure.
+        Therefore,
+        if no other changes occur,
+        as density increases,
+        pressure also increases,
+        and as density decreases,
+        pressure also decreases.
+        Notice temperature is held constant in these scenarios.
+    </p>
+
+    <p>
+        The direct relationship between pressure and temperature is visualized in
+        <xref ref="ch3-ideal-gas-law-figure-a" text="type-global" /> below,
+        and the direction relationship between pressure and density is visualized in
+        <xref ref="ch3-ideal-gas-law-figure-b" text="type-global" /> below.
+    </p>
+
+    <figure xml:id="ch3-ideal-gas-law-figure">
+        <caption>
+            Identical gas particles represented by small green circles are enclosed within containers represented by rectangles.
+            In (<xref ref="ch3-ideal-gas-law-figure-a" text="custom">a</xref>),
+            a red flame warms the container,
+            causing the particles to move more quickly,
+            resulting in greater pressure.
+            In (<xref ref="ch3-ideal-gas-law-figure-b" text="custom">b</xref>),
+            the two leftmost containers have the same size,
+            and the addition of more gas particles results in greater density and greater pressure.
+            Maintaining these gas particles and reducing the size of the rightmost container
+            also results in greater density and greater pressure in the smaller container.
+            It is assumed gas temperature is the same in each of these three containers.
+            See <xref ref="ch3-ideal-gas-law-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <sidebyside>
+            <figure xml:id="ch3-ideal-gas-law-figure-a">
+                <caption/>
+                <image source="images/ch3_fig6_ideal_gas_law_a.png">
+                    <shortdescription>
+                        A rectangle filled with identical small green circles representing gas particles,
+                        with a red flame below the rectangle and faster particle motion in it.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch3-ideal-gas-law-figure-b">
+                <caption/>
+                <image source="images/ch3_fig6_ideal_gas_law_b.png">
+                    <shortdescription>
+                        Two rectangles of equal size,
+                        each filled with a different number of small green circles representing gas particles.
+                        The rectangle on the left has fewer circles,
+                        leading to lesser mass and lesser density.
+                        An additional rectangle of smaller size on the right is filled with the same number of circles as the rectangle to its left,
+                        leading to greater mass and greater density.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        Furthermore,
+        we can algebraically rearrange the ideal gas law to isolate density
+    </p>
+
+    <p>
+        <md>
+            \rho = \frac{p}{R T}
+        </md>
+    </p>
+
+    <p>
+        and,
+        likewise,
+        we can algebraically rearrange the ideal gas law to isolate temperature
+    </p>
+
+    <p>
+        <md>
+            T = \frac{p}{R \rho}
+        </md>
+    </p>
+
+    <p>
+        These rearrangements reveal an inverse relationship between density and temperature:
+        If the gas composition remains the same and its pressure is held constant,
+        warming the gas will decrease its density,
+        and cooling the gas will increase its density.
+    </p>
+
+</section>

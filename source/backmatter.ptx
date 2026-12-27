@@ -270,6 +270,13 @@
         Mass of a volume of matter divided by the volume.
       </p>
     </gi>
+    <gi xml:id="term-direct-proportionality">
+      <title>direct proportionality</title>
+      <p>
+        A relationship between two quantities
+        for which an increase (decrease) in one quantity corresponds to an increase (decrease) in the other quantity.
+      </p>
+    </gi>
     <gi xml:id="term-earth-gravitational-force">
       <title>Earth gravitational force</title>
       <p>
@@ -388,6 +395,12 @@
         Gas with composition and behavior governed perfectly by the kinetic theory of gases.
       </p>
     </gi>
+    <gi xml:id="term-ideal-gas-law">
+      <title>ideal gas law</title>
+      <p>
+        Physical law that governs the relationships among temperature, pressure, and density for an ideal gas.
+      </p>
+    </gi>
     <gi xml:id="term-inches-of-mercury">
       <title>inches of mercury</title>
       <p>
@@ -400,6 +413,13 @@
       <p>
         Attractive force between two constituent particles,
         which could be atoms or molecules..
+      </p>
+    </gi>
+    <gi xml:id="term-inverse-proportionality">
+      <title>inverse proportionality</title>
+      <p>
+        A relationship between two quantities
+        for which an increase (decrease) in one quantity corresponds to a decrease (increase) in the other quantity.
       </p>
     </gi>
     <gi xml:id="term-karman-line">
@@ -683,6 +703,12 @@
       <title>solid</title>
       <p>
         State of matter characterized by rigidly arranged particles.
+      </p>
+    </gi>
+    <gi xml:id="term-specific-gas-constant">
+      <title>specific gas constant</title>
+      <p>
+        Constant of proportionality dependent on the composition of the gas of interest that appears in the ideal gas law.
       </p>
     </gi>
     <gi xml:id="term-standard-atmosphere">
