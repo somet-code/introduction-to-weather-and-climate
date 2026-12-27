@@ -258,6 +258,12 @@
         Unit of the Fahrenheit scale for temperature; given by the symbol °F.
       </p>
     </gi>
+    <gi xml:id="term-density">
+      <title>density</title>
+      <p>
+        Mass of a volume of matter divided by the volume.
+      </p>
+    </gi>
     <gi xml:id="term-earth-gravitational-force">
       <title>Earth gravitational force</title>
       <p>

@@ -197,6 +197,7 @@
   <xi:include href="ch3-section-kinetic-theory.ptx" />
   <xi:include href="ch3-section-temperature.ptx" />
   <xi:include href="ch3-section-pressure.ptx" />
+  <xi:include href="ch3-section-density.ptx" />
   <xi:include href="ch3-figure-sources.ptx" />
 
 </chapter>

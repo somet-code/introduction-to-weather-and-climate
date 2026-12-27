@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch3-section-density" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Density</title>
+
+    <p>
+        The <term><xref ref="term-density" text="custom">density</xref></term> <m>\rho</m>
+        (where its symbol is the Greek letter rho) of a volume of matter<mdash />including a gas<mdash />is
+        the total mass of the particles making up the volume, divided by the volume:
+    </p>
+
+    <p>
+        <md xml:id="ch3-density-equation">
+                \rho = \frac{m}{V}
+        </md>
+    </p>
+
+    <p>
+        where <m>\rho</m> is density,
+        <m>m</m> is mass,
+        and <m>V</m> is the volume within which mass <m>m</m> is contained.
+        The division of mass by volume means density is interpreted as "mass per unit volume."
+    </p>
+
+    <p>
+        Together,
+        the mass of a collection of particles
+        and the volume in which they are contained
+        determine how far apart the particles are spaced from each other on average.
+        Therefore,
+        we can think of density as a measure of the average spacing between the particles making up a volume of matter:
+        Closer spacing of particles corresponds to greater density,
+        and farther spacing of molecules corresponds to lesser density.
+    </p>
+
+    <p>
+        Since gases spread to fill their containers,
+        the same mass of gas particles will have greater density in a smaller container and lesser density in a larger container
+        (<xref ref="ch3-density-figure-a" text="type-global" />).
+        If container size is held constant but more gas particles are added to the container,
+        the density of the gas will increase because the mass of gas particles in the container will increase
+        (<xref ref="ch3-density-figure-b" text="type-global" />).
+    </p>
+
+    <figure xml:id="ch3-density-figure">
+        <caption>
+            Identical gas particles represented by small blue circles are enclosed within containers represented by rectangles.
+            In (<xref ref="ch3-density-figure-a" text="custom">a</xref>),
+            the same number of identical gas particles are enclosed in a smaller container on the left and a larger container on the right,
+            leading to greater density in the smaller container and lesser density in the larger container.
+            In (<xref ref="ch3-density-figure-b" text="custom">b</xref>),
+            a smaller number of identical gas particles are enclosed in a container on the left
+            and a greater number of identical gas particles are enclosed in a container with equal size on the right,
+            leading to lesser density when there are fewer particles and greater density when there are more particles.
+        </caption>
+        <sidebyside>
+            <figure xml:id="ch3-density-figure-a">
+                <caption/>
+                <image source="images/ch3_fig5_density_a.png">
+                    <shortdescription>
+                        Two rectangles of different sizes,
+                        each filled with the same number of small blue circles representing gas particles.
+                        The rectangle on the left is shorter,
+                        leading to lesser volume and greater density.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch3-density-figure-b">
+                <caption/>
+                <image source="images/ch3_fig5_density_b.png">
+                    <shortdescription>
+                        Two rectangles of equal size,
+                        each filled with a different number of small blue circles representing gas particles.
+                        The rectangle on the left has fewer circles,
+                        leading to lesser mass and lesser density.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        As it turns out,
+        a gas's density also depends on temperature and pressure,
+        which we will explore in the next section!
+    </p>
+
+    <p>
+        Gas density can be measured directly using aerometers.
+        However,
+        it usually is not measured directly,
+        but instead is calculated from measurements of the gas's temperature and pressure
+        using the ideal gas law, which will be discussed in the next section.
+    </p>
+
+</section>
