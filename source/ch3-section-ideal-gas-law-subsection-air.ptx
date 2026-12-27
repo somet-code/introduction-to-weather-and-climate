@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch3-section-ideal-gas-law-subsection-air" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Air and the ideal gas law</title>
+
+    <p>
+        Using the fractional concentrations of the permanent and variable gases in Earth's atmosphere
+        as given by the U.S. Standard Atmosphere for perfectly dry air
+        in <xref ref="ch2-permanent-gases-table" text="type-global" />
+        and <xref ref="ch2-variable-gases-table" text="type-global" />,
+        we can replace <m>R</m> with the
+        <term><xref ref="term-specific-gas-constant-dry-air" text="custom">specific gas constant for dry air</xref></term>
+        <m>R_d = 287 \; \text{J} \; \text{kg}^{-1} \; \text{K}^{-1}</m>,
+        where the "d" subscript stands for "dry".
+        As water vapor enters the air and makes the air more humid,
+        the specific gas constant increases in value,
+        with the amount of increase proportional to the amount of water vapor in the air.
+    </p>
+
+    <p>
+        Ideal gases cannot undergo phase transitions like condensation or deposition
+        since their particles are not attracted to each other,
+        their containers,
+        or any other matter.
+        Furthermore,
+        ideal gases cannot undergo chemical reactions.
+        Clearly,
+        air is not an ideal gas!
+        For one,
+        water vapor in the air readily transitions to and from liquid water and ice
+        as water molecules are attracted to and bond with each other and other matter.
+        Furthermore,
+        various chemical reactions occur in the air between gases,
+        sunlight,
+        and liquid and solid water.
+    </p>
+
+    <p>
+        If air is not an ideal gas,
+        why have we spent so much time with ideal gases and the ideal gas law?
+        As it turns out,
+        even when a relative few gas particles are transitioning phase or reacting chemically,
+        air behaves very much like an ideal gas,
+        and we can use the ideal gas law to accurately describe its temperature,
+        pressure,
+        and density.
+        Therefore,
+        the ideal gas law is a very powerful principle that we can apply to understand the state of Earth's atmosphere.
+    </p>
+
+</subsection>
