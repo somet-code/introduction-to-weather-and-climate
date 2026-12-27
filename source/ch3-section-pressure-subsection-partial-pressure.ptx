@@ -21,9 +21,7 @@
 
     <p>
         <md xml:id="ch3-daltons-law-of-partial-pressures-equation">
-            <m>
                 p = p_1 + p_2 + \dots + p_n
-            </m>
         </md>
     </p>
 
