@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="chapter-4" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Earth &amp; the Sun</title>
+
+  <introduction>
+    <p>
+        The rush of wind that stirs up leaves,
+        the development of thunderstorms that bring afternoon rains,
+        and the pleasant warmth of an early summer day:
+        These and all other atmospheric conditions,
+        motions,
+        and processes are manifestations of energy that originally came from the Sun.
+    </p>
+
+    <p>
+        <term><xref ref="term-energy" text="custom">Energy</xref></term>
+        is a property of the atoms and molecules that make up matter
+        that enables <term><xref ref="term-physical-body" text="custom">physical bodies</xref></term> to be active.
+        Physical bodies contain energy thanks to their constituent atoms and molecules,
+        and energy can be transferred from one body to another.
+    </p>
+
+    <p>
+        <url href="https://energyeducation.ca/encyclopedia/Earth's_energy_flow">According to Energy Education</url>,
+        on average,
+        over 99.97% of the energy present within Earth's surface is transferred to it from the Sun via electromagnetic radiation,
+        which we might think of as "sunlight";
+        the remaining about 0.03% comes from geothermal,
+        tidal,
+        and nuclear processes.
+        Furthermore,
+        both the Sun and Earth's surface transfer significant amounts of energy to Earth's atmosphere.
+        This energy is responsible for the motions and processes within Earth's atmosphere that we call "weather"
+        and their statistical aggregations that we call "climate."
+        Since the energy that powers weather and climate originates from the Sun,
+        it is essential that we explore Earth's relationship with the Sun via sunlight early in this textbook.
+    </p>
+
+    <p>
+        The Sun emits electromagnetic radiation in all directions,
+        and this radiation travels through outer space,
+        impinging on physical bodies in its path.
+        We call the very small portion of the Sun's electromagnetic radiation that reaches Earth
+        <term><xref ref="term-insolation" text="custom">insolation</xref></term>,
+        which is a portmanteau for either "incoming solar radiation" or "incident solar radiation,"
+        depending on the source.
+        Both "incoming" and "incident" indicate we specifically are discussing solar electromagnetic radiation that reaches Earth,
+        not solar electromagnetic radiation that travels elsewhere and misses our planet.
+    </p>
+
+    <p>
+        In the current chapter,
+        we will explore in a general way sunlight that reaches Earth.
+        This will lead into a more technical discussion of sunlight in Chapter 5.
+    </p>
+  </introduction>
+
+  <xi:include href="ch4-section-earth-sun-geometry.ptx" />
+
+</chapter>

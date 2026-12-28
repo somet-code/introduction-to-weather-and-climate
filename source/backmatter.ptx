@@ -192,7 +192,7 @@
     <gi xml:id="term-celestial-body">
       <title>celestial body</title>
       <p>
-        A coherent collection of matter located in outer space.
+        Coherent collection of matter located in outer space.
       </p>
     </gi>
     <gi xml:id="term-chemical-element">
@@ -290,10 +290,31 @@
         Attractive force due to Earth's mass that pulls physical bodies toward Earth's center.
       </p>
     </gi>
+    <gi xml:id="term-earth-sun-geometry">
+      <title>Earth-Sun geometry</title>
+      <p>
+        Also called solar geometry;
+        collection of relationships between Earth and the Sun
+        related to Earth's orbital position and distance from the Sun as well as its shape and obliquity
+        that determine the intensity and duration of sunlight that reaches locations on Earth.
+      </p>
+    </gi>
     <gi xml:id="term-electron">
       <title>electron</title>
       <p>
         A negatively-charged subatomic particle.
+      </p>
+    </gi>
+    <gi xml:id="term-energy">
+      <title>energy</title>
+      <p>
+        Property of matter that enables physical bodies to be active.
+      </p>
+    </gi>
+    <gi xml:id="term-equator">
+      <title>Equator</title>
+      <p>
+        Largest circle of latitude, perpendicular to Earth's axis of rotation, enclosing the center of Earth.
       </p>
     </gi>
     <gi xml:id="term-fluid">
@@ -413,6 +434,13 @@
       <p>
         A non-standard unit of pressure;
         indicated by the abbreviation in of Hg following a numerical value of pressure.
+      </p>
+    </gi>
+    <gi xml:id="term-insolation">
+      <title>insolation</title>
+      <p>
+        Portmanteau of "incoming solar radiation" or "incident solar radiation,"
+        denoting a measure of solar electromagnetic radiation that reaches a terrestrial surface.
       </p>
     </gi>
     <gi xml:id="term-interparticle-attraction">
@@ -545,10 +573,28 @@
         The set of processes that transfer nitrogen through the Earth system.
       </p>
     </gi>
+    <gi xml:id="term-north-pole">
+      <title>North Pole</title>
+      <p>
+        Northernmost point on Earth, relative to Earth's axis of rotation.
+      </p>
+    </gi>
     <gi xml:id="term-nucleus">
       <title>nucleus</title>
       <p>
         Matter that is central to a larger collection of matter.
+      </p>
+    </gi>
+    <gi xml:id="term-oblate-spheroid">
+      <title>oblate spheroid</title>
+      <p>
+        Solid shape similar to a sphere but flattened in one plane and widened in the perpendicular plane.
+      </p>
+    </gi>
+    <gi xml:id="term-oblateness">
+      <title>oblateness</title>
+      <p>
+        Ratio of the difference between the equatorial and polar radii of a spheroid to the equatorial radius.
       </p>
     </gi>
     <gi xml:id="term-outer-space">
@@ -640,6 +686,12 @@
         A model that mimics the structural characteristics of its real-life counterpart.
       </p>
     </gi>
+    <gi xml:id="term-planet">
+      <title>planet</title>
+      <p>
+        Celestial body that orbits a star.
+      </p>
+    </gi>
     <gi xml:id="term-precipitation">
       <title>precipitation</title>
       <p>
@@ -674,6 +726,12 @@
       <title>pure gas</title>
       <p>
         Gas composed of only one type of atom or molecule.
+      </p>
+    </gi>
+    <gi xml:id="term-radius">
+      <title>radius</title>
+      <p>
+        Distance from the center of a curved shape to its bounding curve.
       </p>
     </gi>
     <gi xml:id="term-random">
@@ -718,6 +776,12 @@
         State of matter characterized by rigidly arranged particles.
       </p>
     </gi>
+    <gi xml:id="term-south-pole">
+      <title>South Pole</title>
+      <p>
+        Southernmost point on Earth, relative to Earth's axis of rotation.
+      </p>
+    </gi>
     <gi xml:id="term-specific-gas-constant">
       <title>specific gas constant</title>
       <p>
@@ -735,6 +799,12 @@
       <title>standard atmosphere</title>
       <p>
         A representative vertical distributions of atmospheric composition, temperature, pressure, and density.
+      </p>
+    </gi>
+    <gi xml:id="term-star">
+      <title>star</title>
+      <p>
+        Luminous celestial body made of plasma and around which planets and other celestial bodies can orbit.
       </p>
     </gi>
     <gi xml:id="term-state">
