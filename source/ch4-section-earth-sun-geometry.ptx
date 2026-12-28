@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch4-section-earth-sun-geometry" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Earth-Sun geometry</title>
+
+    <introduction>
+        <p>
+            Earth and the Sun are <term><xref ref="term-celestial-body" text="custom">celestial bodies</xref></term>:
+            Earth is a <term><xref ref="term-planet" text="custom">planet</xref></term>
+            and the Sun is a <term><xref ref="term-star" text="custom">star</xref></term>.
+            The Sun is Earth's closest star and the body Earth orbits.
+            Earth has a solid and liquid surface enveloped by a mainly gaseous atmosphere with composition
+            as discussed in <xref ref="chapter-2" text="custom">Chapter 2</xref>,
+            while the Sun is hot plasma composed mainly of hydrogen and helium.
+            It is the hotness of its plasma that enables the Sun to emit so much energy
+            through electromagnetic radiation: enough to power Earth!
+        </p>
+
+        <p>
+            The manner in which sunlight reaches Earth and interacts with it depends on the distance between Earth and the Sun,
+            Earth's shape,
+            and Earth's orientation relative to the Sun,
+            so we will start with discussion of these properties,
+            which fall under the general classification of
+            "<term><xref ref="term-earth-sun-geometry" text="custom">Earth-Sun geometry</xref></term>".
+            Numbers below for Earth and the Sun are taken from the National Aeronautics and Space Administration's
+            <url href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html">Earth Fact Sheet</url> and
+            <url href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html">Sun Fact Sheet</url>,
+            respectively.
+        </p>
+    </introduction>
+
+    <xi:include href="ch4-section-earth-sun-geometry-subsection-shape.ptx" />
+
+</section>
