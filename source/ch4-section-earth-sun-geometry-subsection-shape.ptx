@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch4-section-earth-sun-geometry-subsection-shape" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Shape</title>
+
+    <p>
+        Earth is a slightly <term><xref ref="term-oblate-spheroid" text="custom">oblate spheroid</xref></term>:
+        a sphere-like shape that is somewhat flattened at its bottom and top,
+        which are called its <term><xref ref="term-south-pole" text="custom">South Pole</xref></term>
+        and <term><xref ref="term-north-pole" text="custom">North Pole</xref></term>,
+        respectively,
+        and wider at its middle,
+        which is called its <term><xref ref="term-equator" text="custom">Equator</xref></term> (Fig. 1).
+        This flattening and widening<mdash />collectively called
+        <term><xref ref="term-oblateness" text="custom">oblateness</xref></term><mdash />are
+        due to the centrifugal force caused by Earth's rotation pulling outward on its malleable innards,
+        and they produce an equatorial <term><xref ref="term-radius" text="custom">radius</xref></term> of about 6,378 km
+        and a polar radius of about 6,357 km.
+        Fig. 2 below visualizes the equatorial and polar radii of an oblate spheroid compared to a reference sphere.
+        When viewing Fig. 2,
+        keep in mind the oblate spheroid shown in the figure is about 72% more oblate than Earth really is!
+        This enhancement is made to help us visualize oblateness,
+        but in reality,
+        Earth is barely oblate
+        and instead is very close to spherical.
+    </p>
+
+</subsection>
