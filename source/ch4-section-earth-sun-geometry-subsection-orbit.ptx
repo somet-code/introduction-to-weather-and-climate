@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch4-section-earth-sun-geometry-subsection-orbit" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Orbit</title>
+
+    <p>
+        Earth orbits the Sun in the shape of an <term><xref ref="term-ellipse" text="custom">ellipse</xref></term>.
+        Just like an oblate spheroid is a curved solid similar to a sphere,
+        an ellipse is a closed curve similar to a <term><xref ref="term-circle" text="custom">circle</xref></term>.
+        All points on the curve of a circle are equal distance from its center,
+        but this is not true for an ellipse,
+        as an ellipse is elongated in one direction.
+        The <term><xref ref="term-eccentricity" text="custom">eccentricity</xref></term> <m>e</m>
+        gives the degree of difference of an ellipse from a circle.
+        It ranges from <m>e = 0</m> for a circle to <m>e = 1</m> for a <term><xref ref="term-parabola" text="custom">parabola</xref></term>,
+        which is not a closed curve like a circle or ellipse but instead has an open U-shape.
+        For an ellipse, <m>e</m> will fall between 0 and 1 (non-inclusive, i.e., <m>0 \lt e \lt 1</m>),
+        and the closer <m>e</m> is to 0,
+        the closer the ellipse is to circular.
+        <xref ref="ch4-orbital-shapes-figure" text="type-global" /> below provides a circle,
+        an ellipse,
+        and a parabola for comparison.
+    </p>
+
+    <figure xml:id="ch4-orbital-shapes-figure">
+        <caption />
+        <sidebyside>
+            <figure xml:id="ch4-orbital-shapes-figure-a">
+                <caption>
+                    A circle with eccentricity <m>e = 0</m>.
+                </caption>
+                <image source="images/ch4_fig3_circle.png">
+                    <shortdescription>
+                        A circle labeled with its eccentricity.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch4-orbital-shapes-figure-b">
+                <caption>
+                    An ellipse with eccentricity <m>e = 0.5</m>.
+                </caption>
+                <image source="images/ch4_fig3_ellipse.png">
+                    <shortdescription>
+                        An ellipse labeled with its eccentricity.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch4-orbital-shapes-figure-c">
+                <caption>
+                    A parabola with eccentricity <m>e = 1</m>.
+                </caption>
+                <image source="images/ch4_fig3_parabola.png">
+                    <shortdescription>
+                        A parabola labeled with its eccentricity.
+                    </shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+
+    <p>
+        Earth revolves around the Sun once yearly in a very slightly elliptical orbit with eccentricity <m>e = 0.0167</m>.
+        The plane of Earth's orbit around the Sun is called the <term><xref ref="term-ecliptic" text="custom">ecliptic</xref></term>.
+        The Sun is slightly displaced from the center of Earth's elliptical orbit,
+        as shown in <xref ref="ch4-orbit-elliptical-figure" text="type-global" /> below.
+        Consequently,
+        there is a point on Earth's orbit called <term><xref ref="term-perihelion" text="custom">perihelion</xref></term>
+        where it is closest to the Sun
+        and another point called <term><xref ref="term-aphelion" text="custom">aphelion</xref></term>
+        where it is farthest from the Sun.
+        At perihelion,
+        Earth's center is about 147,100,000 km from the center of the Sun;
+        at aphelion,
+        Earth's center is about 152,100,000 km from the center of the Sun.
+        Currently,
+        perihelion occurs in early January
+        and aphelion occurs six months later in early July.
+    </p>
+
+    <figure xml:id="ch4-orbit-elliptical-figure">
+        <caption>
+            Simplified diagram of Earth's elliptical orbit around the Sun as viewed from above looking down on the ecliptic.
+            The thick black curve depicts Earth's elliptical orbit around the Sun,
+            and the gray shading depicts the ecliptic.
+            The Sun is depicted by the large yellow circle near the center of the ellipse
+            and Earth is depicted by a small blue circle at two specific points in its orbit:
+            perihelion (right) an aphelion (left).
+            The solid blue lines cross through the center of the Sun,
+            while the point where the dashed black line crosses through the horizontal solid blue line gives the center of the ellipse.
+            Note the Sun,
+            Earth,
+            and distance between the Sun and Earth are not drawn to scale.
+            Earth's radius is over 100 times smaller than the Sun's radius,
+            and so it would not be possible to depict both celestial bodies on the same diagram without enlarging Earth.
+            Furthermore,
+            the Sun is about 215 times smaller than the ecliptic,
+            and so it would not be possible to depict both the Sun and the ecliptic on the same diagram without enlarging the Sun.
+            But Earth's elliptical orbit around the Sun is drawn with correct eccentricity <m>e = 0.0167</m>.
+        </caption>
+        <image source="images/ch4_fig4_orbit_elliptical.png" width="80%">
+            <shortdescription>
+                Gray shaded ellipse representing the ecliptic with perpendicular lines crossing through its axes and center,
+                a yellow circle representing the Sun at one of its foci,
+                and two blue circles representing Earth at perihelion and aphelion on opposite ends of its major axis.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Given how small Earth's orbital eccentricity is,
+        we neglect this difference except in cases where high accuracy is needed
+        and instead approximate Earth's orbit around the Sun as a circle with radius of about 149,600,000 km.
+        Contrast Earth's elliptical orbit around the Sun as shown in <xref ref="ch4-orbit-elliptical-figure" text="type-global" />
+        with its approximately circular orbit around the Sun as shown in <xref ref="ch4-orbit-circular-figure" text="type-global" /> below:
+        The difference is very small!
+    </p>
+
+    <figure xml:id="ch4-orbit-circular-figure">
+        <caption>
+            Simplified diagram of Earth's approximately circular orbit around the Sun as viewed from above looking down on the ecliptic.
+            Shapes,
+            labels,
+            and caveats are as in <xref ref="ch4-orbit-elliptical-figure" text="type-global" />.
+            Note aphelion and perihelion are not relevant for a circular orbit,
+            since Earth is the same distance from the Sun at all points on a circular orbit.
+        </caption>
+        <image source="images/ch4_fig5_orbit_circular.png" width="80%">
+            <shortdescription>
+                Gray shaded circle representing the ecliptic with perpendicular lines crossing through its center,
+                a yellow circle representing the Sun at its center,
+                and two blue circles representing Earth at two points in its orbit on opposite ends of its bounding curve.
+            </shortdescription>
+        </image>
+    </figure>
+
+</subsection>

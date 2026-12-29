@@ -94,6 +94,12 @@
         Originating from or modified by human activity.
       </p>
     </gi>
+    <gi xml:id="term-aphelion">
+      <title>aphelion</title>
+      <p>
+        The point on Earth's orbit around the Sun where Earth is farthest from the Sun.
+      </p>
+    </gi>
     <gi xml:id="term-atmosphere">
       <title>atmosphere</title>
       <p>
@@ -220,6 +226,12 @@
         The study of matter.
       </p>
     </gi>
+    <gi xml:id="term-circle">
+      <title>circle</title>
+      <p>
+        Special ellipse for which all points on the curve are equally distant from the center of the curve.
+      </p>
+    </gi>
     <gi xml:id="term-climate">
       <title>climate</title>
       <p>
@@ -299,10 +311,29 @@
         that determine the intensity and duration of sunlight that reaches locations on Earth.
       </p>
     </gi>
+    <gi xml:id="term-eccentricity">
+      <title>eccentricity</title>
+      <p>
+        Number between 0 and 1 that expresses how much a conic shape deviates from circular.
+      </p>
+    </gi>
+    <gi xml:id="term-ecliptic">
+      <title>ecliptic</title>
+      <p>
+        Also called the orbital plane; the elliptical plane that contains Earth's orbit around the Sun.
+      </p>
+    </gi>
     <gi xml:id="term-electron">
       <title>electron</title>
       <p>
         A negatively-charged subatomic particle.
+      </p>
+    </gi>
+    <gi xml:id="term-ellipse">
+      <title>ellipse</title>
+      <p>
+        Oval-shaped closed curve for which the sum of the distances from any point on the curve to each of the two enclosed foci
+        is equal for all points on the curve.
       </p>
     </gi>
     <gi xml:id="term-energy">
@@ -630,6 +661,12 @@
         by which dioxygen and ozone are created and destroyed.
       </p>
     </gi>
+    <gi xml:id="term-parabola">
+      <title>parabola</title>
+      <p>
+        U-shaped open curve.
+      </p>
+    </gi>
     <gi xml:id="term-partial-pressure">
       <title>partial pressure</title>
       <p>
@@ -653,6 +690,12 @@
       <p>
         The standard unit of pressure according to the International System of Units;
         indicated by the abbreviation Pa following a numerical value of pressure.
+      </p>
+    </gi>
+    <gi xml:id="term-perihelion">
+      <title>perihelion</title>
+      <p>
+        The point on Earth's orbit around the Sun where Earth is closest to the Sun.
       </p>
     </gi>
     <gi xml:id="term-permanent-gas">

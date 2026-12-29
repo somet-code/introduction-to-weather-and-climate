@@ -31,5 +31,6 @@
     </introduction>
 
     <xi:include href="ch4-section-earth-sun-geometry-subsection-shape.ptx" />
+    <xi:include href="ch4-section-earth-sun-geometry-subsection-orbit.ptx" />
 
 </section>
