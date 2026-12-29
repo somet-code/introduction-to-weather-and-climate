@@ -10,19 +10,77 @@
         and <term><xref ref="term-north-pole" text="custom">North Pole</xref></term>,
         respectively,
         and wider at its middle,
-        which is called its <term><xref ref="term-equator" text="custom">Equator</xref></term> (Fig. 1).
+        which is called its <term><xref ref="term-equator" text="custom">Equator</xref></term>
+        (<xref ref="ch4-oblate-spheroid-figure" text="type-global" />).
         This flattening and widening<mdash />collectively called
         <term><xref ref="term-oblateness" text="custom">oblateness</xref></term><mdash />are
         due to the centrifugal force caused by Earth's rotation pulling outward on its malleable innards,
         and they produce an equatorial <term><xref ref="term-radius" text="custom">radius</xref></term> of about 6,378 km
         and a polar radius of about 6,357 km.
-        Fig. 2 below visualizes the equatorial and polar radii of an oblate spheroid compared to a reference sphere.
-        When viewing Fig. 2,
-        keep in mind the oblate spheroid shown in the figure is about 72% more oblate than Earth really is!
+        <xref ref="ch4-oblate-spheroid-comparison-figure" text="type-global" /> below
+        visualizes the equatorial and polar radii of an oblate spheroid compared to a reference sphere.
+        When viewing <xref ref="ch4-oblate-spheroid-comparison-figure" text="type-global" />,
+        keep in mind the oblate spheroid shown in the figure is nearly 60 times more oblate than Earth really is!
         This enhancement is made to help us visualize oblateness,
         but in reality,
         Earth is barely oblate
         and instead is very close to spherical.
+    </p>
+
+    <figure xml:id="ch4-oblate-spheroid-figure">
+        <caption>
+            An oblate spheroid
+            with a line through its middle representing the Equator
+            and the South Pole and North Pole at its bottom and top,
+            respectively.
+        </caption>
+        <image source="images/ch4_fig1_oblate_spheroid.png" width="50%">
+            <shortdescription>
+                Blue ellipse representing an oblate spheroid
+                with a line segment across its middle for the Equator
+                and the South Pole and North Pole at its bottom and top, respectively.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <figure xml:id="ch4-oblate-spheroid-comparison-figure">
+        <caption>
+            An oblate spheroid (solid curve) set against a reference sphere (dashed curve).
+            The equatorial radius is measured horizontally from the oblate spheroid's center to its boundary curve,
+            and the polar radius is measured vertically from the oblate spheroid's center to its boundary curve.
+            The oblate spheroid’s equatorial radius is longer than that of the reference sphere,
+            and its polar radius is shorter than that of the reference sphere.
+            Note this oblate spheroid is nearly 60 times more oblate than Earth really is
+            to visually emphasize the flattening and widening of an oblate spheroid:
+            If Earth's oblateness ratio was applied to the oblate spheroid shown in this figure,
+            the flattening and widening would not be perceptible.
+        </caption>
+        <image source="images/ch4_fig2_oblate_spheroid_comparison.png" width="50%">
+            <shortdescription>
+                Solid blue circle with dashed curve overlaid by a transparent blue ellipse with a solid curve,
+                with labeled perpendicular line segments extending from the ellipse's center to its edge
+                for the equatorial radius (horizontal, longer) and polar radius (vertical, shorter).
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Earth's oblateness is very small compared to its overall size:
+        Its equatorial radius is only 21 km longer than its polar radius,
+        where this difference makes up only about 0.33% of these radii.
+        For our purposes,
+        we can ignore this very small deviation from sphericity
+        and approximate Earth's shape as a sphere with mean radius 6,371 km.
+    </p>
+
+    <p>
+        The Sun's mean radius is 695,700 km,
+        which means the Sun is about 109 times wider than Earth!
+        Given this significant difference in size,
+        it should not be surprising to learn the Sun also is much heaver than Earth.
+        Earth's mass is about <m>\text{5.9722} \times \text{10}^{\text{24}} \; \text{kg}</m>
+        while the Sun's mass is about <m>\text{1.9884} \times \text{10}^{\text{30}} \; \text{kg}</m>:
+        about 333,000 times heavier than Earth.
     </p>
 
 </subsection>
