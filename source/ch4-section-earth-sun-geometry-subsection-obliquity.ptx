@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch4-section-earth-sun-geometry-subsection-obliquity" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Obliquity</title>
+
+    <p>
+        Earth rotates once daily,
+        from west to east,
+        on its <term><xref ref="term-polar-axis" text="custom">polar axis</xref></term>,
+        which is an imaginary line that passes through its center and connects its South and North Poles,
+        as shown in <xref ref="ch4-polar-axis-figure" text="type-global" /> below.
+    </p>
+
+    <figure xml:id="ch4-polar-axis-figure">
+        <caption>
+            Simplified diagram of Earth's polar axis.
+            Earth is depicted by a blue sphere,
+            and its polar axis is drawn as a red dashed line that passes through its center and connects its South and North Poles.
+            The black curved arrow suggests Earth's west-to-east rotation about its polar axis.
+        </caption>
+        <image source="images/ch4_fig6_polar_axis.png" width="80%">
+            <shortdescription>
+                Blue circle representing Earth
+                with red dashed line representing its polar axis cutting vertically through it
+                and black curved arrow showing west-to-east rotation about the line.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Earth's polar axis currently is tilted 23.44° relative to a vertical line drawn through Earth's ecliptic,
+        as shown in <xref ref="ch4-obliquity-figure" text="type-global" /> below.
+        This axial tilt<mdash />also called <term><xref ref="term-obliquity" text="custom">obliquity</xref></term><mdash />means
+        the North Pole points almost directly at Polaris,
+        also called the North Star.
+    </p>
+
+    <figure xml:id="ch4-obliquity-figure">
+        <caption>
+            Simplified diagram of the tilt of Earth's polar axis relative to the ecliptic,
+            as viewed parallel to the ecliptic.
+            Earth and its polar axis are as in <xref ref="ch4-polar-axis-figure" text="type-global" />.
+            The thick horizontal black line passing through Earth's center represents the ecliptic,
+            and the thin vertical black line passing through Earth's center is perpendicular to the ecliptic.
+            Earth's polar axis is tilted 23.44° relative to the thin black vertical line,
+            and this angle corresponds to Earth's obliquity.
+        </caption>
+        <image source="images/ch4_fig7_obliquity.png" width="80%">
+            <shortdescription>
+                Blue circle representing Earth
+                with black line cutting vertically through it
+                and red dashed line representing its polar axis cutting through its center at an angle to the vertical line.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Since the Sun is so distant from Earth,
+        and Earth is quite small compared to this distance,
+        rays of sunlight reach Earth parallel to Earth's ecliptic,
+        as shown in <xref ref="ch4-day-night-figure" text="type-global" /> below.
+        This leads to day and night:
+        The half of Earth facing the Sun experiences daytime
+        since it is illuminated to some extent by sunlight
+        and the center of the Sun is above the horizon,
+        while the half of Earth facing away from the Sun experiences nighttime
+        since the center of the Sun is below the horizon
+        and it is in darkness.
+        The <term><xref ref="term-circle-of-illumination" text="custom">circle of illumination</xref></term>
+        is the dividing circle between day and night
+        and contains the vertical line drawn perpendicular through Earth's ecliptic.
+    </p>
+
+    <figure xml:id="ch4-day-night-figure">
+        <caption>
+            Simplified diagram of day and night on Earth,
+            as viewed parallel to the ecliptic.
+            Rays of sunlight depicted as orange arrows on the left side of the figure reach Earth parallel to the ecliptic.
+            Earth is depicted as a half-yellow and half-black sphere,
+            where the yellow shaded side of Earth facing toward the Sun experiences daytime
+            and the black shaded half of Earth facing away from the Sun experiences nighttime.
+            Earth's polar axis and ecliptic are as in <xref ref="ch4-obliquity-figure" text="type-global" />.
+            The thin vertical black line passing through Earth's center
+            is perpendicular to the ecliptic
+            and represents the circle of illumination.
+        </caption>
+        <image source="images/ch4_fig8_day_night.png" width="80%">
+            <shortdescription>
+                Half-yellow half-black circle representing Earth
+                with black line cutting vertically through it
+                and red dashed line representing its polar axis cutting through its center at an angle to the vertical line,
+                with orange horizontal arrows representing incoming sunlight pointing toward its yellow half.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        As Earth orbits the Sun,
+        its axial tilt remains constant,
+        as shown in <xref ref="ch4-orbit-tilt-figure" text="type-global" /> below.
+        This impacts annual patterns of daytime and nighttime
+        and thereby creates the four seasons of spring,
+        summer,
+        autumn (fall),
+        and winter experienced on Earth.
+    </p>
+
+    <figure xml:id="ch4-orbit-tilt-figure">
+        <caption>
+            Simplified diagram of Earth's orbit around the Sun.
+            The gray ellipse depicts Earth's orbit around the Sun,
+            viewed from the side and slightly above the ecliptic.
+            The Sun is depicted by the yellow circle at the center of the ellipse
+            and Earth is depicted by a blue circle at four points in its orbit.
+            Earth's polar axis is depicted by a red dashed line that passes through its center
+            with tilt relative to the perpendicular direction to the ecliptic.
+        </caption>
+        <image source="images/ch4_fig9_orbit_tilt.png" width="80%">
+            <shortdescription>
+                Gray ellipse representing Earth's orbit
+                with a yellow circle at its center representing the Sun
+                and four blue circles spaced out on its bounding curve representing Earth at four points in its orbit,
+                each with a diagonal dashed red line segment passing through its center representing Earth's polar axis.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Now that we know how Earth and the Sun are oriented relative to each other,
+        we can explore patterns in sunlight that reaches Earth.
+    </p>
+
+</subsection>

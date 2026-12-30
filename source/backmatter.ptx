@@ -232,6 +232,13 @@
         Special ellipse for which all points on the curve are equally distant from the center of the curve.
       </p>
     </gi>
+    <gi xml:id="term-circle-of-illumination">
+      <title>circle of illumination</title>
+      <p>
+        Dividing circle perpendicular to Earth's ecliptic
+        that separates the daytime half of Earth facing the Sun from the nighttime half of Earth facing away from the Sun.
+      </p>
+    </gi>
     <gi xml:id="term-climate">
       <title>climate</title>
       <p>
@@ -628,6 +635,13 @@
         Ratio of the difference between the equatorial and polar radii of a spheroid to the equatorial radius.
       </p>
     </gi>
+    <gi xml:id="term-obliquity">
+      <title>obliquity</title>
+      <p>
+        Also called axial tilt or angle of inclination;
+        angle between Earth's polar axis and a line drawn perpendicular to its ecliptic.
+      </p>
+    </gi>
     <gi xml:id="term-outer-space">
       <title>outer space</title>
       <p>
@@ -733,6 +747,14 @@
       <title>planet</title>
       <p>
         Celestial body that orbits a star.
+      </p>
+    </gi>
+    <gi xml:id="term-polar-axis">
+      <title>polar axis</title>
+      <p>
+        Also called axis of rotation;
+        imaginary line drawn through Earth that connects its South and North Poles
+        and around which Earth rotates once daily from west to east.
       </p>
     </gi>
     <gi xml:id="term-precipitation">
