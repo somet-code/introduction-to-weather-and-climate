@@ -79,7 +79,8 @@
     <gi xml:id="term-altitude">
       <title>altitude</title>
       <p>
-        The vertical distance above a reference; for Earth, the vertical distance above the planet's mean sea level.
+        The vertical distance above a reference; for Earth, the vertical distance above the planet's mean sea level
+        for a location in Earth's atmosphere.
       </p>
     </gi>
     <gi xml:id="term-anemometer">
@@ -296,6 +297,12 @@
         Mass of a volume of matter divided by the volume.
       </p>
     </gi>
+    <gi xml:id="term-depth">
+      <title>depth</title>
+      <p>
+        The vertical distance below Earth's mean sea level for a location below Earth's surface.
+      </p>
+    </gi>
     <gi xml:id="term-direct-proportionality">
       <title>direct proportionality</title>
       <p>
@@ -318,6 +325,12 @@
         that determine the intensity and duration of sunlight that reaches locations on Earth.
       </p>
     </gi>
+    <gi xml:id="term-eastern-hemisphere">
+      <title>Eastern Hemisphere</title>
+      <p>
+        The half of Earth to the east of the Prime Meridian.
+      </p>
+    </gi>
     <gi xml:id="term-eccentricity">
       <title>eccentricity</title>
       <p>
@@ -336,6 +349,12 @@
         A negatively-charged subatomic particle.
       </p>
     </gi>
+    <gi xml:id="term-elevation">
+      <title>elevation</title>
+      <p>
+        The vertical distance above Earth's mean sea level for a location on Earth's surface.
+      </p>
+    </gi>
     <gi xml:id="term-ellipse">
       <title>ellipse</title>
       <p>
@@ -352,7 +371,8 @@
     <gi xml:id="term-equator">
       <title>Equator</title>
       <p>
-        Largest circle of latitude, perpendicular to Earth's axis of rotation, enclosing the center of Earth.
+        Largest circle of latitude, perpendicular to Earth's axis of rotation, enclosing the center of Earth
+        that is given the reference value of 0° latitude.
       </p>
     </gi>
     <gi xml:id="term-fluid">
@@ -532,6 +552,12 @@
         Model of gas properties based on assumptions about their composition and behaviors.
       </p>
     </gi>
+    <gi xml:id="term-latitude">
+      <title>latitude</title>
+      <p>
+        Angle swept northward from the Equator to a location of interest on Earth.
+      </p>
+    </gi>
     <gi xml:id="term-limb">
       <title>limb</title>
       <p>
@@ -545,6 +571,12 @@
         State of matter characterized by particles that move somewhat freely relative to each other.
       </p>
     </gi>
+    <gi xml:id="term-longitude">
+      <title>longitude</title>
+      <p>
+        Angle swept eastward from the Prime Meridian to a location of interest on Earth.
+      </p>
+    </gi>
     <gi xml:id="term-lower-atmosphere">
       <title>lower atmosphere</title>
       <p>
@@ -555,6 +587,12 @@
       <title>matter</title>
       <p>
         Any substance with both mass and volume.
+      </p>
+    </gi>
+    <gi xml:id="term-meridian">
+      <title>meridian</title>
+      <p>
+        Circle of longitude.
       </p>
     </gi>
     <gi xml:id="term-meteorology">
@@ -615,6 +653,12 @@
       <title>North Pole</title>
       <p>
         Northernmost point on Earth, relative to Earth's axis of rotation.
+      </p>
+    </gi>
+    <gi xml:id="term-northern-hemisphere">
+      <title>Northern Hemisphere</title>
+      <p>
+        The half of Earth to the north of the Equator, including the North Pole.
       </p>
     </gi>
     <gi xml:id="term-nucleus">
@@ -679,6 +723,12 @@
       <title>parabola</title>
       <p>
         U-shaped open curve.
+      </p>
+    </gi>
+    <gi xml:id="term-parallel">
+      <title>parallel</title>
+      <p>
+        Circle of latitude.
       </p>
     </gi>
     <gi xml:id="term-partial-pressure">
@@ -775,6 +825,13 @@
         Particulate matter ejected directly into atmosphere, without prior conversion from a gas.
       </p>
     </gi>
+    <gi xml:id="term-prime-meridian">
+      <title>Prime Meridian</title>
+      <p>
+        The circle of longitude, parallel to Earth's polar axis, that crosses through Greenwich, London, England
+        and is given the reference value of 0° longitude.
+      </p>
+    </gi>
     <gi xml:id="term-professional-society">
       <title>professional society</title>
       <p>
@@ -845,6 +902,12 @@
       <title>South Pole</title>
       <p>
         Southernmost point on Earth, relative to Earth's axis of rotation.
+      </p>
+    </gi>
+    <gi xml:id="term-southern-hemisphere">
+      <title>Southern Hemisphere</title>
+      <p>
+        The half of Earth to the south of the Equator, including the South Pole.
       </p>
     </gi>
     <gi xml:id="term-specific-gas-constant">
@@ -960,6 +1023,12 @@
       <title>weather</title>
       <p>
         The state of Earth's atmosphere in a localized geographic area at a moment in time or averaged over a short period of time.
+      </p>
+    </gi>
+    <gi xml:id="term-western-hemisphere">
+      <title>Western Hemisphere</title>
+      <p>
+        The half of Earth to the west of the Prime Meridian.
       </p>
     </gi>
     <gi xml:id="term-wind">
