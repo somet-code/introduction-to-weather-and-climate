@@ -3,151 +3,155 @@
 <section xml:id="ch4-section-latitude-longitude" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Latitude and longitude</title>
 
-    <p>
-        If we envision Earth as upright,
-        with the North Pole pointing up and the South Pole pointing down,
-        the Equator is a circle that wraps horizontally around the widest part of Earth,
-        halfway between these poles and perpendicular to Earth's polar axis.
-        The Equator divides Earth into halves,
-        with the <term><xref ref="term-southern-hemisphere" text="custom">Southern Hemisphere</xref></term> to its south
-        and the <term><xref ref="term-northern-hemisphere" text="custom">Northern Hemisphere</xref></term> to its north.
-    </p>
+    <introduction>
+        <p>
+            If we envision Earth as upright,
+            with the North Pole pointing up and the South Pole pointing down,
+            the Equator is a circle that wraps horizontally around the widest part of Earth,
+            halfway between these poles and perpendicular to Earth's polar axis.
+            The Equator divides Earth into halves,
+            with the <term><xref ref="term-southern-hemisphere" text="custom">Southern Hemisphere</xref></term> to its south
+            and the <term><xref ref="term-northern-hemisphere" text="custom">Northern Hemisphere</xref></term> to its north.
+        </p>
 
-    <p>
-        The Equator has a physically logical position,
-        as it encircles the widest part of Earth.
-        Perhaps less obvious is the placement of the <term><xref ref="term-prime-meridian" text="custom">Prime Meridian</xref></term>,
-        which is a circle that crosses the Equator at a right angle as it wraps around Earth to connect the North and South Poles.
-        The Prime Meridian passes through Greenwich in London, England
-        and divides Earth into a different set of halves,
-        with the the <term><xref ref="term-western-hemisphere" text="custom">Western Hemisphere</xref></term> to its west
-        and the <term><xref ref="term-eastern-hemisphere" text="custom">Eastern Hemisphere</xref></term> to its east.
-    </p>
+        <p>
+            The Equator has a physically logical position,
+            as it encircles the widest part of Earth.
+            Perhaps less obvious is the placement of the <term><xref ref="term-prime-meridian" text="custom">Prime Meridian</xref></term>,
+            which is a circle that crosses the Equator at a right angle as it wraps around Earth to connect the North and South Poles.
+            The Prime Meridian passes through Greenwich in London, England
+            and divides Earth into a different set of halves,
+            with the the <term><xref ref="term-western-hemisphere" text="custom">Western Hemisphere</xref></term> to its west
+            and the <term><xref ref="term-eastern-hemisphere" text="custom">Eastern Hemisphere</xref></term> to its east.
+        </p>
 
-    <p>
-        Locations on Earth are identified by unique pairs of numbers that represent their latitude and longitude,
-        where <term><xref ref="term-latitude" text="custom">latitude</xref></term> is the angle swept northward from the Equator
-        and <term><xref ref="term-longitude" text="custom">longitude</xref></term> is the angle swept eastward from the Prime Meridian.
-        These angles can be used to draw further circles that wrap around Earth horizontally parallel to the Equator
-        or vertically parallel to the Prime Meridian.
-        Circles of latitude,
-        also called <term><xref ref="term-parallel" text="custom">parallels</xref></term>,
-        encircle Earth horizontally parallel to the Equator;
-        circles of longitude,
-        also called <term><xref ref="term-meridian" text="custom">meridians</xref></term>,
-        encircle Earth perpendicular to circles of latitude from pole to pole.
-    </p>
+        <p>
+            Locations on Earth are identified by unique pairs of numbers that represent their latitude and longitude,
+            where <term><xref ref="term-latitude" text="custom">latitude</xref></term> is the angle swept northward from the Equator
+            and <term><xref ref="term-longitude" text="custom">longitude</xref></term> is the angle swept eastward from the Prime Meridian.
+            These angles can be used to draw further circles that wrap around Earth horizontally parallel to the Equator
+            or vertically parallel to the Prime Meridian.
+            Circles of latitude,
+            also called <term><xref ref="term-parallel" text="custom">parallels</xref></term>,
+            encircle Earth horizontally parallel to the Equator;
+            circles of longitude,
+            also called <term><xref ref="term-meridian" text="custom">meridians</xref></term>,
+            encircle Earth perpendicular to circles of latitude from pole to pole.
+        </p>
 
-    <p>
-        Based on these definitions,
-        and as shown in <xref ref="ch4-latitude-longitude-figure" text="type-global"/> below,
-        latitudes are positive in the Northern Hemisphere and negative in the Southern Hemisphere,
-        and the Equator is given the reference latitude of 0°.
-        For example,
-        30° latitude is found in the Northern Hemisphere
-        and -30° latitude is found in the Southern Hemisphere.
-        Latitudes terminate at -90° for the South Pole and 90° for the North Pole.
-        Similarly,
-        longitudes are positive in the Eastern Hemisphere and negative in the Western Hemisphere,
-        and the Prime Meridian is given the reference longitude of 0°.
-        For example,
-        60° longitude is found in the Eastern Hemisphere
-        and -60° longitude is found in the Western Hemisphere.
-    </p>
+        <p>
+            Based on these definitions,
+            and as shown in <xref ref="ch4-latitude-longitude-figure" text="type-global"/> below,
+            latitudes are positive in the Northern Hemisphere and negative in the Southern Hemisphere,
+            and the Equator is given the reference latitude of 0°.
+            For example,
+            30° latitude is found in the Northern Hemisphere
+            and -30° latitude is found in the Southern Hemisphere.
+            Latitudes terminate at -90° for the South Pole and 90° for the North Pole.
+            Similarly,
+            longitudes are positive in the Eastern Hemisphere and negative in the Western Hemisphere,
+            and the Prime Meridian is given the reference longitude of 0°.
+            For example,
+            60° longitude is found in the Eastern Hemisphere
+            and -60° longitude is found in the Western Hemisphere.
+        </p>
 
-    <figure xml:id="ch4-latitude-longitude-figure">
-        <caption />
-        <sidebyside>
-            <figure xml:id="ch4-latitude-figure">
-                <caption>
-                    Grid drawn on a globe,
-                    with parallels of latitude annotated relative to the Equator.
-                    Latitudes are negative in the Southern Hemisphere,
-                    with the most negative value of -90° at the South Pole,
-                    and they are positive in the Northern Hemisphere,
-                    with the most positive value of 90° at the North Pole.
-                    See <xref ref="ch4-latitude-longitude-figure-source" text="type-local">Figure Sources</xref>.
-                </caption>
-                <image source="images/ch4_fig10_latitude.png">
-                    <shortdescription>
-                        Clip art globes with grids of latitude and longitude with latitude labeled.
-                    </shortdescription>
-                </image>
-            </figure>
-            <figure xml:id="ch4-longitude-figure">
-                <caption>
-                    Grids drawn on a globe,
-                    with meridians of longitude annotated relative to the Prime Meridian.
-                    Longitudes are negative in the Western Hemisphere,
-                    with the most negative value of -180° opposite the Prime Meridian,
-                    and they are positive in the Eastern Hemisphere,
-                    with the most positive value of 180° opposite the Prime Meridian.
-                    See <xref ref="ch4-latitude-longitude-figure-source" text="type-local">Figure Sources</xref>.
-                </caption>
-                <image source="images/ch4_fig10_longitude.png">
-                    <shortdescription>
-                        Clip art globes with grids of latitude and longitude with longitude labeled.
-                    </shortdescription>
-                </image>
-            </figure>
-        </sidebyside>
-    </figure>
+        <figure xml:id="ch4-latitude-longitude-figure">
+            <caption />
+            <sidebyside>
+                <figure xml:id="ch4-latitude-figure">
+                    <caption>
+                        Grid drawn on a globe,
+                        with parallels of latitude annotated relative to the Equator.
+                        Latitudes are negative in the Southern Hemisphere,
+                        with the most negative value of -90° at the South Pole,
+                        and they are positive in the Northern Hemisphere,
+                        with the most positive value of 90° at the North Pole.
+                        See <xref ref="ch4-latitude-longitude-figure-source" text="type-local">Figure Sources</xref>.
+                    </caption>
+                    <image source="images/ch4_fig10_latitude.png">
+                        <shortdescription>
+                            Clip art globes with grids of latitude and longitude with latitude labeled.
+                        </shortdescription>
+                    </image>
+                </figure>
+                <figure xml:id="ch4-longitude-figure">
+                    <caption>
+                        Grids drawn on a globe,
+                        with meridians of longitude annotated relative to the Prime Meridian.
+                        Longitudes are negative in the Western Hemisphere,
+                        with the most negative value of -180° opposite the Prime Meridian,
+                        and they are positive in the Eastern Hemisphere,
+                        with the most positive value of 180° opposite the Prime Meridian.
+                        See <xref ref="ch4-latitude-longitude-figure-source" text="type-local">Figure Sources</xref>.
+                    </caption>
+                    <image source="images/ch4_fig10_longitude.png">
+                        <shortdescription>
+                            Clip art globes with grids of latitude and longitude with longitude labeled.
+                        </shortdescription>
+                    </image>
+                </figure>
+            </sidebyside>
+        </figure>
 
-    <p>
-        Alternatively,
-        latitudes in the Northern Hemisphere can be suffixed with °N
-        and latitudes in the Southern Hemisphere can be written as positive numbers with a °S suffix.
-        For example,
-        -30° latitude is in the Southern Hemisphere and can be written as -30° or 30°S,
-        while 30° latitude is in the Northern Hemisphere and can be written as 30° or 30°N.
-        The South Pole's latitude can be written as -90° or 90°S,
-        and the North Pole's latitude can be written as 90° or 90°N.
-        Similarly,
-        longitudes in the Eastern Hemisphere can be suffixed with °E
-        and longitudes in the Western Hemisphere can be written as positive numbers with a °W suffix.
-        For example,
-        -60° longitude is in the Western Hemisphere and can be written as -60° or 60°W,
-        while 60° longitude is in the Eastern Hemisphere and can be written as 60° or 60°E.
-        Suffixes often will be used in this textbook for greater clarity.
-    </p>
+        <p>
+            Alternatively,
+            latitudes in the Northern Hemisphere can be suffixed with °N
+            and latitudes in the Southern Hemisphere can be written as positive numbers with a °S suffix.
+            For example,
+            -30° latitude is in the Southern Hemisphere and can be written as -30° or 30°S,
+            while 30° latitude is in the Northern Hemisphere and can be written as 30° or 30°N.
+            The South Pole's latitude can be written as -90° or 90°S,
+            and the North Pole's latitude can be written as 90° or 90°N.
+            Similarly,
+            longitudes in the Eastern Hemisphere can be suffixed with °E
+            and longitudes in the Western Hemisphere can be written as positive numbers with a °W suffix.
+            For example,
+            -60° longitude is in the Western Hemisphere and can be written as -60° or 60°W,
+            while 60° longitude is in the Eastern Hemisphere and can be written as 60° or 60°E.
+            Suffixes often will be used in this textbook for greater clarity.
+        </p>
 
-    <p>
-        Locations on Earth
-        are identified by latitude and longitude as pairs of numbers,
-        with latitude written first and longitude written second,
-        and both numbers enclosed in parentheses and separated by a comma.
-        For example,
-        <url href="https://www.latlong.net/place/new-york-city-ny-usa-1848.html">according to LatLong.net</url>,
-        New York City, New York, United States
-        has latitude and longitude (40.7°N, 73.9°W) (written with suffixes) or (40.7°, -73.9°) (written without suffixes),
-        which indicate this city is in the Northern and Western Hemispheres.
-        <url href="https://www.latlong.net/place/sydney-nsw-australia-700.html">According to LatLong.net</url>,
-        Sydney, Australia
-        has latitude and longitude (33.9°S, 151.2°E) (written with suffixes) or (-33.9°, 151.2°) (written without suffixes),
-        which indicate this city is in the Southern and Eastern Hemispheres.
-    </p>
+        <p>
+            Locations on Earth
+            are identified by latitude and longitude as pairs of numbers,
+            with latitude written first and longitude written second,
+            and both numbers enclosed in parentheses and separated by a comma.
+            For example,
+            <url href="https://www.latlong.net/place/new-york-city-ny-usa-1848.html">according to LatLong.net</url>,
+            New York City, New York, United States
+            has latitude and longitude (40.7°N, 73.9°W) (written with suffixes) or (40.7°, -73.9°) (written without suffixes),
+            which indicate this city is in the Northern and Western Hemispheres.
+            <url href="https://www.latlong.net/place/sydney-nsw-australia-700.html">According to LatLong.net</url>,
+            Sydney, Australia
+            has latitude and longitude (33.9°S, 151.2°E) (written with suffixes) or (-33.9°, 151.2°) (written without suffixes),
+            which indicate this city is in the Southern and Eastern Hemispheres.
+        </p>
 
-    <p>
-        Furthermore,
-        locations on Earth can be identified by a third number indicating
-        <term><xref ref="term-elevation" text="custom">elevation</xref></term> (for locations on Earth's surface),
-        <term><xref ref="term-depth" text="custom">depth</xref></term> (for locations below Earth's surface),
-        or <term><xref ref="term-altitude" text="custom">altitude</xref></term> (for atmospheric locations)
-        to indicate height above or below the mean sea level.
-        For example,
-        <url href="https://en-gb.topographic-map.com/map-6sm14/New-York/">according to topographic-map.com</url>,
-        New York City, New York, United States
-        has an elevation of about 19 m above mean sea level above mean sea level (AMSL).
-        <url href="https://en-au.topographic-map.com/map-hhxnx/Sydney/">According to topographic-map.com</url>,
-        Sydney, Australia
-        has average elevation of about 56 m AMSL.
-    </p>
+        <p>
+            Furthermore,
+            locations on Earth can be identified by a third number indicating
+            <term><xref ref="term-elevation" text="custom">elevation</xref></term> (for locations on Earth's surface),
+            <term><xref ref="term-depth" text="custom">depth</xref></term> (for locations below Earth's surface),
+            or <term><xref ref="term-altitude" text="custom">altitude</xref></term> (for atmospheric locations)
+            to indicate height above or below the mean sea level.
+            For example,
+            <url href="https://en-gb.topographic-map.com/map-6sm14/New-York/">according to topographic-map.com</url>,
+            New York City, New York, United States
+            has an elevation of about 19 m above mean sea level above mean sea level (AMSL).
+            <url href="https://en-au.topographic-map.com/map-hhxnx/Sydney/">According to topographic-map.com</url>,
+            Sydney, Australia
+            has average elevation of about 56 m AMSL.
+        </p>
 
-    <p>
-        As we will see next,
-        insolation varies dramatically with latitude but not with longitude.
-        Consequently,
-        atmospheric scientists tend to focus on latitude rather than longitude.
-    </p>
+        <p>
+            As we will see next,
+            insolation varies dramatically with latitude but not with longitude.
+            Consequently,
+            atmospheric scientists tend to focus on latitude rather than longitude.
+        </p>
+    </introduction>
+
+    <xi:include href="ch4-section-latitude-longitude-subsection-seasonal.ptx" />
 
 </section>

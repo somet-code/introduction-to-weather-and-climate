@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch4-section-latitude-longitude-subsection-seasonal" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Important seasonal latitudes</title>
+
+    <p>
+        Before moving on,
+        we will introduce seven important latitudes that will aid discussion later in this chapter.
+        In <xref ref="ch4-seasonal-latitudes-figure" text="type-global" /> below,
+        the grid drawn on the globe in <xref ref="ch4-latitude-longitude-figure" text="type-global" />
+        has been laid flat,
+        causing the circles of latitude to become lines of latitude.
+        These lines are drawn every 30° latitude,
+        and seven important latitudes are highlighted with thicker lines:
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    the Equator at 0°,
+                </p>
+            </li>
+            <li>
+                <p>
+                    the Tropic of Capricorn at 23.44°S (or -23.44°),
+                </p>
+            </li>
+            <li>
+                <p>
+                    the Tropic of Cancer at 23.44°N (or 23.44°),
+                </p>
+            </li>
+            <li>
+                <p>
+                    the Antarctic Circle at 66.56°S (or -66.56°),
+                </p>
+            </li>
+            <li>
+                <p>
+                    the Arctic Circle at 66.56°N (or 66.36°),
+                </p>
+            </li>
+            <li>
+                <p>
+                    the South Pole at 90°S (or -90°), and
+                </p>
+            </li>
+            <li>
+                <p>
+                    the North Pole at 90°N (or 90°).
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <figure xml:id="ch4-seasonal-latitudes-figure">
+        <caption>
+            Grid drawn on a flat map
+            with thin black lines giving parallels of latitude (labeled every 30° latitude)
+            and meridians of longitude (unlabeled).
+            Seven important parallels of latitude are given by thick black lines:
+            the Equator (0°),
+            the Tropic of Capricorn (23.44°S),
+            the Tropic of Cancer (23.44°N),
+            the Antarctic Circle (66.56°S),
+            the Arctic Circle (66.56°N),
+            the South Pole (90°S),
+            and the North Pole (90°N).
+            See <xref ref="ch4-seasonal-latitudes-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <image source="images/ch4_fig11_seasonal_latitudes.png">
+            <shortdescription>
+                Map with grid of latitude and longitude with seven important latitudes indicated by thick black lines.
+            </shortdescription>
+        </image>
+    </figure>
+
+</subsection>
