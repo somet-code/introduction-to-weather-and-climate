@@ -3,192 +3,266 @@
 <section xml:id="ch4-section-latitude-insolation" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Latitudinal variation of insolation</title>
 
-    <p>
-        Imagine a person is walking down the aisle of a darkened movie theater and they drop their keys to the floor.
-        Since the lights are off in the theater,
-        they use a flashlight to look for their keys.
-        How should they shine the flashlight at the floor to best illuminate their lost keys?
-    </p>
+    <introduction>
+        <p>
+            Imagine a person is walking down the aisle of a darkened movie theater and they drop their keys to the floor.
+            Since the lights are off in the theater,
+            they use a flashlight to look for their keys.
+            How should they shine the flashlight at the floor to best illuminate their lost keys?
+        </p>
 
-    <p>
-        One cannot change the beam emitted from the flashlight,
-        since its batteries produce constant light.
-        But one can change the angle at which the flashlight is pointing at the floor!
-        As shown in <xref ref="ch4-flashlight-figure" text="type-global" /> below,
-        if one angles the flashlight so its beam points straight down at the floor,
-        its light will concentrate over the smallest surface area,
-        creating the brightest,
-        most intense illumination that will show the dropped keys well
-        (<xref ref="ch4-flashlight-a" text="type-global" />).
-        If one tilts the flashlight downward so its beam skims the floor,
-        its light will spread over a larger surface area,
-        and consequently its illumination will be less intense,
-        making it harder for one to spot their keys
-        (<xref ref="ch4-flashlight-b" text="type-global" />).
-        And if one angles the flashlight so it is parallel to the floor,
-        its beam will not illuminate the floor at all
-        (<xref ref="ch4-flashlight-c" text="type-global" />)!
-    </p>
+        <p>
+            One cannot change the beam emitted from the flashlight,
+            since its batteries produce constant light.
+            But one can change the angle at which the flashlight is pointing at the floor!
+            As shown in <xref ref="ch4-flashlight-figure" text="type-global" /> below,
+            if one angles the flashlight so its beam points straight down at the floor,
+            its light will concentrate over the smallest surface area,
+            creating the brightest,
+            most intense illumination that will show the dropped keys well
+            (<xref ref="ch4-flashlight-a" text="type-global" />).
+            If one tilts the flashlight downward so its beam skims the floor,
+            its light will spread over a larger surface area,
+            and consequently its illumination will be less intense,
+            making it harder for one to spot their keys
+            (<xref ref="ch4-flashlight-b" text="type-global" />).
+            And if one angles the flashlight so it is parallel to the floor,
+            its beam will not illuminate the floor at all
+            (<xref ref="ch4-flashlight-c" text="type-global" />)!
+        </p>
 
-    <figure xml:id="ch4-flashlight-figure">
-        <caption />
-        <sidebyside>
-            <figure xml:id="ch4-flashlight-a">
-                <caption>
-                    A flashlight points straight down at a surface,
-                    and its light concentrates over a small surface area,
-                    brightly illuminating a circular area directly below the flashlight.
-                </caption>
-                <image source="images/ch4_fig12_flashlight_a.png">
-                    <shortdescription>
-                        Clip art flashlight shining down at a surface,
-                        with a bright, small circular area illuminated directly below it.
-                    </shortdescription>
-                </image>
-            </figure>
-            <figure xml:id="ch4-flashlight-b">
-                <caption>
-                    The flashlight from (<xref ref="ch4-flashlight-a" text="custom">a</xref>)
-                    now points at a smaller angle to the surface,
-                    and its light spreads over a larger surface area,
-                    dimly illuminating an elliptical area in front of the flashlight.
-                </caption>
-                <image source="images/ch4_fig12_flashlight_b.png">
-                    <shortdescription>
-                        Clip art flashlight pointing at an acute angle to a surface,
-                        with a dim, elongated elliptical area illuminated in front of it.
-                    </shortdescription>
-                </image>
-            </figure>
-            <figure xml:id="ch4-flashlight-c">
-                <caption>
-                    The flashlight from (<xref ref="ch4-flashlight-a" text="custom">a</xref>)
-                    now points parallel to the surface,
-                    and its light does not illuminate the surface.
-                </caption>
-                <image source="images/ch4_fig12_flashlight_c.png">
-                    <shortdescription>
-                        Clip art flashlight pointing parallel to a surface,
-                        with no illumination on the surface.
-                    </shortdescription>
-                </image>
-            </figure>
-        </sidebyside>
-    </figure>
+        <figure xml:id="ch4-flashlight-figure">
+            <caption />
+            <sidebyside>
+                <figure xml:id="ch4-flashlight-a">
+                    <caption>
+                        A flashlight points straight down at a surface,
+                        and its light concentrates over a small surface area,
+                        brightly illuminating a circular area directly below the flashlight.
+                    </caption>
+                    <image source="images/ch4_fig12_flashlight_a.png">
+                        <shortdescription>
+                            Clip art flashlight shining down at a surface,
+                            with a bright, small circular area illuminated directly below it.
+                        </shortdescription>
+                    </image>
+                </figure>
+                <figure xml:id="ch4-flashlight-b">
+                    <caption>
+                        The flashlight from (<xref ref="ch4-flashlight-a" text="custom">a</xref>)
+                        now points at a smaller angle to the surface,
+                        and its light spreads over a larger surface area,
+                        dimly illuminating an elliptical area in front of the flashlight.
+                    </caption>
+                    <image source="images/ch4_fig12_flashlight_b.png">
+                        <shortdescription>
+                            Clip art flashlight pointing at an acute angle to a surface,
+                            with a dim, elongated elliptical area illuminated in front of it.
+                        </shortdescription>
+                    </image>
+                </figure>
+                <figure xml:id="ch4-flashlight-c">
+                    <caption>
+                        The flashlight from (<xref ref="ch4-flashlight-a" text="custom">a</xref>)
+                        now points parallel to the surface,
+                        and its light does not illuminate the surface.
+                    </caption>
+                    <image source="images/ch4_fig12_flashlight_c.png">
+                        <shortdescription>
+                            Clip art flashlight pointing parallel to a surface,
+                            with no illumination on the surface.
+                        </shortdescription>
+                    </image>
+                </figure>
+            </sidebyside>
+        </figure>
 
-    <p>
-        The above example of shining a flashlight at the floor reveals that,
-        although a light source may remain constant,
-        the angle at which the light impacts a surface controls how brightly or dimly it illuminates the surface.
-        Because Earth is (approximately) spherical,
-        this same effect happens to insolation!
-    </p>
+        <p>
+            The above example of shining a flashlight at the floor reveals that,
+            although a light source may remain constant,
+            the angle at which the light impacts a surface controls how brightly or dimly it illuminates the surface.
+            Because Earth is (approximately) spherical,
+            this same effect happens to insolation!
+        </p>
 
-    <p>
-        As noted in <xref ref="ch4-section-earth-sun-geometry-subsection-orbit" text="type-global" />,
-        because the Sun is so distant from Earth,
-        and because Earth is so small compared to this distance,
-        rays of sunlight reach Earth parallel to the ecliptic.
-        While we pictured these rays of sunlight as arrows in <xref ref="ch4-day-night-figure" text="type-global" />,
-        we also can picture them as beams of light like flashlight beams,
-        as shown in <xref ref="ch4-sun-flashlight-figure" text="type-global" /> below.
-        The beam of sunlight that impacts the part of Earth directly across from the Sun
-        (i.e., the middle of the planet relative to the Sun)
-        shines straight down at the planet,
-        concentrating over the smallest surface area.
-        Because Earth is curved,
-        beams of sunlight progressively deviate from perpendicular to the planet's boundary
-        and therefore spread over greater surface areas with increasing distance from this middle location.
-        At the very top and bottom of the planet relative to the Sun,
-        the beams do not provide any illumination,
-        as they are parallel to Earth's curved boundary!
-    </p>
+        <p>
+            As noted in <xref ref="ch4-section-earth-sun-geometry-subsection-orbit" text="type-global" />,
+            because the Sun is so distant from Earth,
+            and because Earth is so small compared to this distance,
+            rays of sunlight reach Earth parallel to the ecliptic.
+            While we pictured these rays of sunlight as arrows in <xref ref="ch4-day-night-figure" text="type-global" />,
+            we also can picture them as beams of light like flashlight beams,
+            as shown in <xref ref="ch4-sun-flashlight-figure" text="type-global" /> below.
+            The beam of sunlight that impacts the part of Earth directly across from the Sun
+            (i.e., the middle of the planet relative to the Sun)
+            shines straight down at the planet,
+            concentrating over the smallest surface area.
+            Because Earth is curved,
+            beams of sunlight progressively deviate from perpendicular to the planet's boundary
+            and therefore spread over greater surface areas with increasing distance from this middle location.
+            At the very top and bottom of the planet relative to the Sun,
+            the beams do not provide any illumination,
+            as they are parallel to Earth's curved boundary!
+        </p>
 
-    <figure xml:id="ch4-sun-flashlight-figure">
-        <caption>
-            Beams of sunlight impact Earth's curved boundary
-            and spread over larger surface areas
-            with increasing distance from the middle of the planet relative to the Sun.
-            The yellow rectangles depict beams of sunlight
-            and the blue circle depicts Earth.
-            Black double-ended arrows show the surface area over which each beam spreads along Earth's curved boundary.
-            Note each beam of sunlight has equal width and shading:
-            This illustrates that each beam transports an equal amount of light.
-        </caption>
-        <image source="images/ch4_fig13_sun_flashlight.png" width="80%">
-            <shortdescription>
-                Yellow rectangles representing beams of sunlight
-                with black double-ended arrows showing the surface areas over which they intersect the boundary curve
-                of a blue circle representing Earth.
-                The areas get larger with increasing distance from the middle of the blue circle.
-            </shortdescription>
-        </image>
-    </figure>
+        <figure xml:id="ch4-sun-flashlight-figure">
+            <caption>
+                Beams of sunlight impact Earth's curved boundary
+                and spread over larger surface areas
+                with increasing distance from the middle of the planet relative to the Sun.
+                The yellow rectangles depict beams of sunlight
+                and the blue circle depicts Earth.
+                Black double-ended arrows show the surface area over which each beam spreads along Earth's curved boundary.
+                Note each beam of sunlight has equal width and shading:
+                This illustrates that each beam transports an equal amount of light.
+            </caption>
+            <image source="images/ch4_fig13_sun_flashlight.png" width="80%">
+                <shortdescription>
+                    Yellow rectangles representing beams of sunlight
+                    with black double-ended arrows showing the surface areas over which they intersect the boundary curve
+                    of a blue circle representing Earth.
+                    The areas get larger with increasing distance from the middle of the blue circle.
+                </shortdescription>
+            </image>
+        </figure>
 
-    <p>
-        By measuring the amount of insolation that reaches the top of Earth's atmosphere,
-        we can ignore any complicating interactions insolation might have with gases,
-        clouds,
-        and other particles within the atmosphere
-        and instead focus on how much insolation reaches Earth.
-        (Note we will not ignore these complicating interactions forever!
-        They are very important to weather and climate
-        and will be discussed in detail in Chapter 5.)
-        <xref ref="ch4-toa-insolation-figure" text="type-global" /> below shows insolation that reached the top of Earth's atmosphere averaged over March 2003,
-        as measured by satellites.
-    </p>
+        <p>
+            By measuring the amount of insolation that reaches the top of Earth's atmosphere,
+            we can ignore any complicating interactions insolation might have with gases,
+            clouds,
+            and other particles within the atmosphere
+            and instead focus on how much insolation reaches Earth.
+            (Note we will not ignore these complicating interactions forever!
+            They are very important to weather and climate
+            and will be discussed in detail in Chapter 5.)
+            <xref ref="ch4-toa-insolation-figure" text="type-global" /> below shows insolation that reached the top of Earth's atmosphere averaged over March 2003,
+            as measured by satellites.
+        </p>
 
-    <figure xml:id="ch4-toa-insolation-figure">
-        <caption>
-            Insolation measured in watts per square meter (W m<m>^{-2}</m>)
-            at the top of Earth's atmosphere
-            by the National Aeronautics and Space Administration Clouds and the Earth's Radiant Energy System (CERES) instruments
-            attached to satellites
-            and averaged over March 2023.
-            Warmer color shading in the center of the planet
-            (indicated by the double-ended arrow labeled "Maximum insolation")
-            corresponds to greater insolation
-            and cooler color shading around the poles
-            (indicated by the labels "Minimum insolation")
-            corresponds to lesser insolation.
-            Insolation is largest around the Equator and decreases toward the poles,
-            reaching minimum values around the poles.
-            See <xref ref="ch4-toa-insolation-figure-source" text="type-local"> Figure Sources</xref>.
-        </caption>
-        <image source="images/ch4_fig14_toa_insolation.png" width="80%">
-            <shortdescription>
-                Global map with latitude and longitude grid and color shading with a corresponding color bar.
-                Color shading is warmest in the middle of the globe, indicating maximum average insolation,
-                and color shading is coolest around the poles, indicating minimum average insolation.
-            </shortdescription>
-        </image>
-    </figure>
+        <figure xml:id="ch4-toa-insolation-figure">
+            <caption>
+                Insolation measured in watts per square meter (W m<m>^{-2}</m>)
+                at the top of Earth's atmosphere
+                by the National Aeronautics and Space Administration Clouds and the Earth's Radiant Energy System (CERES) instruments
+                attached to satellites
+                and averaged over March 2023.
+                Warmer color shading in the center of the planet
+                (indicated by the double-ended arrow labeled "Maximum insolation")
+                corresponds to greater insolation
+                and cooler color shading around the poles
+                (indicated by the labels "Minimum insolation")
+                corresponds to lesser insolation.
+                Insolation is largest around the Equator and decreases toward the poles,
+                reaching minimum values around the poles.
+                See <xref ref="ch4-toa-insolation-figure-source" text="type-local"> Figure Sources</xref>.
+            </caption>
+            <image source="images/ch4_fig14_toa_insolation.png" width="80%">
+                <shortdescription>
+                    Global map with latitude and longitude grid and color shading with a corresponding color bar.
+                    Color shading is warmest in the middle of the globe, indicating maximum average insolation,
+                    and color shading is coolest around the poles, indicating minimum average insolation.
+                </shortdescription>
+            </image>
+        </figure>
 
-    <p>
-        Without worrying about the units of insolation for now
-        (we will consider those in Chapter 5),
-        note in <xref ref="ch4-toa-insolation-figure" text="type-global"/>
-        that insolation is maximized surrounding the Equator in the tropical latitudes
-        and it decreases to nearly zero at higher latitudes surrounding the South and North Poles.
-        This pattern is due to Earth's spherical shape
-        and the consequent spreading out of equal amounts of insolation over larger surface areas
-        with increasing latitude in the Southern and Northern Hemispheres.
-    </p>
+        <p>
+            Without worrying about the units of insolation for now
+            (we will consider those in Chapter 5),
+            note in <xref ref="ch4-toa-insolation-figure" text="type-global"/>
+            that insolation is maximized surrounding the Equator in the tropical latitudes
+            and it decreases to nearly zero at higher latitudes surrounding the South and North Poles.
+            This pattern is due to Earth's spherical shape
+            and the consequent spreading out of equal amounts of insolation over larger surface areas
+            with increasing latitude in the Southern and Northern Hemispheres.
+        </p>
 
-    <p>
-        There is a very important consequence to this variation of insolation:
-        Earth's tropical latitudes tend to be warm,
-        and temperature tends to cool with increasing latitude,
-        reaching coldest temperatures at polar latitudes!
-        Compare <xref ref="ch4-toa-insolation-figure" text="type-global"/>
-        with Fig. 15 below
-        and note how both most intense insolation and warmest surface temperatures are found in the
-        <term><xref ref="term-tropics" text="custom">tropics</xref></term>
-        and least intense insolation and coldest surface temperatures are found in the
-        <term><xref ref="term-polar-regions" text="custom">polar regions</xref></term>.
-        These patterns occur because insolation is responsible for warming the planet,
-        and it will do this most efficiently where insolation is most intense,
-        i.e., in the tropics.
-    </p>
+        <p>
+            There is a very important consequence to this variation of insolation:
+            Earth's tropical latitudes tend to be warm,
+            and temperature tends to cool with increasing latitude,
+            reaching coldest temperatures at polar latitudes!
+            Compare <xref ref="ch4-toa-insolation-figure" text="type-global"/>
+            with <xref ref="ch4-average-temp-global-figure" text="type-global"/> below
+            and note how both most intense insolation and warmest surface temperatures are found in the
+            <term><xref ref="term-tropics" text="custom">tropics</xref></term>
+            and least intense insolation and coldest surface temperatures are found in the
+            <term><xref ref="term-polar-regions" text="custom">polar regions</xref></term>.
+            These patterns occur because insolation is responsible for warming the planet,
+            and it will do this most efficiently where insolation is most intense,
+            i.e., in the tropics.
+        </p>
+
+        <figure xml:id="ch4-average-temp-global-figure">
+            <caption>
+                Global map of annual average surface air temperature computed over 1991<ndash />2020.
+                Contours give temperature in degrees Celsius at 5°C intervals,
+                with labels every 10°C.
+                Color shading between contours gives temperature in degrees Celsius according to the color bar below the map.
+                Warmer color shading corresponds to warmer temperature and cooler color shading corresponds to colder temperature.
+                In general,
+                average temperature is warmest in the tropics and coldest in the polar regions,
+                especially over Antarctica.
+                See <xref ref="ch4-average-temp-global-figure-source" text="type-local"> Figure Sources</xref>.
+            </caption>
+            <image source="images/ch4_fig15_average_temp_global.png" width="80%">
+                <shortdescription>
+                    Global map with contours of constant temperature and color shading between them with a corresponding color bar.
+                    Warmest temperatures surround the Equator in the tropics,
+                    and coldest temperatures surround the poles, especially over Antarctica.
+                </shortdescription>
+            </image>
+        </figure>
+
+        <p>
+            Note the contours of constant temperature shown in <xref ref="ch4-average-temp-global-figure" text="type-global"/>
+            are not parallel to lines of latitude,
+            as the areas of color shading are in <xref ref="ch4-toa-insolation-figure" text="type-global"/>.
+            This is because temperature is impacted by more than insolation alone.
+            Although driven by insolation,
+            it is further impacted by the physical geography of Earth's surface,
+            such as whether the underlying surface is land or water
+            and the presence of tall mountains.
+            Such additional impacts on temperature will be discussed in later chapters.
+            But even with these complicating factors,
+            <xref ref="ch4-average-temp-global-figure" text="type-global"/>
+            makes it clear that,
+            in general,
+            the warmest surface temperatures are found in the tropics,
+            and temperature cools with increasing latitude to reach coldest surface temperatures in polar regions.
+            This general pattern is due to the variation of insolation intensity with latitude,
+            from most intense insolation in the tropics to least intense insolation at polar latitudes.
+        </p>
+
+        <p>
+            You can watch an animation of monthly average top of the atmosphere insolation
+            via the National Aeronautics and Space Administration's
+            <url href="https://science.nasa.gov/svs/ceres-top-of-atmosphere-fluxes/">Scientific Visualization Studio</url>.
+            Notice the maximum and minimum values shift with the month and,
+            over the course of the animation,
+            oscillate about the Equator.
+            Similarly,
+            you can watch an animation of monthly average land surface temperature
+            via the National Aeronautics and Space Administration's
+            <url href="https://science.nasa.gov/earth/earth-observatory/global-maps/land-surface-temperature/">Earth Observatory</url>
+            and note corresponding shifts in temperature.
+            As we will see below,
+            these shifts are due to Earth's orbit around the Sun combined with its axial tilt,
+            and they reflect the seasons.
+        </p>
+
+        <p>
+            A final note:
+            Those "complicating interactions" insolation has with gases,
+            clouds,
+            and other particles in Earth's atmosphere
+            as it travels from the top of the atmosphere to the surface
+            reduce insolation further,
+            especially in polar regions where insolation already is low at the top of the atmosphere!
+            This is because,
+            in polar regions,
+            sunlight must pass through a greater portion of Earth's atmosphere to reach the surface,
+            with more opportunity for interactions to reduce insolation as it travels through the atmosphere.
+        </p>
+    </introduction>
 
 </section>

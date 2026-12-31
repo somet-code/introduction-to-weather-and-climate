@@ -28,6 +28,20 @@
                     Image was annotated with double-ended arrows and their labels by the author of this textbook.
                 </p>
             </li>
+            <li xml:id="ch4-average-temp-global-figure-source">
+                <p>
+                    In the public domain.
+                    NCEP-NCAR Reanalysis 1 data and image
+                    provided by the National Oceanic and Atmospheric Administration Physical Sciences Laboratory,
+                    Boulder, Colorado, United States,
+                    from their Web site at <url href="https://psl.noaa.gov/">https://psl.noaa.gov/</url>.
+                    Citation for NCEP-NCAR Reanalysis 1: Kalnay, Eugenia, Masao Kanamitsu, Robert Kistler, et al.
+                    1996.
+                    "The NCEP/NCAR 40-year reanalysis project."
+                    <pubtitle>Bulletin of the American Meteorological Society</pubtitle> 77(3): 437<ndash />470.
+                    <url href="https://doi.org/10.1175/1520-0477(1996)077%3C0437:TNYRP%3E2.0.CO;2">https://doi.org/10.1175/1520-0477(1996)077%3C0437:TNYRP%3E2.0.CO;2</url>.
+                </p>
+            </li>
         </ol>
     </p>
 
