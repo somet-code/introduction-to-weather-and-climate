@@ -265,4 +265,6 @@
         </p>
     </introduction>
 
+    <xi:include href="ch4-section-latitude-insolation-subsection-angles.ptx" />
+
 </section>

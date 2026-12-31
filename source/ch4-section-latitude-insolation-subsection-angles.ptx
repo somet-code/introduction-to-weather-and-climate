@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch4-section-latitude-insolation-subsection-angles" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Solar zenith and solar elevation angles</title>
+
+    <p>
+        The solar zenith angle <m>\zeta</m>
+        (where its symbol is the Greek letter zeta)
+        and the solar elevation angle <m>\alpha</m>
+        (where its symbol is the Greek letter alpha)
+        can help us visualize in more detail how insolation impacts Earth.
+        Understanding these angles first requires defining the zenith and the horizon.
+    </p>
+
+    <p>
+        Both the zenith and the horizon are local concepts,
+        which means they are defined at a given location of interest on Earth.
+        The <term><xref ref="term-vertical-direction" text="custom">vertical direction</xref></term>
+        extends perpendicular from Earth's surface at a location of interest,
+        pointing straight upward into the sky toward the <term><xref ref="term-zenith" text="custom">zenith</xref></term>,
+        which is the point directly above (i.e., overhead) the location of interest.
+        If you are sitting right now as you read this textbook,
+        tilt your head back so your face points straight up above you:
+        You are facing the vertical direction and at the zenith!
+    </p>
+
+    <p>
+        An example of the vertical direction and zenith for a location of interest on the ground
+        is shown in <xref ref="ch4-zenith-figure" text="type-global" /> below.
+    </p>
+
+    <figure xml:id="ch4-zenith-figure">
+        <caption>
+            A solid black arrow points upward,
+            perpendicular to the ground
+            (depicted as a green rectangle),
+            in the local vertical direction toward the zenith.
+        </caption>
+        <image source="images/ch4_fig16_zenith.png" width="80%">
+            <shortdescription>
+                Green rectangle representing the ground
+                with a black arrow pointing perpendicular upward from it
+                in the local vertical direction toward the zenith.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        To find the solar zenith angle,
+        we first locate the position of the Sun in the sky and draw a line from its center to the location of interest on Earth's surface.
+        Then we measure the angle swept downward from the vertical direction to this line.
+        This angle corresponds to the <term><xref ref="term-solar-zenith-angle" text="custom">solar zenith angle</xref></term>,
+        an example of which is shown in <xref ref="ch4-zenith-example-figure" text="type-global" /> below
+        for the location of interest on the ground shown previously in <xref ref="ch4-zenith-figure" text="type-global" />.
+    </p>
+
+    <figure xml:id="ch4-zenith-example-figure">
+        <caption>
+            Reproduction of <xref ref="ch4-zenith-figure" text="type-global" />,
+            with the Sun and a dashed black line connecting the center of the Sun with the solid black arrow at the ground included.
+            The Sun is depicted by a yellow sphere and the ground is depicted by a green rectangle.
+            The solar zenith angle is the angle swept downward
+            from the solid black arrow representing the local vertical direction
+            to the dashed black line connecting the center of the Sun with the local vertical direction at the ground.
+        </caption>
+        <image source="images/ch4_fig17_zenith_example.png" width="80%">
+            <shortdescription>
+                Green rectangle representing the ground
+                with a black arrow pointing perpendicular upward from it
+                in the local vertical direction toward the zenith,
+                a yellow circle representing the Sun with a dashed black line connecting its center to the black arrow at the ground,
+                and a curved arrow sweeping downward from the black arrow to the dashed black line to give the solar zenith angle.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        During the daytime at a location of interest,
+        the solar zenith angle might reach a minimum of <m>\zeta = 0°</m> if the center of the Sun is directly overhead
+        (we will discuss if this is possible at a given location later in the current chapter),
+        and it reaches a maximum of <m>\zeta = 90°</m> when the center of the Sun is on the horizon,
+        as shown in <xref ref="ch4-zenith-extremes-figure" text="type-global" /> below.
+        During the nighttime,
+        the solar zenith angle exceeds 90°
+        (i.e., <m>\zeta \gt 90°</m>)
+        since the center of the Sun drops below the horizon.
+    </p>
+
+    <figure xml:id="ch4-zenith-extremes-figure">
+        <caption>
+            The Sun is depicted by a yellow sphere
+            and is shown at two possible locations during the daytime:
+            one with its center directly overhead a location of interest
+            and the other with its center on the horizon,
+            with corresponding solar zenith angles
+            <m>\zeta = 0°</m> and <m>\zeta = 90°</m>,
+            respectively.
+        </caption>
+        <image source="images/ch4_fig18_zenith_extremes.png" width="80%">
+            <shortdescription>
+                Green rectangle representing the ground
+                with two black dashed lines connected to the centers of two yellow circles
+                that represent the Sun at two possible locations during the daytime:
+                directly overhead a location of interest
+                and on the horizon.
+            </shortdescription>
+        </image>
+    </figure>
+
+</subsection>

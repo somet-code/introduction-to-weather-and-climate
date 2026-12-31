@@ -900,6 +900,13 @@
         Mixture of fog and smoke or other pollutants that lowers visibility and decreases air quality.
       </p>
     </gi>
+    <gi xml:id="term-solar-zenith-angle">
+      <title>solar zenith angle</title>
+      <p>
+        Angle swept downward from the vertical direction at a location of interest
+        to a line connecting the center of the Sun as it appears in the sky to the location.
+      </p>
+    </gi>
     <gi xml:id="term-solid">
       <title>solid</title>
       <p>
@@ -1029,6 +1036,14 @@
         Gaseous state of water.
       </p>
     </gi>
+    <gi xml:id="term-vertical-direction">
+      <title>vertical direction</title>
+      <p>
+        Up-down direction,
+        perpendicular to Earth's surface at a location of interest,
+        positive upward and negative downward.
+      </p>
+    </gi>
     <gi xml:id="term-vibration">
       <title>vibration</title>
       <p>
@@ -1051,6 +1066,12 @@
       <title>wind</title>
       <p>
         The organized, force-driven motion of a volume of air in a planet's atmosphere relative to the planet's surface.
+      </p>
+    </gi>
+    <gi xml:id="term-zenith">
+      <title>zenith</title>
+      <p>
+        The point in the sky directly overhead at a location of interest.
       </p>
     </gi>
   </glossary>
