@@ -807,6 +807,14 @@
         and around which Earth rotates once daily from west to east.
       </p>
     </gi>
+    <gi xml:id="term-polar-regions">
+      <title>polar regions</title>
+      <p>
+        Also called polar latitudes;
+        range of latitudes from 66.56° to 90° in each of the Southern and Northern Hemispheres,
+        enclosed within the Antarctic and Arctic Circles.
+      </p>
+    </gi>
     <gi xml:id="term-precipitation">
       <title>precipitation</title>
       <p>
@@ -981,6 +989,14 @@
       <title>transpiration</title>
       <p>
         Release of water from the stems, leaves, and flowers of plants to the atmosphere.
+      </p>
+    </gi>
+    <gi xml:id="term-tropics">
+      <title>tropics</title>
+      <p>
+        Also called tropical latitudes;
+        range of latitudes from 0° to 23.44° in each of the Southern and Northern Hemispheres,
+        enclosed between the Tropics of Capricorn and Cancer.
       </p>
     </gi>
     <gi xml:id="term-upper-atmosphere">
