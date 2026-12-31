@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch4-section-latitude-insolation" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Latitudinal variation of insolation</title>
+
+    <p>
+        Imagine a person is walking down the aisle of a darkened movie theater and they drop their keys to the floor.
+        Since the lights are off in the theater,
+        they use a flashlight to look for their keys.
+        How should they shine the flashlight at the floor to best illuminate their lost keys?
+    </p>
+
+    <p>
+        One cannot change the beam emitted from the flashlight,
+        since its batteries produce constant light.
+        But one can change the angle at which the flashlight is pointing at the floor!
+        As shown in Fig. 12 below,
+        if one angles the flashlight so its beam points straight down at the floor,
+        its light will concentrate over the smallest surface area,
+        creating the brightest,
+        most intense illumination that will show the dropped keys well (panel a, left).
+        If one tilts the flashlight downward so its beam skims the floor,
+        its light will spread over a larger surface area,
+        and consequently its illumination will be less intense,
+        making it harder for one to spot their keys (panel b, middle).
+        And if one angles the flashlight so it is parallel to the floor,
+        its beam will not illuminate the floor at all (panel c, right)!
+    </p>
+
+</section>

@@ -58,6 +58,7 @@
 
   <xi:include href="ch4-section-earth-sun-geometry.ptx" />
   <xi:include href="ch4-section-latitude-longitude.ptx" />
+  <xi:include href="ch4-section-latitude-insolation.ptx" />
   <xi:include href="ch4-section-figure-sources.ptx" />
 
 </chapter>
