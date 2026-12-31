@@ -58,7 +58,7 @@
         <caption>
             Reproduction of <xref ref="ch4-zenith-figure" text="type-global" />,
             with the Sun and a dashed black line connecting the center of the Sun with the solid black arrow at the ground included.
-            The Sun is depicted by a yellow sphere and the ground is depicted by a green rectangle.
+            The Sun is depicted by a yellow sphere.
             The solar zenith angle is the angle swept downward
             from the solid black arrow representing the local vertical direction
             to the dashed black line connecting the center of the Sun with the local vertical direction at the ground.
@@ -97,6 +97,102 @@
             respectively.
         </caption>
         <image source="images/ch4_fig18_zenith_extremes.png" width="80%">
+            <shortdescription>
+                Green rectangle representing the ground
+                with two black dashed lines connected to the centers of two yellow circles
+                that represent the Sun at two possible locations during the daytime:
+                directly overhead a location of interest
+                and on the horizon.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        The <term><xref ref="term-horizontal-direction" text="custom">horizontal direction</xref></term>
+        extends parallel to Earth's surface at a location of interest,
+        pointing along the surface toward the <term><xref ref="term-horizon" text="custom">horizon</xref></term>,
+        which is the boundary between Earth's surface and its atmosphere from the vantage point of the location of interest.
+        An example of the horizontal direction and horizon for a location of interest on the ground
+        is shown in <xref ref="ch4-horizon-figure" text="type-global" /> below,
+        with the zenith included as in <xref ref="ch4-zenith-figure" text="type-global" /> for reference.
+        Note in <xref ref="ch4-horizon-figure" text="type-global" />
+        the vertical and horizontal directions are perpendicular to each other
+        (i.e., separated by a 90° angle).
+    </p>
+
+    <figure xml:id="ch4-horizon-figure">
+        <caption>
+            A solid black arrow points upward,
+            perpendicular to the ground
+            (depicted as a green rectangle),
+            in the local vertical direction toward the zenith.
+            A solid black double-ended arrow points parallel to the ground
+            in the local horizontal direction toward the horizon.
+        </caption>
+        <image source="images/ch4_fig19_horizon.png" width="80%">
+            <shortdescription>
+                Green rectangle representing the ground
+                with a black arrow pointing perpendicular upward from it
+                in the local vertical direction toward the zenith
+                and a black double-ended arrow pointing along its upper boundary
+                in the local horizontal direction toward the horizon.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        To find the solar elevation angle,
+        we first locate the position of the Sun in the sky and draw a line from its center to the location of interest on Earth's surface.
+        Then we measure the smaller angle swept upward from the horizontal direction to this line.
+        This angle corresponds to the <term><xref ref="term-solar-elevation-angle" text="custom">solar elevation angle</xref></term>.
+        The example solar zenith angle depicted in <xref ref="ch4-zenith-example-figure" text="type-global" />
+        is reproduced in <xref ref="ch4-zenith-elevation-example-figure" text="type-global" /> below,
+        with the solar elevation angle included.
+        This figure reveals the solar zenith angle and the solar elevation angle are
+        <term><xref ref="term-complementary" text="custom">complementary</xref></term>,
+        which means they sum to 90°.
+    </p>
+
+    <figure xml:id="ch4-zenith-elevation-example-figure">
+        <caption>
+            Reproduction of <xref ref="ch4-zenith-example-figure" text="type-global" />,
+            with the solar elevation angle depicted as the smaller angle
+            swept upward from the solid black double-ended arrow representing the local horizontal direction
+            to the dashed black line connecting the center of the Sun with the local vertical direction at the ground.
+        </caption>
+        <image source="images/ch4_fig20_zenith_elevation_example.png" width="80%">
+            <shortdescription>
+                Green rectangle representing the ground
+                with a black arrow pointing perpendicular upward from it in the local vertical direction toward the zenith
+                and a black double-ended arrow pointing along its upper boundary in the horizontal direction toward the horizon,
+                a yellow circle representing the Sun with a dashed black line connecting its center to the black arrow at the ground,
+                a curved arrow sweeping downward from the black arrow to the dashed black line to give the solar zenith angle,
+                and a curved arrow sweeping upward from the black double-ended arrow to the dashed black line to give the solar elevation angle.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        During the daytime at a location of interest,
+        the solar elevation angle reaches a minimum of <m>\alpha = 0°</m> when the center of the Sun is on the horizon,
+        and it might reach a maximum of <m>\alpha = 90°</m> if the center of the Sun is directly overhead,
+        as shown in <xref ref="ch4-elevation-extremes-figure" text="type-global"/> below.
+        During the nighttime, the solar elevation angle is negative
+        (i.e.,  <m>\alpha \lt 0°</m>)
+        since the center of the Sun drops below the horizon.
+    </p>
+
+    <figure xml:id="ch4-elevation-extremes-figure">
+        <caption>
+            The Sun is depicted by a yellow sphere
+            and is shown at two possible locations during the daytime:
+            one with its center directly overhead a location of interest
+            and the other with its center on the horizon,
+            with corresponding solar elevation angles
+            <m>\alpha = 90°</m> and <m>\alpha = 0°</m>,
+            respectively.
+        </caption>
+        <image source="images/ch4_fig21_elevation_extremes.png" width="80%">
             <shortdescription>
                 Green rectangle representing the ground
                 with two black dashed lines connected to the centers of two yellow circles

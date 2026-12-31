@@ -260,6 +260,12 @@
         Very small liquid water particle that is part of a cloud, fog, or mist.
       </p>
     </gi>
+    <gi xml:id="term-complementary">
+      <title>complementary</title>
+      <p>
+        Pair of positive angles that sum to 90°.
+      </p>
+    </gi>
     <gi xml:id="term-composition">
       <title>composition</title>
       <p>
@@ -449,6 +455,18 @@
       <title>homonuclear molecule</title>
       <p>
         Also called an elemental molecule; molecule consisting of atoms of the same type.
+      </p>
+    </gi>
+    <gi xml:id="term-horizon">
+      <title>horizon</title>
+      <p>
+        The boundary between Earth's surface and its atmosphere from the vantage point of a location of interest.
+      </p>
+    </gi>
+    <gi xml:id="term-horizontal-direction">
+      <title>horizontal direction</title>
+      <p>
+        Any direction in a plane drawn parallel to Earth's surface at a location of interest.
       </p>
     </gi>
     <gi xml:id="term-hydraulics">
@@ -768,6 +786,12 @@
         A gas with fractional concentration that remains approximately constant in time and space in Earth's lower atmosphere.
       </p>
     </gi>
+    <gi xml:id="term-perpendicular">
+      <title>perpendicular</title>
+      <p>
+        Separated by a 90° angle.
+      </p>
+    </gi>
     <gi xml:id="term-photodissociation">
       <title>photodissociation</title>
       <p>
@@ -898,6 +922,13 @@
       <title>smog</title>
       <p>
         Mixture of fog and smoke or other pollutants that lowers visibility and decreases air quality.
+      </p>
+    </gi>
+    <gi xml:id="term-solar-elevation-angle">
+      <title>solar elevation angle</title>
+      <p>
+        Smaller of the two angles that can be swept upward from the horizontal direction at a location of interest
+        to a line connecting the center of the Sun as it appears in the sky to the location.
       </p>
     </gi>
     <gi xml:id="term-solar-zenith-angle">
