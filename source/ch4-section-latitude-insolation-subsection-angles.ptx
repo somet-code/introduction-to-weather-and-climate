@@ -203,4 +203,199 @@
         </image>
     </figure>
 
+    <p>
+        We can apply the solar zenith and solar elevation angles to any location of interest on Earth
+        to understand how insolation spreads out along Earth's curved boundary.
+        We start by drawing the vertical direction for several locations on the daytime half of Earth:
+        the location at the middle of the planet directly across from the Sun,
+        the bottom and top of the planet relative to the Sun,
+        an additional location in the Southern Hemisphere,
+        and an additional location in the Northern Hemisphere.
+        These locations and their local vertical directions are shown in
+        <xref ref="ch4-zenith-earth-figure-a" text="type-global"/> below.
+        Note for any given location the vertical direction is perpendicular to Earth's curved boundary at that location.
+    </p>
+
+    <p>
+        We can measure the solar zenith angle for rays of sunlight reaching Earth at each of these locations
+        by sweeping downward from the local vertical direction to the nearest ray of sunlight,
+        as shown in
+        <xref ref="ch4-zenith-earth-figure-b" text="type-global"/> below.
+        For the location at the middle of the planet,
+        which is directly across from the center of the Sun,
+        sunlight shines straight down parallel to the local vertical direction,
+        giving <m>\zeta = 0°</m>.
+        The solar zenith angle increases for other locations,
+        reaching a maximum of <m>\zeta = 90°</m> for the bottom and top locations relative to the Sun,
+        where the rays of sunlight skim Earth's curved boundary,
+        perpendicular to the local vertical direction.
+    </p>
+
+    <figure xml:id="ch4-zenith-earth-figure">
+        <caption />
+        <stack>
+            <figure xml:id="ch4-zenith-earth-figure-a">
+                <caption>
+                    Simplified diagram of Earth with several line segments placed along its curved boundary,
+                    perpendicular to the boundary.
+                    Earth is depicted by a blue sphere.
+                    Five black line segments are placed perpendicular to its curved boundary,
+                    each representing the local vertical direction at its location.
+                    Assume the Sun is far to the left of Earth,
+                    outside the figure,
+                    so the left side of Earth is experiencing daytime.
+                    Thus,
+                    one line segment is located at the middle of the planet directly across from the Sun,
+                    one line segment is located at the bottom of the planet relative to the Sun,
+                    one line segment is located at the top of the planet relative to the Sun,
+                    one line segment is located between these line segments on the bottom half of the planet,
+                    and one line segment is located between these line segments on the top half of the planet.
+                </caption>
+                <image source="images/ch4_fig22_zenith_angles.png" width="80%">
+                    <shortdescription>
+                        Blue circle representing Earth
+                        with five black line segments perpendicular to its curved boundary representing local vertical directions.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch4-zenith-earth-figure-b">
+                <caption>
+                    Reproduction of <xref ref="ch4-zenith-earth-figure-a" text="type-global" />,
+                    with rays of sunlight given by thick orange arrows
+                    extending from the left side of the figure to the local vertical directions.
+                    Corresponding solar zenith angles at each location are annotated:
+                    <m>\zeta = 0°</m> at the middle of the planet directly across from the Sun,
+                    <m>\zeta = 90°</m> at the bottom and top of the planet relative to the Sun,
+                    and <m>0 \lt \zeta \lt 90°</m> at the additional two locations.
+                </caption>
+                <image source="images/ch4_fig22_zenith_angles_sun.png" width="80%">
+                    <shortdescription>
+                        Blue circle representing Earth
+                        with five black line segments perpendicular to its curved boundary representing local vertical directions,
+                        five orange arrows extending from the left to the intersection of each line segment with the circle representing sunlight,
+                        with text annotations of the corresponding solar zenith angles at each location.
+                    </shortdescription>
+                </image>
+            </figure>
+        </stack>
+    </figure>
+
+    <p>
+        Next,
+        we will add the horizontal direction for each of these locations,
+        as shown in
+        <xref ref="ch4-elevation-earth-figure-a" text="type-global" /> below.
+        Note for any given location the horizontal direction is tangent to Earth's curved boundary at that location
+        and perpendicular to the local vertical direction.
+    </p>
+
+    <p>
+        We can measure the solar elevation angle for rays of sunlight reaching Earth at each of these locations
+        by sweeping upward from the local horizontal direction to the nearest ray of sunlight,
+        as shown in
+        <xref ref="ch4-elevation-earth-figure-b" text="type-global" /> below.
+        For the location at the middle of the planet,
+        which is directly across from the center of the Sun,
+        sunlight shines straight down perpendicular to the local horizontal direction,
+        giving <m>\alpha = 90°</m>.
+        The solar elevation angle decreases for other locations,
+        reaching a minimum of <m>\alpha = 0°</m> for the bottom and top locations relative to the Sun,
+        where the rays of sunlight skim Earth's curved boundary,
+        parallel to the local horizontal direction.
+    </p>
+
+    <figure xml:id="ch4-elevation-earth-figure">
+        <caption />
+        <stack>
+            <figure xml:id="ch4-elevation-earth-figure-a">
+                <caption>
+                    Reproduction of <xref ref="ch4-zenith-earth-figure-a" text="type-global" />,
+                    with five additional black line segments placed tangent to its curved boundary,
+                    one at each location with its local vertical drawn,
+                    each representing the local horizontal direction at its location.
+                    The line segments in each pair are perpendicular to each other.
+                </caption>
+                <image source="images/ch4_fig23_elevation_angles.png" width="80%">
+                    <shortdescription>
+                        Blue circle representing Earth
+                        with five black line segments perpendicular to its curved boundary representing local vertical directions
+                        and five black line segments tangent to its curved boundary at the same locations representing local horizontal directions.
+                    </shortdescription>
+                </image>
+            </figure>
+            <figure xml:id="ch4-elevation-earth-figure-b">
+                <caption>
+                    Reproduction of <xref ref="ch4-elevation-earth-figure-a" text="type-global" />,
+                    with rays of sunlight drawn as thick orange arrows
+                    extending from the left side of the figure to the local horizontal directions.
+                    Corresponding solar elevation angles at each location are annotated:
+                    <m>\alpha = 90°</m> at the middle of the planet directly across from the Sun,
+                    <m>\alpha = 0°</m> at the bottom and top of the planet relative to the Sun,
+                    and <m>0° \lt \alpha \lt 90°</m> at the additional two locations.
+                </caption>
+                <image source="images/ch4_fig23_elevation_angles_sun.png" width="80%">
+                    <shortdescription>
+                        Blue circle representing Earth
+                        with five black line segments perpendicular to its curved boundary representing local vertical directions,
+                        five black line segments tangent to its curved boundary at the same locations representing local horizontal directions,
+                        and five orange arrows extending from the left to the intersection of each line segment with the circle representing sunlight,
+                        with text annotations of the corresponding solar elevation angles at each location.
+                    </shortdescription>
+                </image>
+            </figure>
+        </stack>
+    </figure>
+
+    <p>
+        From the above examples,
+        we can determine that sunlight is most intense
+        if and when the center of the Sun is directly overhead at a location of interest
+        so <m>\zeta = 0°</m> and <m>\alpha = 90°</m>.
+        This can occur at
+        <term><xref ref="term-local-solar-noon" text="custom">local solar noon</xref></term>
+        for locations in the tropics,
+        i.e.,
+        locations between the Tropics of Capricorn and Cancer.
+        We also can determine that,
+        during the daytime,
+        sunlight is least intense when the center of the Sun is on the horizon at a location of interest
+        so <m>\zeta = 90°</m> and <m>\alpha = 0°</m>.
+        This will occur at the beginning and end of the daytime for any given location on Earth.
+        At any other times during the daytime,
+        the center of the Sun will be somewhere between the horizon and the zenith,
+        with <m>0° \lt \zeta \lt 90°</m>
+        and a complementary value for <m>\alpha</m>.
+    </p>
+
+    <p>
+        You can use <xref ref="ch4-sun-sky-figure" text="type-global" /> below
+        to imagine what the Sun would look like in the sky for your location
+        as Earth rotates from west to east on its polar axis
+        and daytime progresses from sunrise through sunset.
+        Take a minute to consider what the values of the solar zenith angle and the solar elevation angle would be like
+        for each point shown in <xref ref="ch4-sun-sky-figure" text="type-global" />.
+    </p>
+
+    <figure xml:id="ch4-sun-sky-figure">
+        <caption>
+            Simplified diagram of the progression of the Sun in the daytime sky,
+            starting from sunrise (right) and progressing through local solar noon (middle) to sunset (left).
+            The right side of the screen is east and the left side is west.
+            The Sun is depicted by a yellow sphere at five points in its progression across the sky
+            and the ground is depicted by a green rectangle.
+            The black arrows show the progression of the Sun across the sky during the daytime.
+            The center of the Sun is on the horizon at sunrise and sunset,
+            and the center of the Sun reaches its highest point in the sky<mdash />with smallest solar zenith angle
+            and largest solar elevation angle<mdash />at local solar noon.
+        </caption>
+        <image source="images/ch4_fig24_sun_sky.png" width="80%">
+            <shortdescription>
+                Five yellow circles representing the Sun at different locations in the daytime sky drawn in an arc
+                with arrows connecting them from right (sunrise) to middle (local solar noon) to left (sunset)
+                against a blue rectangle representing the sky
+                and above a green rectangle representing the ground.
+            </shortdescription>
+        </image>
+    </figure>
+
 </subsection>

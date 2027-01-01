@@ -589,6 +589,13 @@
         State of matter characterized by particles that move somewhat freely relative to each other.
       </p>
     </gi>
+    <gi xml:id="term-local-solar-noon">
+      <title>local solar noon</title>
+      <p>
+        The time of day at a location of interest when the center of the Sun reaches the highest point in the sky,
+        with smallest solar zenith angle and largest solar elevation angle.
+      </p>
+    </gi>
     <gi xml:id="term-longitude">
       <title>longitude</title>
       <p>
