@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="ch4-section-seasons-subsection-dates" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Important seasonal dates</title>
+
+    <p>
+        As discussed <xref ref="ch4-section-earth-sun-geometry-subsection-obliquity" text="custom">earlier in this chapter</xref>,
+        at any given moment,
+        the half of Earth facing the Sun is illuminated by sunlight and experiences daytime
+        while the other half of Earth facing away from the Sun is in darkness and experiences nighttime.
+        The daytime side of Earth is separated from the nighttime side of Earth by the circle of illumination.
+    </p>
+
+    <p>
+        Earth's circle of illumination always is perpendicular to its ecliptic.
+        Likewise,
+        Earth's North Pole always points nearly toward Polaris.
+    </p>
+
+    <p>
+        But because Earth orbits the Sun,
+        the alignment of these features relative to each other changes throughout each calendar year
+        according to a predictable pattern!
+        This leads to the four seasons.
+    </p>
+
+    <p>
+        <xref ref="ch4-seasons-figure" text="type-global" /> below
+        shows "snapshots" of Earth at four points in its annual orbit around the Sun.
+        These points correspond to special times<mdash />called the March Equinox,
+        June Solstice,
+        September Equinox,
+        and December Solstice<mdash />at which
+        Earth's polar axis reaches extremes in its alignment with the circle of illumination.
+    </p>
+
+    <figure xml:id="ch4-seasons-figure">
+        <caption>
+            Diagram of Earth's orbit around the Sun,
+            with the planet shown at four points in its orbit that correspond to the March Equinox (bottom),
+            the June Solstice (right),
+            the September Equinox (top),
+            and the December Solstice (left).
+            Earth's axial tilt of 23.44° is visualized on the December Solstice.
+            Note the diagram is not drawn to scale.
+            See <xref ref="ch4-seasons-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <image source="images/ch4_fig25_seasons.png" width="80%">
+            <shortdescription>
+                Diagram of Earth at four points (two solstices, two equinoxes) in its orbit around the Sun.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        There are only two points on Earth's orbit around the Sun at which Earth's circle of illumination and polar axis align.
+        The corresponding times are the March and September Equinoxes shown in the middle of <xref ref="ch4-seasons-figure" text="type-global" />.
+        These moments in time occur between <url href="https://en.wikipedia.org/wiki/March_equinox">March 19<ndash />21</url>
+        and <url href="https://en.wikipedia.org/wiki/September_equinox">September 21<ndash />24</url>,
+        respectively,
+        with the exact date dependent on the year.
+        At the moment of an equinox,
+        as shown in more detail in <xref ref="ch4-equinox-figure" text="type-global" /> below,
+        the center of the Sun is directly overhead at the Equator.
+        Note in <xref ref="ch4-equinox-figure" text="type-global" />
+        that Earth polar axis is upright relative to the Sun,
+        which is why the center of the Sun is directly overhead at the Equator.
+        Because Earth's polar axis is upright relative to the Sun,
+        it aligns with the circle of illumination.
+    </p>
+
+    <figure xml:id="ch4-equinox-figure">
+        <caption>
+            Diagram of Earth relative to the Sun's rays on the March and September Equinoxes.
+            Assume the Sun is far to the left of Earth,
+            outside of the figure.
+            The Equator,
+            Tropic of Capricorn,
+            Tropic of Cancer,
+            Antarctic Circle,
+            and Arctic Circle are annotated as labeled solid horizontal lines
+            and Earth's polar axis is annotated as a dashed vertical line coincident with Earth's circle of illumination.
+            The center of the Sun is directly overhead at the Equator.
+            See <xref ref="ch4-equinox-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <image source="images/ch4_fig26_equinox.png" width="80%">
+            <shortdescription>
+                Earth with yellow shading and arrows to the left indicating the Sun's rays and several labeled lines of latitude.
+                Earth's axis of rotation is upright relative to the Sun and coincident with the circle of illumination.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        At all other points on Earth's orbit around the Sun,
+        Earth's circle of illumination and polar axis do not align.
+        They are most unaligned on the June and December Solstices shown on the right and left sides,
+        respectively,
+        of <xref ref="ch4-seasons-figure" text="type-global" />.
+        These moments in time occur between <url href="https://en.wikipedia.org/wiki/June_solstice">June 20<ndash />22</url>
+        and <url href="https://en.wikipedia.org/wiki/December_solstice">December 20<ndash />22</url>,
+        respectively,
+        with the exact date dependent on the year.
+        At the moment of the June Solstice,
+        as shown in more detail in <xref ref="ch4-june-solstice-figure" text="type-global" /> below,
+        the North Pole is maximally tilted toward the Sun<mdash />separated from the circle of illumination by 23.44°<mdash />and
+        the South Pole is maximally tilted away from the Sun<mdash />also separated by 23.44° from the circle of illumination.
+        This tilt causes the center of the Sun to be directly overhead at the Tropic of Cancer.
+        It also causes latitudes between the Antarctic Circle and the South Pole to be entirely contained within the nighttime side of Earth
+        and latitudes between the Arctic Circle and the North Pole to be entirely contained within the daytime side of Earth.
+    </p>
+
+    <figure xml:id="ch4-june-solstice-figure">
+        <caption>
+            Diagram of Earth relative to the Sun's rays on the June Solstice.
+            Assume the Sun is far to the left of Earth,
+            outside of the figure.
+            The Equator,
+            Tropic of Capricorn,
+            Tropic of Cancer,
+            Antarctic Circle,
+            and Arctic Circle are annotated as labeled solid horizontal lines
+            and Earth's polar axis is annotated as a dashed line tilted 23.44° toward the Sun at the North Pole.
+            The center of the Sun is directly overhead at the Tropic of Cancer.
+            See <xref ref="ch4-june-solstice-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <image source="images/ch4_fig27_june_solstice.png" width="80%">
+            <shortdescription>
+                Earth with yellow shading and arrows to the left indicating the Sun's rays and several labeled lines of latitude.
+                Earth's axis of rotation is tilted toward the Sun at the North Pole.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Conversely,
+        at the moment of the December Solstice,
+        as shown in more detail in <xref ref="ch4-december-solstice-figure" text="type-global" /> below,
+        the South Pole is maximally tilted toward the Sun<mdash />separated from the circle of illumination by 23.44°<mdash />and
+        the North Pole is maximally tilted away from the Sun<mdash />also separated by 23.44° from the circle of illumination.
+        This tilt causes the center of the Sun to be directly overhead at the Tropic of Capricorn.
+        It also causes latitudes between the Antarctic Circle and the South Pole to be entirely contained within the daytime side of Earth
+        and latitudes between the Arctic Circle and the North Pole to be entirely contained within the nighttime side of Earth.
+    </p>
+
+    <figure xml:id="ch4-december-solstice-figure">
+        <caption>
+            Diagram of Earth relative to the Sun's rays on the December Solstice.
+            Assume the Sun is far to the left of Earth,
+            outside of the figure.
+            The Equator,
+            Tropic of Capricorn,
+            Tropic of Cancer,
+            Antarctic Circle,
+            and Arctic Circle are annotated as labeled solid horizontal lines
+            and Earth's polar axis is annotated as a dashed line tilted 23.44° toward the Sun at the South Pole.
+            The center of the Sun is directly overhead at the Tropic of Capricorn.
+            See <xref ref="ch4-december-solstice-figure-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <image source="images/ch4_fig28_december_solstice.png" width="80%">
+            <shortdescription>
+                Earth with yellow shading and arrows to the left indicating the Sun's rays and several labeled lines of latitude.
+                Earth's axis of rotation is tilted toward the Sun at the South Pole.
+            </shortdescription>
+        </image>
+    </figure>
+
+    <p>
+        Thus,
+        over the course of a calendar year,
+        as Earth orbits the Sun, for inhabitants of Earth,
+        the center of the Sun oscillates from being directly overhead at the Tropic of Cancer on the June Solstice
+        and the Tropic of Capricorn on the December Solstice.
+        The center of the Sun never is found overhead at higher latitudes,
+        but it is found overhead at all other tropical latitudes twice in a calendar year,
+        including the Equator on the March Equinox and again on the September Equinox.
+        In other words,
+        the center of the Sun passes overhead twice a year at any location between the Tropics of Capricorn and Cancer!
+    </p>
+
+    <p>
+        As you watch the animation of Earth's orbit around the Sun embedded in
+        <xref ref="ch4-seasons-video" text="type-global" /> below,
+        try to pick out the equinoxes and solstices based on how Earth's polar axis aligns with its circle of illumination
+        and how the North and South Poles are pointing toward or away from the Sun.
+        Also note that the orientation of Earth's axial tilt in space never changes,
+        but because Earth orbits the Sun,
+        its tilt relative to the Sun constantly changes.
+    </p>
+
+    <figure xml:id="ch4-seasons-video">
+        <caption>
+            Video animation of Earth's orbit around the Sun.
+            See <xref ref="ch4-seasons-video-source" text="type-local">Figure Sources</xref>.
+        </caption>
+        <video youtube="R2lP146KA5A" width="80%">
+            <shortdescription>
+                Video of an animation of Earth orbiting the Sun.
+            </shortdescription>
+        </video>
+    </figure>
+
+    <p>
+        We are beginning to see why the Equator,
+        Tropic of Capricorn,
+        Tropic of Cancer,
+        Antarctic Circle,
+        and Arctic Circles have seasonal significance.
+        We will further explore this in the next sub-section.
+    </p>
+
+</subsection>

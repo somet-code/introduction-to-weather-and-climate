@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ch4-section-seasons" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Seasons</title>
+
+    <introduction>
+        <p>
+            So far,
+            we have seen how Earth's spherical shape causes insolation to spread out with latitude,
+            but we have not yet considered the impact of Earth's tilted polar axis and orbit around the Sun.
+            Now we will see how these characteristics combined lead to the four seasons of spring,
+            summer,
+            autumn (fall),
+            and winter.
+        </p>
+    </introduction>
+
+    <xi:include href="ch4-section-seasons-subsection-dates.ptx" />
+
+</section>
